@@ -18,29 +18,25 @@ Release procedures
 
 The Open MPI release process spans the entire life of a given series.  Release processes follow a templated format, but are customized for each series.  The general sequence of events for the release process is:
 
-1.Plan the process.
-
-2.Develop code to meet the release goals.
-
-3.Branch for release.
-
-4.Test the branch until it meets the release criteria.
-
-5.Release.
+1. Plan the process.
+1. Develop code to meet the release goals.
+1. Branch for release.
+1. Test the branch until it meets the release criteria.
+1. Release.
 
 Version Numbers
 =====
 
 Open MPI's version numbers are the union of several different values: major, minor, release, and an optional quantifier.
 
-  * Major: The major number is the first integer in the version string (e.g., v1.2.3). Changes in the major number typically indicate a significant change in the code base and/or end-user functionality. The major number is always included in the version number.
-  * Minor: The minor number is the second integer in the version string (e.g., v1.2.3). Changes in the minor number typically indicate a incremental change in the code base and/or end-user functionality. The minor number is always included in the version number.
-  * Release: The release number is the third integer in the version string (e.g., v1.2.3). Changes in the release number typically indicate a bug fix in the code base and/or end-user functionality. If the release number is 0, it is omitted from the version number (e.g., v1.2 has a release number of 0).
-  * Quantifier: Open MPI version numbers sometimes have an arbitrary string affixed to the end of the version number. Common strings include:
-    * aX: Indicates an alpha release. X is an integer indicating the number of the alpha release (e.g., v1.2.3a5 indicates the 5th alpha release of version 1.2.3).
-    * bX: Indicates a beta release. X is an integer indicating the number of the beta release (e.g., v1.2.3b3 indicates the 3rd beta release of version 1.2.3).
-    * rcX: Indicates a release candidate. X is an integer indicating the number of the release candidate (e.g., v1.2.3rc4 indicates the 4th release candidate of version 1.2.3).
-    * rV: Indicates the Subversion repository number string that the release was made from (V is usually an integer, but may have string qualifiers). Although all official Open MPI releases are tied to a single, specific Subversion repository number (which can be obtained from the ompi_info command), only some releases have the Subversion repository number in the version number. Development snapshot tarballs, for example, have the Subversion repository included in the version to reflect that they are a development snapshot of an upcoming release (e.g., v1.2.3r1234 indicates a development snapshot of version 1.2.3 corresponding to Subversion repository number 1234).
+* Major: The major number is the first integer in the version string (e.g., v1.2.3). Changes in the major number typically indicate a significant change in the code base and/or end-user functionality. The major number is always included in the version number.
+* Minor: The minor number is the second integer in the version string (e.g., v1.2.3). Changes in the minor number typically indicate a incremental change in the code base and/or end-user functionality. The minor number is always included in the version number.
+* Release: The release number is the third integer in the version string (e.g., v1.2.3). Changes in the release number typically indicate a bug fix in the code base and/or end-user functionality. If the release number is 0, it is omitted from the version number (e.g., v1.2 has a release number of 0).
+* Quantifier: Open MPI version numbers sometimes have an arbitrary string affixed to the end of the version number. Common strings include:
+  * aX: Indicates an alpha release. X is an integer indicating the number of the alpha release (e.g., v1.2.3a5 indicates the 5th alpha release of version 1.2.3).
+  * bX: Indicates a beta release. X is an integer indicating the number of the beta release (e.g., v1.2.3b3 indicates the 3rd beta release of version 1.2.3).
+  * rcX: Indicates a release candidate. X is an integer indicating the number of the release candidate (e.g., v1.2.3rc4 indicates the 4th release candidate of version 1.2.3).
+  * rV: Indicates the Subversion repository number string that the release was made from (V is usually an integer, but may have string qualifiers). Although all official Open MPI releases are tied to a single, specific Subversion repository number (which can be obtained from the ompi_info command), only some releases have the Subversion repository number in the version number. Development snapshot tarballs, for example, have the Subversion repository included in the version to reflect that they are a development snapshot of an upcoming release (e.g., v1.2.3r1234 indicates a development snapshot of version 1.2.3 corresponding to Subversion repository number 1234).
   * Quantifiers may be mixed together -- for example v1.2.3rc7r2345 indicates a development snapshot of an upcoming 7th release candidate for version 1.2.3 corresponding to Subversion repository number 2345.
 
 Personnel Roles
@@ -49,66 +45,54 @@ Personnel Roles
 There are four roles of people involved in the release process:
 
 1. Developers.  Developers write the code and commit it to the repository per normal development procedures (e.g., on the trunk, temporary branches, etc.).  They also supply bug fixes and patches for release branches.
+1. Testers.  Testers run test suites against the code base and identify and report problem issues.
+1. Gatekeepers.  Two gatekeepers are designated for each release series and have write permissions to the corresponding release branch in the source repository.  It is best if the gatekeepers are not from the same organization.  After the branch, only the gatekeepers are allowed to write to the release branch.  Gatekeepers ensure that all changes to the release branches have been reviewed and provide at least some level of sanity checking before committing (e.g., ensuring it compiles, running some correctness/performance tests, etc.).
 
-2. Testers.  Testers run test suites against the code base and identify and report problem issues.
-
-3. Gatekeepers.  Two gatekeepers are designated for each release series and have write permissions to the corresponding release branch in the source repository.  It is best if the gatekeepers are not from the same organization.  After the branch, only the gatekeepers are allowed to write to the release branch.  Gatekeepers ensure that all changes to the release branches have been reviewed and provide at least some level of sanity checking before committing (e.g., ensuring it compiles, running some correctness/performance tests, etc.).
-
-4.Release managers.  Two release managers govern the release process per the decisions made when the release was planned.  It is best if the release managers are not from the same organization.  The release managers generally do everything to make a given release happen – they shepherd the entire process and ensure that all the details that need to happen for a successful release actually do happen:
-
- * They document and publish the entire process.
- * Release managers may delegate certain duties if necessary.
- * On a weekly basis, the release managers track the status towards release (e.g., track bugs, performance issues, etc.) and publish the information where the team has access to it.
- * The release managers come up with the schedule for the release (e.g., backward planning from the target release date, etc.).
- * Release managers enforce adherement to the schedule – e.g., what does and what does not make it into the release.  This includes arbitrating the severity, impact, cost, and risk of each issue (e.g., which bugs to fix).
+1. Release managers.  Two release managers govern the release process per the decisions made when the release was planned.  It is best if the release managers are not from the same organization.  The release managers generally do everything to make a given release happen – they shepherd the entire process and ensure that all the details that need to happen for a successful release actually do happen:
+  * They document and publish the entire process.
+  * Release managers may delegate certain duties if necessary.
+  * On a weekly basis, the release managers track the status towards release (e.g., track bugs, performance issues, etc.) and publish the information where the team has access to it.
+  * The release managers come up with the schedule for the release (e.g., backward planning from the target release date, etc.).
+  * Release managers enforce adherement to the schedule – e.g., what does and what does not make it into the release.  This includes arbitrating the severity, impact, cost, and risk of each issue (e.g., which bugs to fix).
 
 To begin each version series, a core technical group will meet to set a variety of goals and identify key personnel for that series.  This includes the following:
 
-1.Listing all the major features and goals for the A.B.0 release.
-
- a. Differentiate between “blocking” and “non-blocking” issues.  “Blocking” goals, if not met, will push back the release schedule.
-
-2.Determine a matrix of platforms that must meet all correctness and performance criteria for release.  This is usually more-or-less a union of all the platforms that the members care about / support.  All of these platforms must pass performance and correctness tests before the version can be released.  Note that members who contribute entries to the matrix effectively state that they will be contributing to the effort on that platform in some way (e.g., one or more of testing, debugging, developing).  “Common sense” rules apply to developing this matrix to prevent creating a matrix that is untestable or otherwise would cause an un-releasable target (intentionally left unspecified).  Platforms are typically composed of tuples of the following:
-   
- a. Architecture / OS
- b. Compiler
- c. Network
-
-3.Elect release managers
-
-4.Elect gatekeepers
-
-5.Determine release criteria:
-
- a. Target release date
- b. Correctness (e.g., a list of correctness tests and test suites)
- c. Performance
-
-6.Define critical dates:
-
- a. Code branch / feature freeze date
- b. Documentation freeze date
- c. Legal review date
- d. Post-release review dates
+1. Listing all the major features and goals for the A.B.0 release.
+  1. Differentiate between “blocking” and “non-blocking” issues.  “Blocking” goals, if not met, will push back the release schedule.
+1. Determine a matrix of platforms that must meet all correctness and performance criteria for release.  This is usually more-or-less a union of all the platforms that the members care about / support.  All of these platforms must pass performance and correctness tests before the version can be released.  Note that members who contribute entries to the matrix effectively state that they will be contributing to the effort on that platform in some way (e.g., one or more of testing, debugging, developing).  “Common sense” rules apply to developing this matrix to prevent creating a matrix that is untestable or otherwise would cause an un-releasable target (intentionally left unspecified).  Platforms are typically composed of tuples of the following:
+  1. Architecture / OS
+  1. Compiler
+  1. Network
+1. Elect release managers
+1. Elect gatekeepers
+1. Determine release criteria:
+  1. Target release date
+  1. Correctness (e.g., a list of correctness tests and test suites)
+  1. Performance
+1. Define critical dates:
+  1. Code branch / feature freeze date
+  1. Documentation freeze date
+  1. Legal review date
+  1. Post-release review dates
 
 The following happen at significant dates:
 
- * Code branch / feature freeze date
-   * All major features and code additions have been completed, and more-or-less “work.”  Debugging is still permitted, but major code additions should have been completed and be somewhat functional.
-   * The head of development is branched to create a new release branch in the repository.  Only the gatekeepers are given write permissions to the new branch.
-   * After this date, “bug fixes” are the only code changes that should be applied to the release branch.  Exceptions must be approved and documented by the release managers.
+* Code branch / feature freeze date
+  * All major features and code additions have been completed, and more-or-less “work.”  Debugging is still permitted, but major code additions should have been completed and be somewhat functional.
+  * The head of development is branched to create a new release branch in the repository.  Only the gatekeepers are given write permissions to the new branch.
+  * After this date, “bug fixes” are the only code changes that should be applied to the release branch.  Exceptions must be approved and documented by the release managers.
 
- * Documentation freeze date
-   * This date is typically after the code branch / feature freeze date in recognition of the fact that documentation typically lags implementation.  It should still be a good amount of time before the target release date in order to provide enough review time.
-   * After this date, “bug fixes” are the only documentation changes that should be applied to the release branch.  Exceptions must be approved and documented by the release managers.
+* Documentation freeze date
+  * This date is typically after the code branch / feature freeze date in recognition of the fact that documentation typically lags implementation.  It should still be a good amount of time before the target release date in order to provide enough review time.
+  * After this date, “bug fixes” are the only documentation changes that should be applied to the release branch.  Exceptions must be approved and documented by the release managers.
 
- * Legal review
-   * This date should be after the code branch / feature freeze, but significantly before the target release date.
-   * The goal of the legal review is to ensure that all copyrights are updated and valid, all licenses are valid, and all code that will be included in the release meets the group’s requirements for copyright and licensing.  Particular attention should be paid to 3rd party code that is included in Open MPI (e.g., ensure that all relevant copyrights and license notices are included in the software distribution and/or documentation).
+* Legal review
+  * This date should be after the code branch / feature freeze, but significantly before the target release date.
+  * The goal of the legal review is to ensure that all copyrights are updated and valid, all licenses are valid, and all code that will be included in the release meets the group’s requirements for copyright and licensing.  Particular attention should be paid to 3rd party code that is included in Open MPI (e.g., ensure that all relevant copyrights and license notices are included in the software distribution and/or documentation).
 
- * Post-release review dates
-   * A series of review dates are created after each release (e.g., 1, 2, 4, and 8 months after the release) to assess the current state of the release branch.  If there are sufficient fixes and/or other improvements to the release branch, the release managers may decide to create a new release (e.g., A.B.1, A.B.2, etc.).
-   * With regular automated testing of the release branch, creating and testing sub-releases may be significantly easier than the first release of a given series because a level of stability may be assumed (depending on the changes that have occurred to the branch since the last release, of course).
+* Post-release review dates
+  * A series of review dates are created after each release (e.g., 1, 2, 4, and 8 months after the release) to assess the current state of the release branch.  If there are sufficient fixes and/or other improvements to the release branch, the release managers may decide to create a new release (e.g., A.B.1, A.B.2, etc.).
+  * With regular automated testing of the release branch, creating and testing sub-releases may be significantly easier than the first release of a given series because a level of stability may be assumed (depending on the changes that have occurred to the branch since the last release, of course).
 
 Emergency releases
 =====
@@ -137,10 +121,10 @@ Several criteria should be met during release testing. One of them is portabilit
 
 The release test process consist in several levels:
 
- * Build: A multi-dimension compatibility matrix with binary states (work/doesn't work) will be filled. Release-quality thresholds will be defined on a per-release basis.
- * MPI conformance: All MPI test suites (MPICH/IBM/Intel) must pass.
- * Micro-benchmarks: Beyond functionality, release testing will look for  performance on various configurations (size, devices). Release-quality threshold on various metrics such as latency, bandwidth, half-bandwidth, overhead, availability/progression, etc, will be defined on a per-release basis.
- * Applications: Release-quality should include as many real-world applications as possible, as the ultimate sanity checks. However, applications require usually a lot of resources from the testing infrastructure. Valid applications should have a deterministic runtime to help MTT scheduling, self-validating results to detect data corruption, and a simple metric for performance reporting. A good example would be HPL.
+* Build: A multi-dimension compatibility matrix with binary states (work/doesn't work) will be filled. Release-quality thresholds will be defined on a per-release basis.
+* MPI conformance: All MPI test suites (MPICH/IBM/Intel) must pass.
+* Micro-benchmarks: Beyond functionality, release testing will look for  performance on various configurations (size, devices). Release-quality threshold on various metrics such as latency, bandwidth, half-bandwidth, overhead, availability/progression, etc, will be defined on a per-release basis.
+* Applications: Release-quality should include as many real-world applications as possible, as the ultimate sanity checks. However, applications require usually a lot of resources from the testing infrastructure. Valid applications should have a deterministic runtime to help MTT scheduling, self-validating results to detect data corruption, and a simple metric for performance reporting. A good example would be HPL.
 
 Writing new tests
 -----

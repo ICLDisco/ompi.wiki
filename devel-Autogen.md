@@ -1,10 +1,9 @@
-
 The role of autogen.pl
 =====
 
 This wiki page briefly outlines what autogen.pl does in the process of building Open MPI.
 
->> *NOTE:* This page describes the most recent version of Open MPI's "autogen" process.  For older versions, refer to the archived versions of this wiki page:
+> *NOTE:* This page describes the most recent version of Open MPI's "autogen" process.  For older versions, refer to the archived versions of this wiki page:
 
  * [[Versions 1.4.x and earlier, and early versions of the 1.5.x series (e.g., 1.5.0)|devel-Autogen-before-sep-2010]]
 

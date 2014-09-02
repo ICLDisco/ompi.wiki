@@ -1,3 +1,5 @@
+**THIS PAGE IS LARGELY MOOT AND NEEDS TO BE RE-WRITTEN FOR GIT/GITHUB**
+
 In [[How to maintain a tmp branch|TmpBranchMaint]], the creation and lifetime of a branch is being discussed.
 
 However, before merging this branch back into the mainline trunk repository, one should limit the intrusiveness and properly test the patches to be added.

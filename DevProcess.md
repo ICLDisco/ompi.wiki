@@ -33,9 +33,9 @@ Notes
     * If a reasonable attempt fails, any participant can determine that consesus is not happening / throws up red flag.
     * Then it goes to the community (e.g., the weekly engineering teleconference).  Community decision is recorded.
  * Possible scenarios:
-    1. RFC goes out, timeout, all is good.
-    1. RFC goes out, lots of discussion, more RFCs, timeout eventually occurs, all is good.
-    1. RFC goes out, lots of discussion, no agreement/consensus, goes to community for vote.  One of the following two occurs:
+   1. RFC goes out, timeout, all is good.
+   1. RFC goes out, lots of discussion, more RFCs, timeout eventually occurs, all is good.
+   1. RFC goes out, lots of discussion, no agreement/consensus, goes to community for vote.  One of the following two occurs:
       * Community votes, decision is made.
       * Community comes back with different idea that pushes the discussion back down to sub group for further discussion.  Go back to beginning of process.
 

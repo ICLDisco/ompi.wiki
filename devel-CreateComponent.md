@@ -1,10 +1,9 @@
-
 Create a new MCA component
 =====
 
 This wiki page goes through the basics of creating a new component in an existing Open MPI Modular Component Architecture (MCA) framework.  It is assumed that the reader already has at least some familiarity with the internals of Open MPI.  
 
->> *NOTE:* This page describes the most recent version of Open MPI's "autogen" process.  For older versions, refer to the archived versions of this wiki page:
+> *NOTE:* This page describes the most recent version of Open MPI's "autogen" process.  For older versions, refer to the archived versions of this wiki page:
 
  * [[Versions 1.4.x and earlier, and early versions of the 1.5.x series (e.g., 1.5.0)|devel-CreateComponent-before-sep-2010]]
 
