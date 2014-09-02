@@ -24,7 +24,7 @@ When classifying your IDs, please remember the following:
  * **When in doubt, move to the "remove" column.**
  * Since it is trivial to restore an SVN ID if we make a mistake, better to err on the side of "remove".
  
-|=**Organization**=|=**Keep SVN write access**=|=**Remove SVN write access**=|=**Still need to classsify these IDs**=|
+| **Organization** | **Keep SVN write access** | **Remove SVN write access** | **Still need to classsify these IDs** |
 |---|---|---|---|
 | AMD |bbenton | | |
 | Cisco | jsquyres, dgoodell | rfaucett | |

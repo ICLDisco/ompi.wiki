@@ -22,34 +22,38 @@ When classifying your IDs, please remember the following:
  * **When in doubt, move to the "remove" column.**
  * Since it is trivial to restore an SVN ID if we make a mistake, better to err on the side of "remove".
  
-I (Jeff) see some truly ancient SVN IDs on here.  I took a swipe at some obvious names that should probably be removed (based on personal knowledge / memory of these people moving, no longer being involved in OMPI, etc.) and marked them with a (*).  Feel free to accept or discard my suggestion -- it's a suggestion only.
+I (Jeff) see some truly ancient SVN IDs on here.  I took a swipe at
+some obvious names that should probably be removed (based on personal
+knowledge / memory of these people moving, no longer being involved in
+OMPI, etc.) and marked them with a (NOTE).  Feel free to accept or
+discard my suggestion -- it's a suggestion only.
 
 | **Organization** | **Keep SVN write access** | **Remove SVN write access** | **Still need to classsify these IDs** |
 |---|---|---|---|
-| Allinea | | | dslecomber(*), mark_allinea(*) |
-| Bull | | | derbeyn(*), sjeaugey(*) |
+| Allinea | | | dslecomber(NOTE), mark_allinea(NOTE) |
+| Bull | | | derbeyn(NOTE), sjeaugey(NOTE) |
 | Cisco | jsquyres | | |
 | Dresden | bwesarg, jurenz, knuepfer | | |
-| HDF | | |  mschaara(*) (left over from UH) |
+| HDF | | |  mschaara(NOTE) (left over from UH) |
 | HFT Stuttgart | rusraink | |  |
 | HLRS | hpcchris, shiqing | hpckdich | |
 | IBM | bbenton, cyeoh, jnysal | | |
 | Indiana U | adkulkar, dikim2, lums | abbyz (same as adkulkar? (yes!)) | |
 | LANL | hjelmn, rhc, samuel | |  |
-| LLNL | | |  afriedle(*) |
+| LLNL | | |  afriedle(NOTE) |
 | Mellanox | kliteyn, miked, vasily, yosefe, yaeld, rlgraham | Gil, sharonm, lennyve |  |
-| Myricom | | |  csbell(*), patrick(*) |
+| Myricom | | |  csbell(NOTE), patrick(NOTE) |
 | Northeastern U | | |  bricka |
 | NVIDIA | rolfv | | |
-| Oracle | eugene, tdd | |  Anya(*), dkerr(*), dlacher(*), emallove(*), karenn(*), lenbo(*) |
-| OGC | | |  jdmason(*), swise |
-| ORNL |pasha manjugv | |  gshipman(*), koenig(*), matney, scottatchley(*) (left over from Myri), lb7(*), valleegr(*) |
-| QLogic | | |  apant(*), pmlatifi(*) |
+| Oracle | eugene, tdd | |  Anya(NOTE), dkerr(NOTE), dlacher(NOTE), emallove(NOTE), karenn(NOTE), lenbo(NOTE) |
+| OGC | | |  jdmason(NOTE), swise |
+| ORNL |pasha manjugv | |  gshipman(NOTE), koenig(NOTE), matney, scottatchley(NOTE) (left over from Myri), lb7(NOTE), valleegr(NOTE) |
+| QLogic | | |  apant(NOTE), pmlatifi(NOTE) |
 | Sandia | brbarret, rbbrigh, ktpedre, mjleven, memoryhole | lglenden |  |
-| U British Columbia | | |  penoff(*), humaira(*) |
+| U British Columbia | | |  penoff(NOTE), humaira(NOTE) |
 | U Houston |edgar, vvenkatesan | | |
-| U Tennessee Knoxville | bouteill, bosilca, herault, wbland | coti(*), lemarini | |
+| U Tennessee Knoxville | bouteill, bosilca, herault, wbland | coti(NOTE), lemarini | |
 | U Wisconsin | | |  jjhursey (pending) |
-| UIUC | | |  htor(*) (left over from IU) |
-| **Unknown affiliation** | | timattox | wyu(*) |
-| **Unknown** | | |  fhaensel(*), jruscio(*), mheffner(*), morrone(*), sboehm(*) |
+| UIUC | | |  htor(NOTE) (left over from IU) |
+| **Unknown affiliation** | | timattox | wyu(NOTE) |
+| **Unknown** | | |  fhaensel(NOTE), jruscio(NOTE), mheffner(NOTE), morrone(NOTE), sboehm(NOTE) |
