@@ -38,7 +38,8 @@ Note that only two components are now required:
 In all cases, the RML magic that uses the event library and ORTE_MESSAGE_EVENT macro will be utilized to break recursion. We will also maintain our current flow control to avoid pulling big data buffers into the orteds and/or mpirun.
 
 Modified iof.h comments (not the APIs):
-```
+
+```C
 /**
 * @file
 *

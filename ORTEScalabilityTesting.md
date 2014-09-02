@@ -168,15 +168,15 @@ Prior to this change, and indeed in all prior OMPI releases, modex messages flow
 
 Under the revisions of r17988/r17992, the modex message from each process is sent to its local daemon. The local daemon collects a message from each process until all processes in that job have sent one - at that point, the local daemon sends the collected message to the rank=0 application process for that job. Thus, the number of messages being sent inbound to the rank=0 process scales with the number of nodes. As before, the collected data is then xcast to all application processes in the job.
 
-The attached graph entitled "RRZ Scaling: 1.3rev vs 1.3" (file Revised-trunk-clean.tiff) shows a comparison of these two methods across 96 nodes at various ppn. As expected, the level of improvement in performance and scaling law increases with increasing ppn, and the revised method outperforms the prior method at all ppn levels above 1.
+The attached graph entitled "RRZ Scaling: 1.3rev vs 1.3" (file Revised-trunk-clean.png) shows a comparison of these two methods across 96 nodes at various ppn. As expected, the level of improvement in performance and scaling law increases with increasing ppn, and the revised method outperforms the prior method at all ppn levels above 1.
 
 Fitting this data and trending it out to the size of a full launch on the RoadRunner computer (8000 procs on 1000 nodes) reveals the significance of the change. Under the old method, such a launch would have consumed about 65 minutes to complete an application consisting of MPI_Init/MPI_Finalize. Using the revised method now in 1.3, this has been reduced to roughly 7 minutes - an order of magnitude improvement.
 
-A less cluttered view of 1.3's scaling is shown in the graph entitled "1.3 Scaling on RRZ" (file RRZ-1.3-by-proc.tiff). This is further captured in the graphs entitled "1.3 Scaling by Node" (file RRZ-1.3-by-node.tiff) - in these curves, I have indicated where the crossover takes place to the binomial xcast algorithm.
+A less cluttered view of 1.3's scaling is shown in the graph entitled "1.3 Scaling on RRZ" (file RRZ-1.3-by-proc.png). This is further captured in the graphs entitled "1.3 Scaling by Node" (file RRZ-1.3-by-node.png) - in these curves, I have indicated where the crossover takes place to the binomial xcast algorithm.
 
 The graphs show better-than-linear behavior for non-MPI/ORTE jobs at levels where the binomial xcast comes into operation. As we include the orte_init effects, the behavior becomes more nearly linear.
 
-However, the launch behavior of MPI jobs remains worse-than-linear. Further analysis was done into the time consumed by specific elements in the MPI_Init procedure. The results are shown in the graphs entitled "Breakdown of mpi_init/finalize for 1.3" for 16 nodes, both 2ppn and 8ppn (see files RRZ-mpi-infin-2ppn.tiff and RRZ-1.3-minfin-8ppn.tiff). As the graphs show, the collection of inbound data on the modex remains the largest consumer of time during mpi_init, even using the revised method now in the trunk. This is due to a combination of message size and the (still) non-collective messaging scheme to collect that info.
+However, the launch behavior of MPI jobs remains worse-than-linear. Further analysis was done into the time consumed by specific elements in the MPI_Init procedure. The results are shown in the graphs entitled "Breakdown of mpi_init/finalize for 1.3" for 16 nodes, both 2ppn and 8ppn (see files RRZ-mpi-infin-2ppn.png and RRZ-1.3-minfin-8ppn.png). As the graphs show, the collection of inbound data on the modex remains the largest consumer of time during mpi_init, even using the revised method now in the trunk. This is due to a combination of message size and the (still) non-collective messaging scheme to collect that info.
 
 Work continues to reduce the modex time through a series of steps that should be occurring over the next few weeks.
   
@@ -208,8 +208,8 @@ RESULTS: BINOMIAL ALLGATHER BY DAEMONS
 -----
 
 I have completed tests run on LANL's RRZ cluster using a branch that utilizes a binomial-tree based collective
-at the daemon level to execute the allgather (modex) and barrier operations. The attached graphs (RRZ-gather2-byproc.tiff
-and RRZ-gather2-bynode.tiff) show the results. I have included the line from 1.3 prior to the r17992 change in launch
+at the daemon level to execute the allgather (modex) and barrier operations. The attached graphs (RRZ-gather2-byproc.png
+and RRZ-gather2-bynode.png) show the results. I have included the line from 1.3 prior to the r17992 change in launch
 mechanism for comparison so you can see how far we have come.
 
 As you can see, OMPI now exhibits a negative coefficient on the non-linear element of the curve. It appears that
@@ -224,14 +224,14 @@ RESULTS: r18129 vs HISTORY
 -----
 
 I ran the latest trunk (r18129) against the 1.2.3 and r17992 versions to see how much we have progressed. The
-attached graphs (RRZ-123-17992-18129-bynode.tiff and RRZ-123-17992-18129-byproc.tiff) illustrate the results.
+attached graphs (RRZ-123-17992-18129-bynode.png and RRZ-123-17992-18129-byproc.png) illustrate the results.
 
 With some help from David Daniel on gnuplot, we also fit these plots to a variety of functions. The best fit
 to the r18129 data came with a log/linear combination (see RRZ-history-bynode-png and RRZ-history-byproc.png).
 
 I also ran some timing data to see how things have changed internally to MPI_Init/Finalize. The new method
 of daemon-based collectives isn't amenable to the same inbound/outbound communication breakdown, so I
-instead compared total time to complete each phase (see graph RRZ-brkdn-17992-18129.tiff). As you can see,
+instead compared total time to complete each phase (see graph RRZ-brkdn-17992-18129.png). As you can see,
 the modex has decreased significantly - but is still the largest consumer of time.
 
 There are a few improvements still in the pipeline, including a reduction in the modex message size (remember,
@@ -241,28 +241,28 @@ in the 1.4 release (enter the trunk this summer).
 Graphs
 -----
 
-![](Revised-trunk-clean.tiff)
+![](Revised-trunk-clean.png)
 
-![](RRZ-1.3-by-proc.tiff)
+![](RRZ-1.3-by-proc.png)
 
-![](RRZ-1.3-by-node.tiff)
+![](RRZ-1.3-by-node.png)
 
-![](RRZ-mpi-infin-2ppn.tiff)
+![](RRZ-mpi-infin-2ppn.png)
 
-![](RRZ-1.3-minfin-8ppn.tiff)
+![](RRZ-1.3-minfin-8ppn.png)
 
 ![](ORTE_Startup_TACC_Ranger_Summary.pdf)
 
-![](RRZ-gather2-byproc.tiff)
+![](RRZ-gather2-byproc.png)
 
-![](RRZ-gather2-bynode.tiff)
+![](RRZ-gather2-bynode.png)
 
-![](RRZ-123-17992-18129-bynode.tiff)
+![](RRZ-123-17992-18129-bynode.png)
 
-![](RRZ-123-17992-18129-byproc.tiff)
-
-![](RRZ-history-bynode.png)
+![](RRZ-123-17992-18129-byproc.png)
 
 ![](RRZ-history-bynode.png)
 
-![](RRZ-brkdn-17992-18129.tiff)
+![](RRZ-history-bynode.png)
+
+![](RRZ-brkdn-17992-18129.png)

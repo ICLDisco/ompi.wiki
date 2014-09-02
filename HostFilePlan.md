@@ -40,7 +40,8 @@ This table shows how things should work when running within a RM
 
 How host and hostfile behave with RM:
 
-| `--host`  | `--hostfile`  | **Result**                         |---|---|---|
+| `--host`  | `--hostfile`  | **Result** |
+|---|---|---|
                |
 | unset         |   unset           | job is run on all resources defined by RM           |
 | set           |   unset           | host defines filter to RM resource list             |

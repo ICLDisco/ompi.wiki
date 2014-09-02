@@ -52,7 +52,7 @@ Workshop
 Stale code check
 -----
 
-|      |= Framework  =|= Component    =|= Responsible Organization =|
+|      |  Framework   |  Component     |  Responsible Organization  |
 |---|---|---|---|
 | opal | backtrace    | darwin         | SNL |
 | opal | backtrace    | execinfo       | SNL |
@@ -203,12 +203,12 @@ Stale code check
 | ompi | dpm          | orte           | rhc |
 | ompi | fbtl         | posix          | UH |
 | ompi | fbtl         | pvfs2          | UH |
-| ompi | fcache       | ux             | UH '''(probably remove before 1.7)''' |
+| ompi | fcache       | ux             | UH **(probably remove before 1.7)** |
 | ompi | fcoll        | dynamic        | UH |
 | ompi | fcoll        | individual     | UH |
 | ompi | fcoll        | static         | UH |
 | ompi | fcoll        | two_phase      | UH |
-| ompi | fcoll        | ylib           | UH '''(no 1.7)''' |
+| ompi | fcoll        | ylib           | UH **(no 1.7)** |
 | ompi | fs           | lustre         | UH |
 | ompi | fs           | pvfs2          | UH |
 | ompi | fs           | ufs            | UH |
@@ -217,7 +217,7 @@ Stale code check
 | ompi | mpool        | fake           | removed from 1.7 |
 | ompi | mpool        | gpusm          | NVIDIA |
 | ompi | mpool        | grdma          | LANL |
-| ompi | mpool        | rdma           | Mellanox '''(likely removed for grdma)''' |
+| ompi | mpool        | rdma           | Mellanox **(likely removed for grdma)** |
 | ompi | mpool        | rgpusm         | NVIDIA |
 | ompi | mpool        | sm             | LANL |
 | ompi | mtl          | mx             | SNL |
@@ -232,8 +232,8 @@ Stale code check
 | ompi | pml          | bfo            | Oracle |
 | ompi | pml          | cm             | SNL |
 | ompi | pml          | crcpw          | IU |
-| ompi | pml          | csum           | removed from 1.7 '''(remove from trunk?)''' |
-| ompi | pml          | dr             | removed from 1.7 '''(remove from trunk?)''' |
+| ompi | pml          | csum           | removed from 1.7 **(remove from trunk?)** |
+| ompi | pml          | dr             | removed from 1.7 **(remove from trunk?)** |
 | ompi | pml          | example        | removed from 1.7 |
 | ompi | pml          | ob1            | LANL |
 | ompi | pml          | v              | UTK |
