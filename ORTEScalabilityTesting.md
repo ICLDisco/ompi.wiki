@@ -13,60 +13,69 @@ TESTS
 
 There are four tests we want to run.  They are outlined in the table.
 
-|| Tests       || Location         || Description
-|| /bin/true   ||                  || measures native launching speed                     ||
-|| hostname    ||                  || measures launching speed plus some trivial output   ||
-|| orte_no_op  || orte/test/system || add some basic ORTE coordination during launch      ||
-|| mpi_no_op   || orte/test/mpi    || add in the cost of OMPI coordination during launch  ||
+| Tests       | Location         | Description |
+|---|---|---
+| /bin/true   |                  | measures native launching speed                     |
+| hostname    |                  | measures launching speed plus some trivial output   |
+| orte_no_op  | orte/test/system | add some basic ORTE coordination during launch      |
+| mpi_no_op   | orte/test/mpi    | add in the cost of OMPI coordination during launch  |
 
 CONFIGURATIONS
 -----
 
 Here is a list of configurations we should test.
 
-|| Cluster Matrix     ||
-|| Nodes || Process/Node || Total np ||
-|| 256  || 1  || 256  ||
-|| 256  || 2  || 512  ||
-|| 256  || 8  || 2048  ||
-|| 256  || 16 || 4096 ||
-|| 512  || 1  || 512  ||
-|| 512  || 2  || 1024 ||
-|| 1024 || 1  || 1024 ||
-|| 1024 || 2  || 2048 ||
-|| 2048 || 1  || 2048 ||
-|| 2048 || 2  || 4096 ||
-|| 3000 || 1  || 3000 ||
-|| 3000 || 2  || 6000 ||
+Cluster Matrix:
+
+| Nodes | Process/Node | Total np |
+|---|---|---|
+| 256  | 1  | 256  |
+| 256  | 2  | 512  |
+| 256  | 8  | 2048  |
+| 256  | 16 | 4096 |
+| 512  | 1  | 512  |
+| 512  | 2  | 1024 |
+| 1024 | 1  | 1024 |
+| 1024 | 2  | 2048 |
+| 2048 | 1  | 2048 |
+| 2048 | 2  | 4096 |
+| 3000 | 1  | 3000 |
+| 3000 | 2  | 6000 |
 
 MPIs
 -----
 
-|| MPI Releases       ||
-|| OMPI 1.2.5  ||
-|| OMPI Trunk  ||
-|| MVAPICH - Version to be determined ||
-Note that we have left MVAPICH2 off the table.  We believe MVAPICH is the current
-competition when running at scale.
+| MPI Releases       |
+|---|
+| OMPI 1.2.5  |
+| OMPI Trunk  |
+| MVAPICH - Version to be determined |
+
+Note that we have left MVAPICH2 off the table.  We believe MVAPICH is
+the current competition when running at scale.
 
 BTLs
 -----
 
 For the 256 node configurations, we want to test to see the effect of SM
 BTLs.  Therefore, we will do these combinations.
-|| BTL Combinations for 256 Node Testing    ||
-|| --mca btl self,openib  ||
-|| --mca btl self,sm,openib ||
-|| --mca btl self,tcp ||
-|| --mca btl self,sm,tcp ||
-|| --mca btl self,ud ||
-|| --mca btl self,sm,ud ||
+
+| BTL Combinations for 256 Node Testing    |
+|---|
+| --mca btl self,openib  |
+| --mca btl self,sm,openib |
+| --mca btl self,tcp |
+| --mca btl self,sm,tcp |
+| --mca btl self,ud |
+| --mca btl self,sm,ud |
 
 For the larger cluster, we keep SM in for all testing.
-|| BTL Combinations for Larger Node Testing    ||
-|| --mca btl self,sm,openib ||
-|| --mca btl self,sm,tcp ||
-|| --mca btl self,sm,ud ||
+
+| BTL Combinations for Larger Node Testing    |
+|---|
+| --mca btl self,sm,openib |
+| --mca btl self,sm,tcp |
+| --mca btl self,sm,ud |
 
 MEASUREMENTS
 -----
@@ -94,55 +103,56 @@ TEST MATRIX
 Below is a test matrix that cycles through both the tests and the size of the job. The MPI version, preconnect setting and BTLs are static.  This matrix has 48 different test configurations.  When we start varying the other parameters we can see that this table will get very large very quickly.  Therefore, this table is a baseline for tests to run.
 
 
-|| Tests         || MPI            || NodexProcs (NP)|| Preconnect || BTL                      || Time ||
-|| /bin/true     || OpenMPI 1.2.5  || 256x1 (256)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 256x2 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 256x8 (2048)    || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 256x16 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 512x1 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 512x2 (1024)    || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 1024x1 (1024)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 1024x2 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 2048x1 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 2048x2 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 3000x1 (3000)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/true     || OpenMPI 1.2.5  || 3000x2 (6000)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 256x1 (256)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 256x2 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 256x8 (2048)    || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 256x16 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 512x1 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 512x2 (1024)    || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 1024x1 (1024)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 1024x2 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 2048x1 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 2048x2 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 3000x1 (3000)   || no         || --mca btl self,sm,openib ||      ||
-|| /bin/hostname || OpenMPI 1.2.5  || 3000x2 (6000)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 256x1 (256)     || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 256x2 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 256x8 (2048)    || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 256x16 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 512x1 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 512x2 (1024)    || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 1024x1 (1024)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 1024x2 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 2048x1 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 2048x2 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 3000x1 (3000)   || no         || --mca btl self,sm,openib ||      ||
-|| orte_no_op    || OpenMPI 1.2.5  || 3000x2 (6000)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 256x1 (256)     || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 256x2 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 256x8 (2048)    || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 256x16 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 512x1 (512)     || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 512x2 (1024)    || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 1024x1 (1024)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 1024x2 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 2048x1 (2048)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 2048x2 (4096)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 3000x1 (3000)   || no         || --mca btl self,sm,openib ||      ||
-|| ompi_no_op    || OpenMPI 1.2.5  || 3000x2 (6000)   || no         || --mca btl self,sm,openib ||      ||
+| Tests         | MPI            | NodexProcs (NP)| Preconnect | BTL                      | Time |
+|---|---|---|---|---|---|
+| /bin/true     | OpenMPI 1.2.5  | 256x1 (256)     | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 256x2 (512)     | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 256x8 (2048)    | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 256x16 (4096)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 512x1 (512)     | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 512x2 (1024)    | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 1024x1 (1024)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 1024x2 (2048)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 2048x1 (2048)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 2048x2 (4096)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 3000x1 (3000)   | no         | --mca btl self,sm,openib |      |
+| /bin/true     | OpenMPI 1.2.5  | 3000x2 (6000)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 256x1 (256)     | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 256x2 (512)     | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 256x8 (2048)    | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 256x16 (4096)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 512x1 (512)     | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 512x2 (1024)    | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 1024x1 (1024)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 1024x2 (2048)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 2048x1 (2048)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 2048x2 (4096)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 3000x1 (3000)   | no         | --mca btl self,sm,openib |      |
+| /bin/hostname | OpenMPI 1.2.5  | 3000x2 (6000)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 256x1 (256)     | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 256x2 (512)     | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 256x8 (2048)    | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 256x16 (4096)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 512x1 (512)     | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 512x2 (1024)    | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 1024x1 (1024)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 1024x2 (2048)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 2048x1 (2048)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 2048x2 (4096)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 3000x1 (3000)   | no         | --mca btl self,sm,openib |      |
+| orte_no_op    | OpenMPI 1.2.5  | 3000x2 (6000)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 256x1 (256)     | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 256x2 (512)     | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 256x8 (2048)    | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 256x16 (4096)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 512x1 (512)     | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 512x2 (1024)    | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 1024x1 (1024)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 1024x2 (2048)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 2048x1 (2048)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 2048x2 (4096)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 3000x1 (3000)   | no         | --mca btl self,sm,openib |      |
+| ompi_no_op    | OpenMPI 1.2.5  | 3000x2 (6000)   | no         | --mca btl self,sm,openib |      |
 
 
   
@@ -182,12 +192,14 @@ a data point is actually an average of those 10-15 runs already.
 
 To avoid any confusion when reading it, here's the slot-node conversion 
 for those 16ppn runs:
-|| #procs || #nodes||
-||  256   ||   16  ||
-||  512   ||   32  ||
-|| 1024   ||   64  ||
-|| 2048   ||  128  ||
-|| 4096   ||  256  ||
+
+| #procs | #nodes|
+|---|---|
+|  256   |   16  |
+|  512   |   32  |
+| 1024   |   64  |
+| 2048   |  128  |
+| 4096   |  256  |
 
 
   

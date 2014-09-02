@@ -14,13 +14,15 @@ uint32_t foo = 1;
 long bar = 1;
 printf("foo: %" PRIu32 ", bar: %ld\n", foo, bar);
 ```
-|| type || format || notes ||
-|| `int32_t` || `PRId32` || note <sup>1</sup> ||
-|| `uint32_t` || `PRIu32` || note <sup>1</sup> ||
-|| `int64_t` || `PRId64` || note <sup>1</sup>  ||
-|| `uint64_t` || `PRIu64` / `PRIx64` || note <sup>1</sup>, use `u` if an unsigned variable, `x` if a remote address ||
-|| `void*` || `PRIxPTR` / `PRIuPTR` || Cast to `(uintptr_t)` ||
-|| `size_t` || `PRIsize_t` || Might need to cast to `unsigned long` ||
+
+| type | format | notes |
+|---|---|---|
+| `int32_t` | `PRId32` | note <sup>1</sup> |
+| `uint32_t` | `PRIu32` | note <sup>1</sup> |
+| `int64_t` | `PRId64` | note <sup>1</sup>  |
+| `uint64_t` | `PRIu64` / `PRIx64` | note <sup>1</sup>, use `u` if an unsigned variable, `x` if a remote address |
+| `void*` | `PRIxPTR` / `PRIuPTR` | Cast to `(uintptr_t)` |
+| `size_t` | `PRIsize_t` | Might need to cast to `unsigned long` |
 
 Notes:
 -----

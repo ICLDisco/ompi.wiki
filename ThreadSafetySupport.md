@@ -40,8 +40,8 @@ IU
 |              |         |tcp,sm,self |Fail  | segfault in tcp btl  |
 |MT_comm       |         |gm,self     |Fail  | hangs |
 |              |         |gm,sm,self  |Fail  | hangs |
-|MT_commcaching|         |gm,self     |Pass  ||
-|              |         |gm,sm,self  |Pass  ||
+|MT_commcaching|         |gm,self     |Pass  | |
+|              |         |gm,sm,self  |Pass  | |
 |MT_env        |         |gm,self     |Fail  |abort: assert error in pcomm_set_errhandler.c:61|
 |              |         |gm,sm,self  |Fail  |abort: assert error in pcomm_set_errhandler.c:61|
 |MT_greqs      |         |gm,self     |Fail  |MPI_Wait failed with MPI_ERR_TYPE: invalid datatype |

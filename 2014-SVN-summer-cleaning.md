@@ -24,23 +24,24 @@ When classifying your IDs, please remember the following:
  * **When in doubt, move to the "remove" column.**
  * Since it is trivial to restore an SVN ID if we make a mistake, better to err on the side of "remove".
  
-||=**Organization**=||=**Keep SVN write access**=||=**Remove SVN write access**=||=**Still need to classsify these IDs**=||
-|| AMD ||bbenton || || ||
-|| Cisco || jsquyres, dgoodell || rfaucett || ||
-|| Dresden || bwesarg, jurenz || knuepfer ||  ||
-|| HLRS || hpcchris || ||  ||
-|| Indiana U || lums || dikim2 || ||
-|| Intel ||rhc, vvenkatesan|| || ||
-|| LANL || hjelmn, hppritcha ||samuel ||  ||
-|| Mellanox ||alex, alinas, amikheev, devendar, jladd, igoru, miked, vasily, yosefe || alekseys,  kliteyn ||   ||
-|| NVIDIA || rolfv || || ||
-|| OGC || swise || || ||
-|| Oracle || eugene || || ||
-|| ORNL || manjugv, naughtont, pasha || ||  ||
-|| RIST || ggouaillardet || || ||
-|| Sandia || tkordenbrock, rbbrigh, regrant, ktpedre || mjleven ||   ||
-|| U Houston ||edgar, hadi, mjbhaskar|| || ||
-|| U Politècnica de València || jroman, osvegis || || ||
-|| U Tennessee Knoxville || bouteill, bosilca, herault || coti, gef, lemarini, pjesa, wbland|| ||
-|| U Wisconsin - La Crosse || jjhursey || ||  ||
-|| Individual || adrian || brbarret || ||
+|=**Organization**=|=**Keep SVN write access**=|=**Remove SVN write access**=|=**Still need to classsify these IDs**=|
+|---|---|---|---|
+| AMD |bbenton | | |
+| Cisco | jsquyres, dgoodell | rfaucett | |
+| Dresden | bwesarg, jurenz | knuepfer |  |
+| HLRS | hpcchris | |  |
+| Indiana U | lums | dikim2 | |
+| Intel |rhc, vvenkatesan| | |
+| LANL | hjelmn, hppritcha |samuel |  |
+| Mellanox |alex, alinas, amikheev, devendar, jladd, igoru, miked, vasily, yosefe | alekseys,  kliteyn |   |
+| NVIDIA | rolfv | | |
+| OGC | swise | | |
+| Oracle | eugene | | |
+| ORNL | manjugv, naughtont, pasha | |  |
+| RIST | ggouaillardet | | |
+| Sandia | tkordenbrock, rbbrigh, regrant, ktpedre | mjleven |   |
+| U Houston |edgar, hadi, mjbhaskar| | |
+| U Politècnica de València | jroman, osvegis | | |
+| U Tennessee Knoxville | bouteill, bosilca, herault | coti, gef, lemarini, pjesa, wbland| |
+| U Wisconsin - La Crosse | jjhursey | |  |
+| Individual | adrian | brbarret | |

@@ -81,37 +81,40 @@ Below is a *sketch* of the agenda. It will be finalized the week before the meet
     * Note: **We will not be having the Open MPI Teleconference.**
     * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163632252&UID=0&PW=NMDQxNzE2NjI5&RT=MiMxMQ%3D%3D
 
-|| **Start** || **End** || **Leader** || **Topic** ||
-|| 9:00 am ||  9:30 am || All || Logistics, etc ||
-|| 9:30 am ||  Noon    || All || MPI 2.2 and 3.0 Implementation Tickets and Planning ||
-|| Noon    ||  1:00 pm || '''-- Lunch --''' || ||
-|| 1:00 pm ||  2:00 pm || ORNL || Hierarchical Collectives discussion ||
-|| 2:00 pm ||  3:00 pm || Oracle/Cisco/ORNL || New Process Affinity functionality ||
-|| 3:00 pm ||  3:30 pm || '''-- Break --''' || ||
-|| 3:30 pm ||  5:00 pm || ALL || Testing Infrastructure (MTT) ||
+| **Start** | **End** | **Leader** | **Topic** |
+|---|---|---|---|
+| 9:00 am |  9:30 am | All | Logistics, etc |
+| 9:30 am |  Noon    | All | MPI 2.2 and 3.0 Implementation Tickets and Planning |
+| Noon    |  1:00 pm | '''-- Lunch --''' | |
+| 1:00 pm |  2:00 pm | ORNL | Hierarchical Collectives discussion |
+| 2:00 pm |  3:00 pm | Oracle/Cisco/ORNL | New Process Affinity functionality |
+| 3:00 pm |  3:30 pm | '''-- Break --''' | |
+| 3:30 pm |  5:00 pm | ALL | Testing Infrastructure (MTT) |
 
  * **Wednesday, May 4** (*Building 5100 Room 262*)
     * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163632262&UID=0&PW=NODhhMzZjZmUy&RT=MiMxMQ%3D%3D
 
-|| **Start** || **End** || **Leader** || **Topic** ||
-|| 9:00 am ||  Noon    || IBM/All || Threading Design ||
-|| Noon    ||  1:00 pm || '''-- Lunch --''' || ||
-|| 1:00 pm ||  2:00 pm || NVIDIA || CUDA Support ||
-|| 2:00 pm ||  3:00 pm || Cisco || ORTE Development Update ||
-|| 3:00 pm ||  3:30 pm || '''-- Break --''' || ||
-|| 3:30 pm ||  5:00 pm || ORNL || Runtime integration discussion ||
+| **Start** | **End** | **Leader** | **Topic** |
+|---|---|---|---|
+| 9:00 am |  Noon    | IBM/All | Threading Design |
+| Noon    |  1:00 pm | '''-- Lunch --''' | |
+| 1:00 pm |  2:00 pm | NVIDIA | CUDA Support |
+| 2:00 pm |  3:00 pm | Cisco | ORTE Development Update |
+| 3:00 pm |  3:30 pm | '''-- Break --''' | |
+| 3:30 pm |  5:00 pm | ORNL | Runtime integration discussion |
 
  * **Thursday, May 5** (*Building 5700 Room L202*)
     * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163631762&UID=0&PW=NNjViYWMyMzA2&RT=MiMxMQ%3D%3D
 
-|| **Start** || **End** || **Leader** || **Topic** ||
-|| 9:00 am ||  Noon    || IBM/All || Threading Design (as needed) ||
-|| 10:30 am || 11:00 am || ORNL/Cisco || MPI Extensions Update ||
-|| Noon    ||  1:00 pm || '''-- Lunch --''' || ||
-|| 1:00 pm ||  2:00 pm || LANL/Cisco/UTK || ORTE Shared Memory Update ||
-|| 2:00 pm ||  3:00 pm || All || Wrap up and next steps discussion ||
-|| 3:00 pm ||  3:30 pm || '''-- Break --''' || ||
-|| 3:30 pm ||  5:00 pm || ORNL || Fault tolerance feature development and integration ||
+| **Start** | **End** | **Leader** | **Topic** |
+|---|---|---|---|
+| 9:00 am |  Noon    | IBM/All | Threading Design (as needed) |
+| 10:30 am | 11:00 am | ORNL/Cisco | MPI Extensions Update |
+| Noon    |  1:00 pm | '''-- Lunch --''' | |
+| 1:00 pm |  2:00 pm | LANL/Cisco/UTK | ORTE Shared Memory Update |
+| 2:00 pm |  3:00 pm | All | Wrap up and next steps discussion |
+| 3:00 pm |  3:30 pm | '''-- Break --''' | |
+| 3:30 pm |  5:00 pm | ORNL | Fault tolerance feature development and integration |
 
 Results of Discussions
 -----

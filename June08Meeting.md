@@ -12,30 +12,24 @@ Logistics
 Schedule (loose)
 -----
 
- * All times PDT
-
- * Sunday, June 29, 2008
-
- || 09:00-12:00 || Point-to-point
- || 12:00-13:00 || Lunch
- || 13:00-15:00 || Collectives
- || 15:00-16:00 || MTT performance tracking
- || 16:00-16:30 || Thread safety
- || 16:30-17:00 || Windows update
-
- * Monday, June 30, 2008
-
- || 08:00-10:00 || Open MPI 1.3 TRAC ticket review (concall)
- || 10:00-11:00 || Open MPI 1.4 discussion
- || 11:00-11:30 || MPI 2.1 certification issues
- || 11:30-12:00 || Sun Studio Analyzer demo (MPI States)
- || 12:00-13:00 || Pizza lunch with Analyzer team
-
- * Wednesday, July 2, 2008
-
- || 13:00-14:00 || Supercomputing 08 planning
- || 14:00-16:00 || MPI 3.0 experimental feature integration
- || 16:00-17:00 || Kickoff code stability discussion
+* All times PDT
+* Sunday, June 29, 2008
+  * 09:00-12:00: Point-to-point
+  * 12:00-13:00: Lunch
+  * 13:00-15:00: Collectives
+  * 15:00-16:00: MTT performance tracking
+  * 16:00-16:30: Thread safety
+  * 16:30-17:00: Windows update
+* Monday, June 30, 2008
+  * 08:00-10:00: Open MPI 1.3 TRAC ticket review (concall)
+  * 10:00-11:00: Open MPI 1.4 discussion
+  * 11:00-11:30: MPI 2.1 certification issues
+  * 11:30-12:00: Sun Studio Analyzer demo (MPI States)
+  * 12:00-13:00: Pizza lunch with Analyzer team
+* Wednesday, July 2, 2008
+  * 13:00-14:00: Supercomputing 08 planning
+  * 14:00-16:00: MPI 3.0 experimental feature integration
+  * 16:00-17:00: Kickoff code stability discussion
 
 General issues
 -----
@@ -83,4 +77,3 @@ Future planning
  - Discussion of v1.4 issues: The items for future versions should be identified; missed 1.3 items re-evaluated, how/when they can be implemented, whether there are obstacles in the current code base.
 
  - SC planning: Booth Talks / Presentations / demos TBD.
-
