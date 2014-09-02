@@ -24,31 +24,32 @@ When classifying your IDs, please remember the following:
  
 I (Jeff) see some truly ancient SVN IDs on here.  I took a swipe at some obvious names that should probably be removed (based on personal knowledge / memory of these people moving, no longer being involved in OMPI, etc.) and marked them with a (*).  Feel free to accept or discard my suggestion -- it's a suggestion only.
 
-||=**Organization**=||=**Keep SVN write access**=||=**Remove SVN write access**=||=**Still need to classsify these IDs**=||
-|| Allinea || || || dslecomber(*), mark_allinea(*) ||
-|| Bull || || || derbeyn(*), sjeaugey(*) ||
-|| Cisco || jsquyres || || ||
-|| Dresden || bwesarg, jurenz, knuepfer || || ||
-|| HDF || || ||  mschaara(*) (left over from UH) ||
-|| HFT Stuttgart || rusraink || ||  ||
-|| HLRS || hpcchris, shiqing || hpckdich || ||
-|| IBM || bbenton, cyeoh, jnysal || || ||
-|| Indiana U || adkulkar, dikim2, lums || abbyz (same as adkulkar? (yes!)) || ||
-|| LANL || hjelmn, rhc, samuel || ||  ||
-|| LLNL || || ||  afriedle(*) ||
-|| Mellanox || kliteyn, miked, vasily, yosefe, yaeld, rlgraham || Gil, sharonm, lennyve ||  ||
-|| Myricom || || ||  csbell(*), patrick(*) ||
-|| Northeastern U || || ||  bricka ||
-|| NVIDIA || rolfv || || ||
-|| Oracle || eugene, tdd || ||  Anya(*), dkerr(*), dlacher(*), emallove(*), karenn(*), lenbo(*) ||
-|| OGC || || ||  jdmason(*), swise ||
-|| ORNL ||pasha manjugv || ||  gshipman(*), koenig(*), matney, scottatchley(*) (left over from Myri), lb7(*), valleegr(*) ||
-|| QLogic || || ||  apant(*), pmlatifi(*) ||
-|| Sandia || brbarret, rbbrigh, ktpedre, mjleven, memoryhole || lglenden ||  ||
-|| U British Columbia || || ||  penoff(*), humaira(*) ||
-|| U Houston ||edgar, vvenkatesan || || ||
-|| U Tennessee Knoxville || bouteill, bosilca, herault, wbland || coti(*), lemarini || ||
-|| U Wisconsin || || ||  jjhursey (pending) ||
-|| UIUC || || ||  htor(*) (left over from IU) ||
-|| **Unknown affiliation** || || timattox || wyu(*) ||
-|| **Unknown** || || ||  fhaensel(*), jruscio(*), mheffner(*), morrone(*), sboehm(*) ||
+| **Organization** | **Keep SVN write access** | **Remove SVN write access** | **Still need to classsify these IDs** |
+|---|---|---|---|
+| Allinea | | | dslecomber(*), mark_allinea(*) |
+| Bull | | | derbeyn(*), sjeaugey(*) |
+| Cisco | jsquyres | | |
+| Dresden | bwesarg, jurenz, knuepfer | | |
+| HDF | | |  mschaara(*) (left over from UH) |
+| HFT Stuttgart | rusraink | |  |
+| HLRS | hpcchris, shiqing | hpckdich | |
+| IBM | bbenton, cyeoh, jnysal | | |
+| Indiana U | adkulkar, dikim2, lums | abbyz (same as adkulkar? (yes!)) | |
+| LANL | hjelmn, rhc, samuel | |  |
+| LLNL | | |  afriedle(*) |
+| Mellanox | kliteyn, miked, vasily, yosefe, yaeld, rlgraham | Gil, sharonm, lennyve |  |
+| Myricom | | |  csbell(*), patrick(*) |
+| Northeastern U | | |  bricka |
+| NVIDIA | rolfv | | |
+| Oracle | eugene, tdd | |  Anya(*), dkerr(*), dlacher(*), emallove(*), karenn(*), lenbo(*) |
+| OGC | | |  jdmason(*), swise |
+| ORNL |pasha manjugv | |  gshipman(*), koenig(*), matney, scottatchley(*) (left over from Myri), lb7(*), valleegr(*) |
+| QLogic | | |  apant(*), pmlatifi(*) |
+| Sandia | brbarret, rbbrigh, ktpedre, mjleven, memoryhole | lglenden |  |
+| U British Columbia | | |  penoff(*), humaira(*) |
+| U Houston |edgar, vvenkatesan | | |
+| U Tennessee Knoxville | bouteill, bosilca, herault, wbland | coti(*), lemarini | |
+| U Wisconsin | | |  jjhursey (pending) |
+| UIUC | | |  htor(*) (left over from IU) |
+| **Unknown affiliation** | | timattox | wyu(*) |
+| **Unknown** | | |  fhaensel(*), jruscio(*), mheffner(*), morrone(*), sboehm(*) |

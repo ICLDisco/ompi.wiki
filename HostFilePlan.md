@@ -27,21 +27,25 @@ together.
 
 This table shows how things work in the absence of a RM.
 
-|| How host and hostfile behave without RM                                                   ||
-|| '''--host'''  || '''--hostfile'''  || **Result**                                        ||
-|| unset         ||   unset           || job is run on mpirun node with np=1                 ||
-|| set           ||   unset           || host defines resource list                          ||
-|| unset         ||   set             || hostfile defines resource list                      ||
-|| set           ||   set             || hostfile defines resource list, host defines filter ||
+How host and hostfile behave without RM:
+
+| `--host`  | `--hostfile` | **Result**                                        |
+|---|---|---|
+| unset         |   unset           | job is run on mpirun node with np=1                 |
+| set           |   unset           | host defines resource list                          |
+| unset         |   set             | hostfile defines resource list                      |
+| set           |   set             | hostfile defines resource list, host defines filter |
 
 This table shows how things should work when running within a RM
 
-|| How host and hostfile behave with RM                                                      ||
-|| '''--host'''  || '''--hostfile'''  || **Result**                                        ||
-|| unset         ||   unset           || job is run on all resources defined by RM           ||
-|| set           ||   unset           || host defines filter to RM resource list             ||
-|| unset         ||   set             || hostfile defines filter to RM resource list         ||
-|| set           ||   set             || host and hostfile define filter to RM resource list ||
+How host and hostfile behave with RM:
+
+| `--host`  | `--hostfile`  | **Result**                         |---|---|---|
+               |
+| unset         |   unset           | job is run on all resources defined by RM           |
+| set           |   unset           | host defines filter to RM resource list             |
+| unset         |   set             | hostfile defines filter to RM resource list         |
+| set           |   set             | host and hostfile define filter to RM resource list |
 
 To reiterate the points called out by the above tables, we walk through eight cases.
 
