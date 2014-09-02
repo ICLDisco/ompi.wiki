@@ -16,7 +16,7 @@ Note: N/A means that the Forum ticket was for a text change with no impact on an
 
 Completed:
 
-  |= Forum Ticket                                                =|= Ticket =|= Summary                                                         =|= Status  =|= Owner =|
+| Forum Ticket                                                | Ticket | Summary                                                         | Status  | Owner |
 |---|---|---|---|---|
   | [38](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/38)     |  Completed | matched probe/receive                                             | Completed | Brian   |
   | [109](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/109) |  Completed | Nonblocking collective operations                                 | Completed (1.7.4) | hjelmn |
