@@ -91,9 +91,19 @@ We may want to do a comparison between static and dynamic libraries.
 OTHER CONSIDERATIONS
 -----
 
-Jeff Squyres says ''"Ralph was seeing a *huge* performance boost at scale on the LANL RoadRunner machine even in the 1.2.x series when using mpi_preconnect_oob=1.  So for the ompi_noop tests, you might want to test with mpi_preconnect_oob for both 0 and 1, and then mpi_preconnect_all for 0 and 1 (which does an OOB preconnect followed by an MPI preconnect)"''
+Jeff Squyres says
 
-Ralph Castain says ''"You may well find that the OOB preconnect options actually hurt with 1.3 while helping 1.2.x"''
+> Ralph was seeing a *huge* performance boost at scale on the LANL
+> RoadRunner machine even in the 1.2.x series when using
+> mpi_preconnect_oob=1.  So for the ompi_noop tests, you might want to
+> test with mpi_preconnect_oob for both 0 and 1, and then
+> mpi_preconnect_all for 0 and 1 (which does an OOB preconnect
+> followed by an MPI preconnect)
+
+Ralph Castain says
+
+> You may well find that the OOB preconnect options actually hurt with
+> 1.3 while helping 1.2.x
 
 Do not use the ORTE internal timings as it is not very useful.
 
@@ -184,7 +194,7 @@ Work continues to reduce the modex time through a series of steps that should be
 RESULTS (r17976, Sun Ranger, 3/31/2008)
 -----
 
-Per Pak (reference attached file ORTE_Startup_TACC_Ranger_Summary.pdf):
+Per Pak (reference attached file [PDF file](ORTE_Startup_TACC_Ranger_Summary.pdf)):
 
 The comparisons are done between trunk r17976 and v1.2.4. I've made 
 approximately 10-15 runs for each data point, so the number ended up in 
@@ -250,8 +260,6 @@ Graphs
 ![](RRZ-mpi-infin-2ppn.png)
 
 ![](RRZ-1.3-minfin-8ppn.png)
-
-![](ORTE_Startup_TACC_Ranger_Summary.pdf)
 
 ![](RRZ-gather2-byproc.png)
 
