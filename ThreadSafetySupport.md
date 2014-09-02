@@ -23,6 +23,7 @@ IU
     * MPI: r15957 w/ --enable-mpi-threads
     * Tests: built with pthreads and ran with defaults (no arguments)
     * System: Thor: Dual processor Xeon(32 bit) w/ hyperthreading, running on 8 nodes, 2 ppn
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |MT_sendrecv   |All      |gm,self     |Pass  | |
@@ -68,6 +69,7 @@ Sun
     * MPI: built r15584 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads (and lock init fix)
     * Tests: built with Solaris Threads and ran with defaults (no arguments)
     * System: Solaris 10/x86
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |mt_sendrecv   |All      |tcp,sm,self|Pass  | |
@@ -88,10 +90,12 @@ Sun
 |
 |mt_wincache   |         |tcp,self   |Pass  | |
 |mt_f2c_c2f   |         |tcp,self   |Pass  | |
+
   * Threads Tests
     * MPI: built r15936 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: built with Solaris Threads and ran with defaults (no arguments)
     * System: Solaris 10/x86
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |mt_sendrecv   |All      |tcp,self|Fail  |np=2 hangs, np=4 segv's in tuned collectives |
@@ -110,10 +114,12 @@ Sun
 |mt_win        |         |tcp,self   |Fail  |fails with MPI_ERR_RMA_SYNC error message |
 |mt_wincache   |         |tcp,self   |Pass  | |
 |mt_f2c_c2f   |         |tcp,self   |Pass  | |
+
   * Threads Tests
     * MPI: built r16064 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: built with Solaris Threads and ran with defaults (no arguments)
     * System: Solaris 10/x86
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |mt_sendrecv   |All      |tcp,self|Fail  |np=2&4 hangs |
@@ -132,10 +138,12 @@ Sun
 |mt_win        |         |tcp,self   |Fail  |fails with MPI_ERR_RMA_SYNC error message |
 |mt_wincache   |         |tcp,self   |Pass  | |
 |mt_f2c_c2f   |         |tcp,self   |Pass  | |
+
   * Threads Tests
     * MPI: built r16237 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: built with Solaris Threads and ran with defaults (no arguments)
     * System: Solaris 10/x86
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |mt_sendrecv   |All      |tcp,self|Fail  |np=2&4 hangs |
@@ -154,10 +162,12 @@ Sun
 |mt_win        |         |tcp,self   |Fail  |fails with MPI_ERR_RMA_SYNC error message |
 |mt_wincache   |         |tcp,self   |Pass  | |
 |mt_f2c_c2f   |         |tcp,self   |Pass  | |
+
  * Threads Tests
     * MPI: built r16237 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: built with Solaris Threads and ran with defaults (no arguments)
     * System: Solaris 10/x86
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |mt_sendrecv   |All      |sm,self|Pass  | |
@@ -190,6 +200,7 @@ HLRS
     * MPI: built r15661 w/ --enable-mpi-threads --enable-progress-threads
     * Tests: ran with defaults (no arguments)
     * System: Linux EMT64t
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |MT_sendrecv   |All      |tcp,self    |Pass  | |
@@ -225,6 +236,7 @@ HLRS
     * MPI: built r15936 w/ --enable-mpi-threads
     * Tests: ran with defaults (no arguments)
     * System: Linux EMT64t 2nodes/ 4 processes
+
 |Test Group    |Test Name|BTLs        |Status|Detail|
 |---|---|---|---|---|
 |MT_sendrecv   |All      |tcp,self    |Failed  | segvfault |
@@ -274,6 +286,7 @@ IBM
     * MPI: built r15980 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: ran with defaults (no arguments)
     * System: PPC64/SLES10/eHCA, 2 nodes, np=6 (3 processes/node)
+
 |Test Group    |Test Name|BTLs            |Status|Detail|
 |---|---|---|---|---|
 |MT_sendrecv   |All      |tcp,sm,self     |Pass  | |
@@ -313,6 +326,7 @@ IBM
     * MPI: built r15980 w/ --enable-mpi-threads --with-threads=posix --disable-progress-threads
     * Tests: ran with defaults (no arguments)
     * System: x86_64/Fedora 7/mthca, 2 nodes, np=4 (2 processes/node)
+
 |Test Group    |Test Name|BTLs            |Status|Detail|
 |---|---|---|---|---|
 |MT_sendrecv   |All      |tcp,sm,self     |Pass  | |
