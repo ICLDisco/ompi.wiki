@@ -1,4 +1,7 @@
-The following is a rough outline of how bugs are managed in a given release series:
+'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB'''
+
+The following is a rough outline of how bugs are managed in a given
+release series:
 
  * Working assumptions
    * Bugs with Priorities of blocker, critical or major

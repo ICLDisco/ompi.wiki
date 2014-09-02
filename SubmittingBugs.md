@@ -1,6 +1,7 @@
-
 Submitting Bugs and Enhancements
 =====
+
+'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT'''
 
 Currently, only authenticated Open MPI developers can submit bugs.  Login and then click on the "New Ticket" button in the top-right navigation.
 
