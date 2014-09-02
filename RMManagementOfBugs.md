@@ -1,4 +1,4 @@
-'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB'''
+**THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT**
 
 The following is a rough outline of how bugs are managed in a given
 release series:

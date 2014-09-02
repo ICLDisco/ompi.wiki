@@ -1,7 +1,7 @@
 Making SVN commit messages affect Trac tickets
 =====
 
-'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT'''
+**THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT**
 
 It is is fun and useful to have SVN commit messages directly affect
 Trac tickets.  From within a SVN commit message, you can do one of two

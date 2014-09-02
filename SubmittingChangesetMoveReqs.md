@@ -1,7 +1,7 @@
 Submitting Changeset Move Requests (CMRs)
 =====
 
-'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB'''
+**THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT**
 
 Since only gatekeepers have write permissions to release branches in the Open MPI repository, developers must submit "changeset move requests" (CMR) to get commits on release branches.  CMRs are just like normal tickets except that they have the special '''"changeset move request"''' type (as opposed to "defect" or "enhancement").  Be sure to select this type when creating your ticket, or the gatekeepers may not notice it (and your code may not get moved to the release branches). 
 

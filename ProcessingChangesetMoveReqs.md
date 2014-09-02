@@ -1,7 +1,7 @@
 Processing Changeset Move Requests (CMRs) a.k.a Gatekeeper HOWTO
 =====
 
-'''THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT'''
+**THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT**
 
 Since only gatekeepers have write permissions to release branches in the Open MPI repository, developers must [[submit "changeset move requests" (CMR)|SubmittingChangesetMoveReqs]] to get commits on release branches.  CMRs are just like normal tickets except that they have the special '''"changeset move request"''' type (as opposed to "defect" or "enhancement").  This wiki page will document what are the best practices for actually performing the gatekeeper duties with respect to CMRs.
 
