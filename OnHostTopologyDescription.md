@@ -41,7 +41,7 @@ To begin we will have a new framework (possibly named *carto*), likely with a se
 For example, the linux component will have top-level functionality for creating a graph representing cores in the system.   It will also contain a set of additional "discovery" functions can be registered to find other relevant resources (such as NICs), perhaps by probing the /sys and/or /proc filesystems, or using other mechanisms as appropriate.  Each discovery function is capable of traversing an existing graph (e.g., the map of already-discovered cores and busses) and anotating the graph by adding new nodes incident to existing "core" nodes. 
 
 The following definitions may be helpful: 
-```
+```C
 enum opal_carto_base_node_type_t { 
    OPAL_CARTO_NODE_CORE,
    OPAL_CARTO_NODE_NIC,

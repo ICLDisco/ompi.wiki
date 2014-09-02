@@ -6,7 +6,7 @@ Operation Pineapple: A runtime interposition project
 
 See the attached slides for more details. attachment:Pineapple-Teleconf.pdf
 
-BitBucket Branch:  
+BitBucket Branch:
   https://bitbucket.org/jjhursey/ompi-pineapple
 
 Build Options
@@ -59,7 +59,7 @@ autogen flags  | configure flags  | OMPI Layer | Pineapple      | ORTE Layer | O
 {vanilla}      | --with-orte      |     X      | External ORTE  |     X      |  X   |
 {vanilla}      | --with-orte=PATH |     X      | External ORTE  |     X      |  X   |
 ```
-The reason for the error below is that the user requested a build of Open MPI without ORTE. Open MPI can build and install ORTE and not use ORTE in that build. However, this is probably not what the user intended. So print an error and stop. 
+The reason for the error below is that the user requested a build of Open MPI without ORTE. Open MPI can build and install ORTE and not use ORTE in that build. However, this is probably not what the user intended. So print an error and stop.
 ```
 autogen flags  | configure flags  | OMPI Layer | Pineapple      | ORTE Layer | OPAL |
 ---------------+------------------+------------+----------------+------------+------+
@@ -69,16 +69,16 @@ autogen flags  | configure flags  | OMPI Layer | Pineapple      | ORTE Layer | O
 
 These flags can be passed to `autogen.pl`, and used in combination.
 
-* **Default**: Vanilla Build (default if you specify nothing on the command line)  
+* **Default**: Vanilla Build (default if you specify nothing on the command line)
  Builds the OMPI/Pinapple/ORTE/OPAL stack from the Open MPI tree.
 
-* '''`--no-ompi`'''  
+* `--no-ompi`
  Build Open MPI without the OMPI layer. Stack to be built: Pineapple, ORTE, OPAL
 
-* '''`--no-orte`'''  
+* `--no-orte`
  Builds Open MPI without the Internal ORTE layer in the tree. An External ORTE *may* still be linked in as an externally built library. Stack to be built: OMPI, Pineapple, OPAL
 
-* '''`--no-pineapple`''' (Note: this implies `--no-ompi`)  
+* `--no-pineapple` (Note: this implies `--no-ompi`)
  Build Open MPI without the Pineapple and OMPI layers. Stack to be built: ORTE, OPAL
 
 ### Configure Flags
@@ -88,32 +88,32 @@ These flags can be passed to `configure`.
 * Vanilla (default if you specify nothing on the command line)
  Builds the OMPI/Pinapple/ORTE/OPAL stack from the Open MPI tree.
 
-* `--without-rte-support`  
+* `--without-rte-support`
   This option build the Internal ORTE in a *minimal* mode for specialized environments. It would be nice if we could eliminate this option by extending the Pineapple layer as necessary. This would allow the ORTE project to remove this logic, but that is future work.
-  * If autogen **was** passed the `--no-orte` option:   
+  * If autogen **was** passed the `--no-orte` option:
     Then the configure script will ignore this option (it is defined by ORTE config)
-  * If autogen **was not** passed the `--no-orte` option:   
+  * If autogen **was not** passed the `--no-orte` option:
     Then the configure script will build the Internal ORTE in 'minimal' support mode - as it does today.
 
-* `--with-orte`  
+* `--with-orte`
   Build with External ORTE support. If the External ORTE is not found, then the configuration will fail.
-  * If autogen **was** passed the `--no-orte` option:   
+  * If autogen **was** passed the `--no-orte` option:
     Then the configure script will look for an External ORTE in the default search path. If not found, then error out.
-  * If autogen **was not** passed the `--no-orte` option:   
+  * If autogen **was not** passed the `--no-orte` option:
     Then the configure script will error out and print a message.
 
-* `--with-orte=PATH` and `--with-orte-libdir=LIBPATH`  
+* `--with-orte=PATH` and `--with-orte-libdir=LIBPATH`
   Build with External ORTE support from a pre-installed location specified as PATH. If the External ORTE is not found, then the configuration will fail.
-  * If autogen **was** passed the `--no-orte` option:   
+  * If autogen **was** passed the `--no-orte` option:
     Then the configure script will look for an External ORTE in the default search path. If not found, then error out.
-  * If autogen **was not** passed the `--no-orte` option:   
+  * If autogen **was not** passed the `--no-orte` option:
     Then the configure script will error out and print a message.
 
-* `--without-orte`  
-  Build without ORTE support. Should be used with `autogen.pl --no-orte` 
-  * If autogen **was** passed the `--no-orte` option:   
+* `--without-orte`
+  Build without ORTE support. Should be used with `autogen.pl --no-orte`
+  * If autogen **was** passed the `--no-orte` option:
     Then the configure script will build Open MPI without ORTE.
-  * If autogen **was not** passed the `--no-orte` option:   
+  * If autogen **was not** passed the `--no-orte` option:
     Then the configure script will error out and print a message.
 
 External RTE Support
@@ -139,7 +139,7 @@ autogen flags  | configure flags  | OMPI Layer | Pineapple      | ORTE Layer | O
 
 (4) Build and install your RTE somewhere on the system. Say in $PATH_TO_MYRTE.
 
-(5) Configure Open MPI with your 
+(5) Configure Open MPI with your
 ```
 ./autogen.sh --no-orte && \
 ./configure --prefix=$INSTALLDIR --with-myrte=$PATH_TO_MYRTE && \
@@ -156,26 +156,26 @@ To Do
 
 ### Known broken:
 
- * Windows Build::  
+ * Windows Build::
    It should not be too bad to cleanup, but I don't know anything about that build system to confidently make the changes needed.
- * C/R functionality:  
+ * C/R functionality:
    I tried to convert some of the functionality, but could not get to all functionality. In some places the ORTE API used was already a version behind. So this code path needs updating.
 
 ### Might need work:
 
- * Java bindings:  
+ * Java bindings:
    This should be ok, but someone should check it.
- * Vampir trace support:  
+ * Vampir trace support:
    This needs to be checked.
 
 Future Work
 -----
 
- * **Rework `ompi_info`**:  
+ * **Rework `ompi_info`**:
    Fix `ompi_info` to work more generally. So that we do not have to list all frameworks in the file. autogen.pl should be able to help here. This will reduce its dependance on the ORTE and OMPI layers - really could just be an OPAL tool. The component init/finalize routines will get tricky.
- * **External ORTE Builds**:  
+ * **External ORTE Builds**:
    Fix and cleanup the external build of ORTE (`--with-orte=PATH`) capability.
- * '''`--without-rte-support`''':  
+ * `--without-rte-support`:
    For the environments that rely on the `--without-rte-support` option, we should look at providing a pineapple component to support that environment.
- * **Hide `pineapple_process_info`**:  
+ * **Hide `pineapple_process_info`**:
    Consider hiding the `pineapple_process_info` structure part of the component interface. This reduces the number of global variables exposed out of the Pineapple layer.
