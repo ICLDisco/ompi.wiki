@@ -1,5 +1,0 @@
-
-Open RTE use cases
-=====
-
-This is for RTE use cases, and diagrams showing how the frameworks interact in different use cases.
