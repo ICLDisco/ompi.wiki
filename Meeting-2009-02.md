@@ -34,7 +34,7 @@ Several of these topics overlap considerably, so the discussion may range widely
 Agenda
 -----
 
-  * Review of Dec meeting action item status. What has been done, what remains to be done, are we going to do them? A quick summary is provided below - see the [[wiki page|Dec08MeetingNotes]] for the full meeting notes.
+  * Review of Dec meeting action item status. What has been done, what remains to be done, are we going to do them? A quick summary is provided below - see the [[wiki page|Meeting-2008-12-notes]] for the full meeting notes.
     * Fully routable RML communications.
       1. Static ports have been completely enabled for both daemons and processes in the trunk
       2. Daemons still callback to mpirun upon startup, but do so along the routed pathways instead of direct when static ports are available
@@ -130,11 +130,11 @@ Results of Discussions
 
  * Pertaining the BTL move:
    1. We discussed the possibility to have a runtime-loadable `mca` called `rsl`, which loads an RTE (basically two implementations, one called `orte`, one called `stci`). See picture below. Due to the complexity of the changes in the ompi layer and still the  dependency of onet/orte, this was discarded.   
-!(louisville_img_3890.jpg)
+![](louisville_img_3890.jpg)
    2. The consensus on Friday morning was to have a compile-time exchange via `#defines` for all relevant orte variables/structures/error-values and base onet on top of orte. We agreed to have a global `rte.h`, which would do the necessary redefinitions in the case of `stci` (see picture and the architecture diagram in the PDF below)...  
 In the case of the RTE calling back into the onet layer we agreed to register BTL functions in order to upcall from `stci` into `stci` for communication purposes...   
-!(louisville_img_3893.jpg)
-![Link to PDF](ompi_onet-2009.02.27.pdf)
+![](louisville_img_3893.jpg)
+[[Link to PDF|ompi_onet-2009.02.27.pdf]]
 
  * Another important item of the above diagram is an external rte.h header:
    1. We agreed to have some build system magic with the end goal such that STCI will be able to use an unmodified OMPI tarball/SVN checkout/whatever.  Specifically:
