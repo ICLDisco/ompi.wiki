@@ -50,8 +50,19 @@ Developer Information
    * [[Modex-less Launches: How to get faster and more scalable launches|ModexlessLaunch]]
    * [[Process placement|ProcessPlacement]]
 
- * Using Trac and Subversion
-   * [[How to make SVN commit messages affect Trac tickets|TracSVNCommitMessages]]
+ * Using Trac and Git
+   * [[Initial Git setup|InitialGitSetup]]
+   * [[Open MPI Git best practices|GitBestPractices]]
+   * Awesome flow chart (how to get out of Git messes)....more here, link to http://justinhileman.info/article/git-pretty/
+
+
+
+
+
+
+
+
+   * [[How to make Git (Github) commit messages affect Github issues|TracSVNCommitMessages]]
    * [[How to submit a bug or enhancement|SubmittingBugs]]
    * [[How to submit a changeset move request (CMR)|SubmittingChangesetMoveReqs]]
    * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]

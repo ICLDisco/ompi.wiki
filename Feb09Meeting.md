@@ -130,11 +130,11 @@ Results of Discussions
 
  * Pertaining the BTL move:
    1. We discussed the possibility to have a runtime-loadable `mca` called `rsl`, which loads an RTE (basically two implementations, one called `orte`, one called `stci`). See picture below. Due to the complexity of the changes in the ompi layer and still the  dependency of onet/orte, this was discarded.   
-![](louisville_img_3890.jpg)
+!(louisville_img_3890.jpg)
    2. The consensus on Friday morning was to have a compile-time exchange via `#defines` for all relevant orte variables/structures/error-values and base onet on top of orte. We agreed to have a global `rte.h`, which would do the necessary redefinitions in the case of `stci` (see picture and the architecture diagram in the PDF below)...  
 In the case of the RTE calling back into the onet layer we agreed to register BTL functions in order to upcall from `stci` into `stci` for communication purposes...   
-![](louisville_img_3893.jpg)   
-![](ompi_onet-2009.02.27.pdf)
+!(louisville_img_3893.jpg)
+![Link to PDF](ompi_onet-2009.02.27.pdf)
 
  * Another important item of the above diagram is an external rte.h header:
    1. We agreed to have some build system magic with the end goal such that STCI will be able to use an unmodified OMPI tarball/SVN checkout/whatever.  Specifically:

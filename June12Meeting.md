@@ -18,7 +18,7 @@ Logistics
    * Fri, June 8, 2012: 8am-12pm US Pacific time, [Cisco building 2, 3800 Zanker Rd, San Jose, CA 95134](http://goo.gl/maps/O3rt)   
    There is a receptionist in Cisco building 2. He will notify Jeff when you arrive.
 
-![](ompi-cisco-meeting-june-2012-finished.jpg)
+!(ompi-cisco-meeting-june-2012-finished.jpg)
 
 Attendees:
 
