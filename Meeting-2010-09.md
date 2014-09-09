@@ -6,8 +6,7 @@ Logistics
   * Time: Wednesday 1pm-5pm, Thursday+Friday 9am-5pm GMT
   * Location: HLRS, Stuttgart, Germany (see below)
 
-Videoconferencing is available via WebEx: https://cisco.webex.com/cisco/j.php?ED=148264692&UID=484033237   
-Password: 1111
+(stale webex link)
 
 Details on location
 -----
