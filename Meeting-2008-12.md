@@ -1,4 +1,3 @@
-
 Dec 2008 OMPI-RTE Developer's Meeting
 =====
 
