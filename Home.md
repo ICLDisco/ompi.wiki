@@ -2,7 +2,7 @@ Open MPI Wiki
 =====
 
 * Known Issues
-  * [["1.7 series"|KnownIssues1.7]]
+  * [[1.7 series|KnownIssues1.7]]
 
 Developer Information
 -----
