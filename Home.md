@@ -1,9 +1,6 @@
 Open MPI Wiki
 =====
 
-* Known Issues
-  * [[1.7 series|KnownIssues1.7]]
-
 Developer Information
 -----
 
@@ -32,7 +29,6 @@ Developer Information
    * Specific Ports:
      * [[Microsoft Windows|WindowsPort]]
      * [[Cray XT-3/XT-4|CrayXT3]]
-   * [[Cross Compiling|CrossCompiling]]
 
  * Features
    * [[Generic symbol visibility support|Visibility]]
