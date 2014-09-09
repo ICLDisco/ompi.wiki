@@ -1,4 +1,3 @@
-
 June 2014 OMPI Developer's Meeting
 =====
 
@@ -59,7 +58,7 @@ RESOLVED
 
  * Setup an OMPI-level thread that progresses its own libevent?  Concrete case for it: usnic BTL does this.  Nathan said he should probably convert the SCIF BTL progress thread to use its own libevent (since there's a public API to get the SCIF fd).  And the openib BTL could use a libevent, too (would simplify a bunch of the old code there).  All of these could share a common thread and a common libevent, rather than each of them spinning up their own thread+libevent.
     * Jeff volunteered to code this up.
-    * '''...after the meeting:''' we decided not to do this.  Reasons:
+    * **...after the meeting:** we decided not to do this.  Reasons:
        * it's not terrible to have multiple blocking threads
        * it's not terrible for each entity to have its own libevent base
        * let's gain some more experience with multiple blocking threads; we can always consolidate libevents later, if we want to
