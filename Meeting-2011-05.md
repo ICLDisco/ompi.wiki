@@ -18,7 +18,7 @@ Hotels
 -----
 
  * [Oak Ridge Hotels](http://www.ornl.gov/ornlhome/hotels.shtml)
- * There are other hotels in the Turkey Creek/West Knoxville area that are also relatively close to the lab. ([http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Hotels+near+Turkey+Creek,+Knoxville,+TN&aq=0&sll=35.921613,-84.085966&sspn=0.028359,0.026565&gl=us&ie=UTF8&hq=Hotels&hnear=Turkey+Creek,+Knoxville,+Tennessee+37934&t=h&z=14 Google Map])
+ * There are other hotels in the Turkey Creek/West Knoxville area that are also relatively close to the lab. ([Google Map](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Hotels+near+Turkey+Creek,+Knoxville,+TN&aq=0&sll=35.921613,-84.085966&sspn=0.028359,0.026565&gl=us&ie=UTF8&hq=Hotels&hnear=Turkey+Creek,+Knoxville,+Tennessee+37934&t=h&z=14))
 
 Topics
 -----
@@ -79,7 +79,7 @@ Below is a *sketch* of the agenda. It will be finalized the week before the meet
 
  * **Tuesday, May 3** (*Building 5100 Room 262*)  
     * Note: **We will not be having the Open MPI Teleconference.**
-    * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163632252&UID=0&PW=NMDQxNzE2NjI5&RT=MiMxMQ%3D%3D
+    * Webex password: ompi, (stale link)
 
 | **Start** | **End** | **Leader** | **Topic** |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Below is a *sketch* of the agenda. It will be finalized the week before the meet
 | 3:30 pm |  5:00 pm | ALL | Testing Infrastructure (MTT) |
 
  * **Wednesday, May 4** (*Building 5100 Room 262*)
-    * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163632262&UID=0&PW=NODhhMzZjZmUy&RT=MiMxMQ%3D%3D
+    * Webex password: ompi, (stale link)
 
 | **Start** | **End** | **Leader** | **Topic** |
 |---|---|---|---|
@@ -104,7 +104,7 @@ Below is a *sketch* of the agenda. It will be finalized the week before the meet
 | 3:30 pm |  5:00 pm | ORNL | Runtime integration discussion |
 
  * **Thursday, May 5** (*Building 5700 Room L202*)
-    * Webex password: ompi, https://cisco.webex.com/ciscosales/j.php?ED=163631762&UID=0&PW=NNjViYWMyMzA2&RT=MiMxMQ%3D%3D
+    * Webex password: ompi, (stale link)
 
 | **Start** | **End** | **Leader** | **Topic** |
 |---|---|---|---|

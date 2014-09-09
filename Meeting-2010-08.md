@@ -18,7 +18,7 @@ Details on location
       Nobelstrasse 19
       70569 Stuttgart
 ```
- * HLRS is conveniently reachable by S-Bahn (local train) and by foot from the S-Bahn station and the EuroMPI conference hotel (see below) or check    [http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Nobelstra%C3%9Fe+19,+Stuttgart,+Deutschland&sll=37.0625,-95.677068&sspn=52.020054,135.263672&ie=UTF8&hq=&hnear=Nobelstra%C3%9Fe+19,+Vaihingen+70569+Stuttgart,+Germany   Google map]. Further information on [maps and directions](http://www.hlrs.de/organization/address/maps-directions/)
+ * HLRS is conveniently reachable by S-Bahn (local train) and by foot from the S-Bahn station and the EuroMPI conference hotel (see below) or check    [Google map](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Nobelstra%C3%9Fe+19,+Stuttgart,+Deutschland&sll=37.0625,-95.677068&sspn=52.020054,135.263672&ie=UTF8&hq=&hnear=Nobelstra%C3%9Fe+19,+Vaihingen+70569+Stuttgart,+Germany). Further information on [maps and directions](http://www.hlrs.de/organization/address/maps-directions/)
 
 Hotels
 -----

@@ -18,9 +18,9 @@ Logistics
   4th floor, Lake Geneva conference room (far northeast corner)  
   San Jose, CA 95134
 
-Trac unfortunately won't let me embed a Google Maps, but if you [http://maps.google.com/maps?f=q&hl=en&geocode=&q=225+E+Tasman+Dr,+San+Jose,+CA+95134&sll=38.167307,-85.499419&sspn=0.295835,0.679092&g=Louisville,+KY+40299&ie=UTF8&ll=37.415811,-121.934381&spn=0.018679,0.042443&t=h&z=15&iwloc=addr click here], you'll see the red Google pointer bubble is pointing exactly to the front door of Cisco building 3.
+Trac unfortunately won't let me embed a Google Maps, but if you [click here](http://maps.google.com/maps?f=q&hl=en&geocode=&q=225+E+Tasman+Dr,+San+Jose,+CA+95134&sll=38.167307,-85.499419&sspn=0.295835,0.679092&g=Louisville,+KY+40299&ie=UTF8&ll=37.415811,-121.934381&spn=0.018679,0.042443&t=h&z=15&iwloc=addr), you'll see the red Google pointer bubble is pointing exactly to the front door of Cisco building 3.
 
-Also, [http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&ll=37.414201,-121.93379&spn=0.004423,0.010611&t=h&z=17&msid=108119265954387802600.00045e1869e11281b9776 here's a detailed map] showing how to turn into the proper Cisco parking lot.  Look at the all the bubbles and decide which one is best for you to turn in to.
+Also, [here's a detailed map](http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&ll=37.414201,-121.93379&spn=0.004423,0.010611&t=h&z=17&msid=108119265954387802600.00045e1869e11281b9776) showing how to turn into the proper Cisco parking lot.  Look at the all the bubbles and decide which one is best for you to turn in to.
 
 Call Jeff when you reach the building and he'll come down to escort you to the conference room.  Free wireless networking access will be provided.
 

@@ -12,7 +12,7 @@ Logistics
  * TCD Maps & Directions:
      * Trinity College Dublin Maps: http://www.tcd.ie/Maps/, specifically http://www.tcd.ie/Maps/assets/pdf/pdf_tcdcampus.pdf
      * Getting from Hotel Montrose (Stillorgan Rd) to Trinity College Dublin
-       ([http://maps.google.com/maps?saddr=Montrose+Hotel+%4053.315258,-6.226704&geocode=&dirflg=&daddr=Trinity+College+Dublin&f=d&dq=Montrose+Hotel,+loc:+Stillorgan+Rd,+Dublin,+Ireland&sll=53.321468,-6.231182&sspn=0.071682,0.076595&cid=53315258,-6226704,11294994765544977831&ie=UTF8&t=h&z=14 Google-Maps]):
+       ([Google maps](http://maps.google.com/maps?saddr=Montrose+Hotel+%4053.315258,-6.226704&geocode=&dirflg=&daddr=Trinity+College+Dublin&f=d&dq=Montrose+Hotel,+loc:+Stillorgan+Rd,+Dublin,+Ireland&sll=53.321468,-6.231182&sspn=0.071682,0.076595&cid=53315258,-6226704,11294994765544977831&ie=UTF8&t=h&z=14)):
        Bus 46A leaves in front of the Hotel (see http://www.montrosehotel.ie/google_map.html) and stops outside of TCD (about 2.5 miles).
        Going from Trinity, busses that say "Belfield" (e.g., 10) go into the UCD campus (Belfield Terminus stop).
        Bus-plan for the 46A is here: http://www.dublinbus.ie/your_journey/viewer.asp?route=46A

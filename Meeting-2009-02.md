@@ -13,9 +13,9 @@ There may be dial-in portions for those who want to attend only selected portion
 Details on Cisco offices location
 -----
 
- *  12910 Shelbyville Rd, Suite 210, Louisville, KY 40243
- * [http://maps.google.com/maps?f=q&hl=en&geocode=&q=12910+shelbyville+rd&sll=38.1628,-85.520074&sspn=0.301793,0.729218&ie=UTF8&ll=38.24327,-85.516119&spn=0.009421,0.022788&z=16&iwloc=addr Google Maps of the address]
- * [http://maps.google.com/maps/ms?hl=en&geocode=&ie=UTF8&msa=0&msid=108119265954387802600.00045ef2796b98adc5143&ll=38.242191,-85.51539&spn=0.004508,0.011222&t=h&z=17 Google Maps showing the actual building (satellite) and where to turn off Shelbyville Road]
+ * 12910 Shelbyville Rd, Suite 210, Louisville, KY 40243
+ * [Google Maps of the address](http://maps.google.com/maps?f=q&hl=en&geocode=&q=12910+shelbyville+rd&sll=38.1628,-85.520074&sspn=0.301793,0.729218&ie=UTF8&ll=38.24327,-85.516119&spn=0.009421,0.022788&z=16&iwloc=addr)
+ * [Google Maps showing the actual building (satellite) and where to turn off Shelbyville Road](http://maps.google.com/maps/ms?hl=en&geocode=&ie=UTF8&msa=0&msid=108119265954387802600.00045ef2796b98adc5143&ll=38.242191,-85.51539&spn=0.004508,0.011222&t=h&z=17)
  * It's a shared office building; Cisco's office is on the 2nd floor.  If you get lost, call me.  If you're driving in on I64, Google recommends that once you get into Looieville, take I264N from I64 and then take Shelbyville Road (KY-60) east until you get to the Cisco offices.  You can do this, but there are many stoplights on Shelbyville.  Instead, it's a little faster to take 64 east and take I265N to the first exit: Shelyville Rd/KY-60 and go a short distance west to reach the Cisco offices.
  * Beware in the prior paragraph: I264 is distinct from I265.  Look on a map and it's pretty obvious: I264 is the "inner loop" in Louisville; I265 is the "outer loop".
  * Note, too, that the office building is set back from the road and not easily visible while driving -- there's no Cisco logo/sign out on the road or anything.  The turn into the office building is at a stoplight intersection that has an Applebee's restaurant on the NW corner.
@@ -24,7 +24,7 @@ Details on Cisco offices location
 Hotels
 -----
 
-You're on your own for accommodations.  There are at least 2 klumps of hotels near the Cisco offices; [http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=hotels+near+40243&sll=38.167307,-85.499419&sspn=0.288816,0.718231&g=Louisville,+KY+40299&ie=UTF8&z=13 see this Google map].  The Cisco office is right by the word "Middletown" on KY60, north of I64.
+You're on your own for accommodations.  There are at least 2 klumps of hotels near the Cisco offices; [see this Google map](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=hotels+near+40243&sll=38.167307,-85.499419&sspn=0.288816,0.718231&g=Louisville,+KY+40299&ie=UTF8&z=13).  The Cisco office is right by the word "Middletown" on KY60, north of I64.
 
 Topics
 -----

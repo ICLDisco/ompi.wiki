@@ -28,8 +28,8 @@ Attendees
 Topics
 -----
 
- * [https://cisco.webex.com/ciscosales/j.php?ED=228127932&UID=0&PW=NMzIxYTQ5ZDlh&RT=MiM0 Monday webex], pw: ompi
- * [https://cisco.webex.com/ciscosales/j.php?ED=228128127&UID=0&PW=NZTQ0ZmJkODk3&RT=MiM0 Tuesday webex], pw: ompi
+ * (stale webex link for Monday)
+ * (stale webex link for Tuesday)
 
 Monday discussions
 -----

@@ -53,7 +53,7 @@ Developer Information
  * Using Git and Github
    * [[Initial Git setup|InitialGitSetup]]
    * [[Open MPI Git best practices|GitBestPractices]]
-   * Awesome flow chart (how to get out of Git messes)....more here, link to http://justinhileman.info/article/git-pretty/
+   * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
    * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
    * [[How to submit a bug or enhancement|SubmittingBugs]]
    * [[How to submit a changeset move request (CMR)|SubmittingChangesetMoveReqs]]

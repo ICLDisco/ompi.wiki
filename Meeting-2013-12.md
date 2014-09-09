@@ -8,7 +8,7 @@ Logistics
 -----
 
  * Dates: **December 12-13, 2013**
- * Location: [https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704 Cisco office (in Rosemont), Chicago, IL USA]
+ * Location: [Cisco office (in Rosemont, Chicago, IL, USA)](https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704)
    * Free wifi will be provided.
    * Thursday: 2pm-6pm US Central time
    * Friday: 8am-3pm US Central time
@@ -32,10 +32,10 @@ Topics
 
 Primary focus will include updates on progress from June 2013 action items and planning for exascale.
 
-[Notes from the June 2013 meeting](https://svn.open-mpi.org/trac/ompi/wiki/Jun13Meeting)
+[[Notes from the June 2013 meeting|Meeting-2013-06]]
 
-[https://cisco.webex.com/ciscosales/j.php?ED=247030022&UID=0&PW=NZWE3ODRjZDU4&RT=MiM3  Webex link for Thursday] (starts at 12pm US Central time)   
-[https://cisco.webex.com/ciscosales/j.php?ED=247030107&UID=0&PW=NOTExOWYxNGRi&RT=MiM3  Webex link for Friday] (starts at 9am US Central time)
+(Stale webex link for Thursday)  
+(Stale webex link for Friday)
 
 ### Not yet completed topics
 

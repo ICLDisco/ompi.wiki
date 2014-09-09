@@ -10,7 +10,7 @@ Logistics
 Doodle-chosen week for the meeting: http://doodle.com/yremrx62e2dvddkf
 
  * Date: 9am, Tuesday June 24 through 2pm Thursday 26 June, 2014
- * Location: '''[https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704 Cisco office (in Rosemont), Chicago, IL USA]''', in the Field Museum conference room
+ * Location: [Cisco office (in Rosemont), Chicago, IL, USA](https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704], in the Field Museum conference room
    * **Getting to the Cisco office from ORD:** [You can take the Blue Line train to the Rosemont stop and walk from there](https://goo.gl/maps/qjFsX), but be aware it's about .75 mile from the train station to the Cisco office.  You could also take a cab from ORD.
    * Free wifi will be provided.
    * Enter the Cisco office and turn right.  The "Field Museum" conference room is at the end of the hall on the left.
@@ -34,11 +34,11 @@ Attendees
 Topics
 -----
 
-[https://cisco.webex.com/ciscosales/j.php?MTID=md875857cec1e0631aac69c3ad15d6965 Scheduled webex (pw=ompi)]: Tuesday, 2pm US Central / 3pm US Eastern, for Git / hosting discussion   
-[https://cisco.webex.com/ciscosales/j.php?MTID=m0c8dafe9d7b9803da8630238b4d5759c Scheduled webex (pw=ompi)]: Wednesday, 9am US Central / 10am US Eastern, for PMI / PMIx discussion   
-[https://cisco.webex.com/ciscosales/j.php?MTID=m4c8cf3abc08e10cbc54d1a743afbbe4f Scheduled webex (pw=ompi)]: Wednesday, 11am US Central / 12 noon US Eastern, for 1.9 branch discussion  
-[https://cisco.webex.com/ciscosales/e.php?MTID=m6b0071e6f8d234280df1e218c1c01e4a Unscheduled webex (pw=1111)]: Wednesday for Nathan's BTL presentation  
-[https://cisco.webex.com/ciscosales/j.php?MTID=m8164bfce7e80e941d18dbbc750a433ff Scheduled webex (pw=ompi)]: Thursday, 9am US Central / 10am US Eastern, for FT kinds of things (so that Josh can join us).  
+* (Stale webex link): Tuesday, 2pm US Central / 3pm US Eastern, for Git / hosting discussion   
+* (stale webex link): Wednesday, 9am US Central / 10am US Eastern, for PMI / PMIx discussion   
+* (stale webex link): Wednesday, 11am US Central / 12 noon US Eastern, for 1.9 branch discussion  
+* (stale webex link): Wednesday for Nathan's BTL presentation  
+* (stale webex link): Thursday, 9am US Central / 10am US Eastern, for FT kinds of things (so that Josh can join us).  
 
  * Primary topics will be MPI_THREAD_MULTIPLE and asynchronous progress.
    * ...
