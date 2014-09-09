@@ -106,7 +106,7 @@ Notes
     - setup wiki page with table tracking history by release
 * [[MPI Conformance|MPIConformance]]
 * Thread safety
-    - Decided to enable ORTE progress threads by default for now to get broader exposure - includes enabling libevent thread support. '''[DONE]'''
+    - Decided to enable ORTE progress threads by default for now to get broader exposure - includes enabling libevent thread support. ***DONE***
     - Eventually will remove progress thread enable option so that ORTE progress thread always used.
     - ORTE state machine should have resolved ORTE thread safety issues, so focus now on MPI layer
     - Brian/SNL will take lead on non-BTL/PML code, moving OPAL progress to OMPI progress thread/function and removing ORTE from it
@@ -125,10 +125,10 @@ Notes
   - Client likely in pretty good shape, could use some ease of use type work
   - Need to find a summer student (possibly at LANL or Josh) who can write a new reporter that's lower overhead
 * Run-time discussion
-  - we're going to default the OOB to prefer UD when the node having MPIRUN has UD, fall back to TCP '''[DONE]'''
+  - we're going to default the OOB to prefer UD when the node having MPIRUN has UD, fall back to TCP ***DONE***
   - Long term solution is to move matching to the RML and allow multiple OOBs
-  - Make debruijn routed algorithm the default (limits the number of ports that are opened, but has fairly good dispersion properties (no hot spots like the binomial during preconnect) '''[DONE]'''
-  - preconnect stresses the OOB.  Users are using it just because they see it.  Rather than fix it right (and since we're not sure we can remove it for 1.7, but know it's less useful for 1.9 when we have async progress), let's make it a "private" parameter that isn't announced as a supported argument '''[DONE]'''
+  - Make debruijn routed algorithm the default (limits the number of ports that are opened, but has fairly good dispersion properties (no hot spots like the binomial during preconnect) ***DONE***
+  - preconnect stresses the OOB.  Users are using it just because they see it.  Rather than fix it right (and since we're not sure we can remove it for 1.7, but know it's less useful for 1.9 when we have async progress), let's make it a "private" parameter that isn't announced as a supported argument ***DONE***
 * Shared memory for data-sharing with apps
   - reduce duplicative per-process data storage of process location, modex, etc.
   - could store in daemon and retrieve via OOB, but shared memory more efficient

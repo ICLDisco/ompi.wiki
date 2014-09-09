@@ -29,7 +29,7 @@ Tuesday
 
 Morning:
  * Expected behavior of standard MCA parameters (-mca fwrk xxx,yyy,!^zzz) (Invalid)
- * '''[trac ticket 1291](https://svn.open-mpi.org/trac/ompi/ticket/1291): Expected behavior of new standard MCA options ('all/any', 'none')'''
+ * [trac ticket 1291](https://svn.open-mpi.org/trac/ompi/ticket/1291): Expected behavior of new standard MCA options ('all/any', 'none')
  * **MCA framework selection logic - dealing with "none", and with "only if manually directed to select this one"**
 
 Afternoon:
@@ -38,8 +38,8 @@ Afternoon:
   * *New sparse routed component designs and the associated changes to the launch system to support them*
   * *Modex decision logic - avoiding a modex if at all possible.* Ralph will bring new data showing how this could be done with IB BTL.
  * MCA improvements:
-  * ''[trac ticket 1270](https://svn.open-mpi.org/trac/ompi/ticket/1270): have orted "warmup" DSOs/filesystem''
-  * ''[trac ticket 1271](https://svn.open-mpi.org/trac/ompi/ticket/1271): cache DSO filenames''
+  * [trac ticket 1270](https://svn.open-mpi.org/trac/ompi/ticket/1270): have orted "warmup" DSOs/filesystem
+  * [trac ticket 1271](https://svn.open-mpi.org/trac/ompi/ticket/1271): cache DSO filenames
  * [trac ticket 1269](https://svn.open-mpi.org/trac/ompi/ticket/1269) Orted prolog and epilog hooks
 
 Wednesday

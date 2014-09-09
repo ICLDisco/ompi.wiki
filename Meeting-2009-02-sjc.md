@@ -32,13 +32,13 @@ Agenda
 Wed Feb 11 1pm-5pm (approx)
 =====
 
-    * Sun's Predefined Handle padding RFC (discussion lead by Terry)
-       * Any outstanding complaints about RFC
-       * Schedule of RFC putback 
-          * Trunk
-          * 1.3.2 or 1.4
-    * Sun's SM BTL RFC's (discussion lead by Eugene, [slides](http://www.open-mpi.org/~eloh/2009Feb11.pdf))
-       * SM Footprint improvements
-       * SM Single Queue improvements
-       * SM Fastpath improvements
-       * Schedule Discussion
+* Sun's Predefined Handle padding RFC (discussion lead by Terry)
+   * Any outstanding complaints about RFC
+   * Schedule of RFC putback 
+      * Trunk
+      * 1.3.2 or 1.4
+* Sun's SM BTL RFC's (discussion lead by Eugene, [slides](http://www.open-mpi.org/~eloh/2009Feb11.pdf))
+   * SM Footprint improvements
+   * SM Single Queue improvements
+   * SM Fastpath improvements
+   * Schedule Discussion

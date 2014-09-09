@@ -10,7 +10,7 @@ Logistics
 Doodle-chosen week for the meeting: http://doodle.com/yremrx62e2dvddkf
 
  * Date: 9am, Tuesday June 24 through 2pm Thursday 26 June, 2014
- * Location: [Cisco office (in Rosemont), Chicago, IL, USA](https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704], in the Field Museum conference room
+ * Location: [Cisco office (in Rosemont), Chicago, IL, USA](https://www.google.com/maps/preview#!q=Cisco+Systems%2C+Technology+Boulevard%2C+Rosemont%2C+IL&data=!4m15!2m14!1m13!1s0x880fb5fcac973f39%3A0xb33bd2cc29422ac4!3m8!1m3!1d791!2d-87.864704!3d41.974582!3m2!1i1477!2i819!4f13.1!4m2!3d41.974582!4d-87.864704), in the Field Museum conference room
    * **Getting to the Cisco office from ORD:** [You can take the Blue Line train to the Rosemont stop and walk from there](https://goo.gl/maps/qjFsX), but be aware it's about .75 mile from the train station to the Cisco office.  You could also take a cab from ORD.
    * Free wifi will be provided.
    * Enter the Cisco office and turn right.  The "Field Museum" conference room is at the end of the hall on the left.
