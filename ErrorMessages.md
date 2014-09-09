@@ -1,6 +1,10 @@
-
 Error Message Reporting
 =====
+
+> ``NOTE:`` This code described in this wiki page was added to the
+> development trunk, but it was never widely adopted, so it was
+> eventually removed.  This wiki page is kept simply for hysterical
+> raisins.
 
 AKA "OPAL_SOS" (for wiki searchability: OPAL_SOS)
 

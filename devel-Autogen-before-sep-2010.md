@@ -15,7 +15,7 @@ Related wiki pages
 autogen.sh
 -----
 
-Open MPI's top-level autogen.sh script is the boostrap script for configuring and building Open MPI.  It is necessary to run autogen.sh in [developer checkouts](http://www.open-mpi.org/svn/obtaining.php) (e.g., from Subversion or [[Mercurial|UsingMercurial]]), but is unnecessary to run in official distribution tarballs.
+Open MPI's top-level autogen.sh script is the boostrap script for configuring and building Open MPI.  It is necessary to run autogen.sh in [developer checkouts](http://www.open-mpi.org/svn/obtaining.php), but is unnecessary to run in official distribution tarballs.
 
 Be sure to read the following first:
 

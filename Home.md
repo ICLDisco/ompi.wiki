@@ -1,13 +1,8 @@
-
-Open MPI Bug and Resource tracker
+Open MPI Wiki
 =====
 
- * [Login](https://svn.open-mpi.org/trac/ompi/login)
- * [Register for an account](https://svn.open-mpi.org/trac/ompi/register) (if you have an SVN account, use your SVN username/password to login)
- * [Reset your password](https://svn.open-mpi.org/trac/ompi/reset_password)
-
- * Known Issues
-    * [["1.7 series"|KnownIssues1.7]]
+* Known Issues
+  * [["1.7 series"|KnownIssues1.7]]
 
 Developer Information
 -----
@@ -65,20 +60,16 @@ Developer Information
  * Development Documents
    * [[Are you a new developer to the Open MPI project?|NewDeveloper]]
    * [[Open MPI project infrastructure|infrastructure]]
-   * [[How to maintain a tmp branch|TmpBranchMaint]] (see also the [[Mercurial|UsingMercurial]] wiki page)
    * [[Mailing lists used by the Open MPI development team|MailingLists]]
    * [[Development Process|DevProcess]]
    * [[Coding Style|CodingStyle]]
    * [[Developer Configure Options|developer-ConfigureOptions]]
    * [[Using Compiler Attributes|CompilerAttributes]]
    * [[Development Docs|DevelDocs]]
-   * [[Importing 3rd Party Code into Open MPI|VendorImport]]
    * [[Technical Guidelines (draft)|TechnicalGuidelines]]
    * [[Coverity Prevent web tool guidelines|Coverity]]
    * [[Everything you wanted to know about linkers but were too afraid to ask|Linkers]]
-   * [Open MPI's Certifying Authority SSL certificate](http://www.cs.indiana.edu/Facilities/FAQ/Mail/csci.crt) (import this into your browser to avoid SSL certificate warnings)
    * [[How to write / add FAQ entries to the Open MPI web site|OMPIFAQEntries]]
-   * [[How to use Mercurial with Subversion for Open MPI development|UsingMercurial]]
    * [[The role of autogen.pl in components and frameworks|devel-Autogen]]
    * [[How to add a new component to Open MPI|devel-CreateComponent]]
    * [[How to add a new framework to Open MPI|devel-CreateFramework]]
@@ -88,8 +79,7 @@ Developer Information
  
  * Design Documents 
    * [[CPU / Network Topology Description|OnHostTopologyDescription]]
-   * [[BTL Semantics Description (or Discovery as the case may be)|BTLSemantics]]
-   * [[Plans for extracting BTLs into an independent layer|BTLExtraction]]
+   * [[BTL Semantics Description (or Discovery, as the case may be)|BTLSemantics]]
    * [[Error Messages|ErrorMessages]] How to handle error messages in the Open MPI stack. Also known as OPAL_SOS
    * [[Network Failover Support for IB Networks|HCAFailover]]
    * [[Hierarchical Topology Framework|HiTopo]]

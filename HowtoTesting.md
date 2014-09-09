@@ -8,9 +8,9 @@ This page should guide through a set of steps, that should be done before commit
 1. Configure Your branch with various options:
   a. Configure directly in the source directory
   b. Configure in another "build"-directory (`VPATH` compilation)
-  c. Configure with debugging enabled and eliminate any warnings being issued (**NOTE:** This is enabled by default when configuring from the SVN-checkout's source directory):  
-     `$SRCDIR/configure --enable-debug --enable-picky`  
-This will add the following warnings to `CFLAGS`:   
+  c. Configure with debugging enabled and eliminate any warnings being issued (**NOTE:** This is enabled by default when configuring from the SVN-checkout's source directory):
+     `$SRCDIR/configure --enable-debug --enable-picky`
+This will add the following warnings to `CFLAGS`:
 `-Wall -Wundef -Wno-long-long -Wsign-compare -Wmissing-prototypes -Wstrict-prototypes -Wcomment -pedantic -Wno-long-double -Werror-implicit-function-declaration`
   d. Additionally, one may add `CFLAGS='-Wextra -Wdeclaration-after-statement -Wundef -Wshadow -Wpointer-arith -Wbad-function-cast -Wcast-align'` to `configure`.
   e. Configure statically
