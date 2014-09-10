@@ -5,21 +5,6 @@ You must have a Github account to submit bugs.
 
 If this is a code contribution / pull request, then you should file a pull request, not a normal Github issue.
 
-Choose appropriate labels
--------------------------
-
-When initially filing a Github issue, assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
-
-1. Pick one of these three labels to identify the type of issue:
-  * **Enhancement:** a request for a new feature
-  * **Bug:** a bug
-  * **Documentation:** fix something in Open MPI's documentation
-1. Pick one of these labels to assign the severity level of the bug:
-  * **Blocker:** this issue must be fixed ASAP
-  * **Critical:** this issue must be fixed before the next release
-  * **[no label at all]:** this is a "normal" severity issue
-  * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
-
 Title
 -----
 
@@ -50,9 +35,38 @@ For all other attachments, if they're too long to paste into the bug itself, the
 After you submit the issue
 --------------------------
 
-While it is optional, it is helpful to assign the Milestone: the first version where this defect/enhancement will be fixed/created.  By definition, it is impossible to apply fixes/new functionality to versions that have already been released.
+Once you have submitted the initial issue, we ask that you do a few more things:
 
-Also, if you know who to assign this bug to, go ahead and do so.  Otherwise, it's ok to not assign it to anyone.
+1. Assign appropriate labels
+1. Assign an appropriate milestone
+1. (Optional) Assign the issue to a developer
+
+Assign appropriate labels
+-------------------------
+
+Assigning labels are important.  If you don't assign appropriate labels, we may not see your issue.  You need to assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
+
+1. Pick one of these three labels to identify the type of issue:
+  * **Enhancement:** a request for a new feature
+  * **Bug:** a bug
+  * **Documentation:** fix something in Open MPI's documentation
+1. Pick one of these labels to assign the severity level of the bug:
+  * **Blocker:** this issue must be fixed ASAP
+  * **Critical:** this issue must be fixed before the next release
+  * **[no label at all]:** this is a "normal" severity issue
+  * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
+
+Assign a milestone
+------------------
+
+It is also quite important to assign a milestone to your issue.  We might not see your ticket if it has no milestone (or the wrong milestone) attached to it.
+
+The milestone is the first version where this defect/enhancement will be fixed/created.  By definition, it is impossible to apply fixes/new functionality to versions that have already been released.
+
+Assign to a developer (optional)
+--------------------------------
+
+Also, if you know to whom to assign this issue, go ahead and do so.  Otherwise, it's ok to not assign it to anyone.
 
 Who gets notified?
 ------------------
@@ -67,6 +81,7 @@ E-mails are sent out for most changes to the ticket (e.g., if you add a comment)
 Some best practices
 -------------------
 
+* ***Always*** assign labels and a milestone.
 * Please *please* **please** read [Github Markdown wiki syntax](https://guides.github.com/features/mastering-markdown/) to see how to format text.
 * Do **not** cut-n-paste raw code or shell prompts in bugs unless you escape them properly in Github Markdown (i.e., encased in triple-left-single-quotes).
 * Once a defect is fixed or the enhancement is created, **close the ticket.**
