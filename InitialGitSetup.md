@@ -181,8 +181,7 @@ $ git remote add goodell https://github.com/goodell/ompi-release
 Workflow For Cherry-Pick Model
 ==============================
 
-The Open MPI project has long-favored the cherry pick model for
-development.  Meaning: we commit to the main development branch, and then individually pick commits from that branch over to the release branches.
+The Open MPI project has long-favored the "cherry-pick" model for development.  Meaning: we commit to the main development branch, and then individually pick commits from that branch over to the release branches.
 
 In Github terms, there are two components to this model:
 
