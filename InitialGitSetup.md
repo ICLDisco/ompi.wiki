@@ -313,7 +313,7 @@ Fixing a Bug In Both `master` and `v1.8`
 In general, the sequence of steps are:
 
 1. Start by performing the steps in the previous subsection to fix the bug on `master`.
-1. Cherry pick the commit(s) to the desired release branch (in your local clone).
+1. Cherry pick the commit(s) to a topic branch created from the desired release branch (in your local clone).
 1. Push a topic branch containing these cherry-pick commits up to **your** personal Github fork of the `ompi-release` repo
 1. Submit a Pull Request to pull your commits to the official `ompi-release` repo
 1. When the pull request is complete, you can optionally delete the topic branch on your local and Github clones
@@ -323,20 +323,37 @@ release branch, and how to create a pull request for the `master`
 commits we made in the previous section:
 
 ```sh
-$ cd my-ompi-git-clone
+#####################################################
+# Step 1: Fetch upstream commits from the release
+# branch
+#####################################################
 
 # The "release" in the command line below refers
 # to the git remote named "release" that we added
 # earlier in this tutorial via "git remote add
 # release ...".  It refers to the ompi-release repo.
+$ cd my-ompi-git-clone
 $ git fetch release
 ...
 
-# Make a topic branch for these v1.8 commits (yes,
-# you *must* make a topic branch just for these commits)
+#####################################################
+# Step 2: Make a topic branch for these v1.8 commits
+#####################################################
+
+# Yes, you *must* make a topic branch just for
+# these commits
 $ git checkout -b topic/fix-examples-v1.8 release/v1.8
 Branch topic/fix-examples-v1.8 set up to track remote branch v1.8 from release.
 Switched to a new branch 'topic/fix-examples-v1.8'
+
+#####################################################
+# Step 3: Cherry pick the appropriate commits
+#####################################################
+
+# NOTE: You can use any other method to get your work
+# to this new topic branch; you do not *have* to use
+# "git cherry-pick".  This example just shows the
+# cherry-pick method.
 
 # Figure out the commits to cherry-pick from master
 # to this new topic branch
@@ -363,6 +380,10 @@ The above example shows simple cherry-picks that have no conflicts.  If your che
 Continuing with the example...
 
 ```
+#####################################################
+# Step 4: Push your topic branch to your Github fork
+#####################################################
+
 # Push the topic to your personal Github fork
 # (remember: we made a fork of the ompi-release
 # repo earlier in this tutorial)
