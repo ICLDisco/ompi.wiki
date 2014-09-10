@@ -181,8 +181,21 @@ $ git remote add goodell https://github.com/goodell/ompi-release
 Workflow For Cherry-Pick Model
 ==============================
 
-Adding a New Fix/Feature to `open-mpi/ompi:master`
---------------------------------------------------
+The Open MPI project has long-favored the cherry pick model for
+development.  Meaning: we commit to the main development branch, and then individually pick commits from that branch over to the release branches.
+
+In Github terms, there are two components to this model:
+
+1. Committing to the main development branch
+1. Submitting a pull request for the release branch
+
+The following sections detail the steps in both of these components.
+
+Committing to `master` in the main `ompi` repo
+----------------------------------------------
+
+***A.K.A.*** Committing to `open-mpi/ompi:master`
+
 This example demonstrates creating a topic branch, checking it out, and then creating two commits on that new branch.  Then the topic branch is merged back to master and pushed up to GitHub.
 
 ```sh
@@ -277,6 +290,8 @@ To git@github.com:open-mpi-demo/ompi.git
 
 Fixing a Bug In Both `master` and `v1.8`
 ----------------------------------------
+
+***A.K.A.*** Fixing a bug in master and then submitting a pull request to get it over to the appropriate release branch.
 
 Start by performing the steps in the previous subsection to fix the bug on
 `master`.  Then cherry pick the commit(s) to v1.8:
