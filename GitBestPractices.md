@@ -9,13 +9,16 @@ Do
 --
 * make smaller, logically self-contained commits
 * [write nice commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html), with a concise subject line and a useful description of *what* change is being made and *why*
-* If you think you screwed up a repository (yours or a shared one), **STOP** and ask for help on devel@open-mpi.org.  Many Git operations are reversible if you don't take too many steps in the wrong direction.
+* If you think you screwed up a repository (yours or a shared one), **STOP**.
+  * See this [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
+  * Ask for help on devel@open-mpi.org.  Many Git operations are reversible if you don't take too many steps in the wrong direction.
 * run `git gc` on your repository periodically, it will speed up many operations and shrink the space consumed on disk by your `.git` directory
 
 Don't
 -----
 * change published history
 * **change published history!**
+* ***CHANGE PUBLISHED HISTORY!!***
 * delete or rename published tags, this is a real pain to unwind
 * make large rambling commits that intermix multiple unrelated changes
 * make unnecessary whitespace changes in the same commit where you are changing logic
