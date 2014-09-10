@@ -14,7 +14,7 @@ As such, to continue Open MPI's long tradition of only allowing Release Managers
   * There is *intentionally* no `master` branch in this repo.
   * This repo *only* contains release branches.
   * Only the Open MPI Release Managers and Gatekeepers have write access to this repo.
-  * The only way to get code into this repo is to [[submit a Github pull request|SubmittingPullRequests]].
+  * The only way to get code into this repo is to [[submit a Github pull request|InitialGitSetup#workflow-for-cherry-pick-model]].
 
 History
 -------

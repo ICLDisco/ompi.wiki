@@ -7,7 +7,7 @@ Using Git and Github
 * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
 * [[How to submit a bug or enhancement|SubmittingBugs]]
-* [[How to submit a pull request (i.e., move code to a release branch)|SubmittingPullRequests]]
+* [[How to submit a pull request (i.e., move code to a release branch)|InitialGitSetup#workflow-for-cherry-pick-model]]
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 
@@ -105,7 +105,7 @@ Release documents
   * [[Release procedures|ReleaseProcedures]]
     * [[Manual tests to conduct before releasing|ManualReleaseTests]]
   * [[Release Manager management of bugs|RMManagementOfBugs]] (in general, may be superseded by individual release managers/series requirements)
-  * [[How to submit Pull Requests|SubmittingPullRequests]]
+  * [[How to submit Pull Requests|InitialGitSetup#workflow-for-cherry-pick-model]]
 * [[v1.7 series|Releasev17]]
 
 Administrative documents

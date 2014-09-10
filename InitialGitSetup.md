@@ -1,9 +1,7 @@
 Obtaining Git
 =============
 
-You can obtain source releases from http://git-scm.com/.  Alternatively, most
-operating systems have a way to obtain a modern version of Git through the
-package management system (e.g, `yum`, `brew`, etc.).
+You can obtain source releases from http://git-scm.com/.  Alternatively, most operating systems have a way to obtain a modern version of Git through the package management system (e.g, `yum`, `brew`, etc.).
 
 
 Configuring Git
@@ -65,7 +63,7 @@ Please see [the GitHub article on this topic](https://help.github.com/articles/s
 
 
 OPTIONAL: Installing `gh` and `hub` on OS X
-===========================================
+-------------------------------------------
 
 *(These packages enable some interactions with GitHub via the command line.)*
 
@@ -93,7 +91,7 @@ $ cat ~/.gh.json
 
 
 OPTIONAL: Installing `gh` On RHEL
-=================================
+---------------------------------
 
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
@@ -116,7 +114,7 @@ $ cat ~/.gh.json
 ```
 
 OPTIONAL: Installing `hub` On RHEL
-==================================
+----------------------------------
 
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
@@ -132,7 +130,6 @@ $ cd hub
 $ rake install prefix=/path/to/install/root
 ...
 ```
-
 
 Setting Up A New Local Developer Repository
 ===========================================
@@ -186,9 +183,7 @@ Workflow For Cherry-Pick Model
 
 Adding a New Fix/Feature to `open-mpi/ompi:master`
 --------------------------------------------------
-This example demonstrates creating a topic branch, checking it out, and then
-creating two commits on that new branch.  Then the topic branch is merged back
-to master and pushed up to GitHub.
+This example demonstrates creating a topic branch, checking it out, and then creating two commits on that new branch.  Then the topic branch is merged back to master and pushed up to GitHub.
 
 ```sh
 $ git checkout -b topic/fix-examples master
@@ -320,12 +315,14 @@ To git@github.com:goodell/ompi-release.git
 
 And open a pull request, either:
 
-1. Via the web.  Goto https://github.com/goodell/ompi-release and click on
-   "Compare & pull request".
+1. Via the web.  Goto https://github.com/goodell/ompi-release and click on "Compare & pull request".
+1. Via the command line:
+```sh
+$ hub pull-request -m "fix examples" \
+    -b open-mpi-demo/ompi-release:v1.8 \
+    -h goodell:topic/fix-examples-v1.8
+# DJG: I think there's a way to do this with `gh` too,
+# but I haven't sorted out the syntax yet
+```
 
-2. Via the command line: `hub pull-request -m "fix examples" -b open-mpi-demo/ompi-release:v1.8 -h goodell:topic/fix-examples-v1.8` (DJG: I think there's a way to do this with `gh` too, but I haven't sorted out the syntax yet)
-
-The RM for the v1.8 release will then either approve the PR or request
-modifications.  Assuming the PR is approved, the RM will perform the merge as
-part of approving the request (often with
-[a one-click merge](https://github.com/blog/843-the-merge-button) from the web UI).
+The RM for the v1.8 release will then either approve the PR or request modifications.  Assuming the PR is approved, the RM will perform the merge as part of approving the request (often with [a one-click merge](https://github.com/blog/843-the-merge-button) from the web UI).
