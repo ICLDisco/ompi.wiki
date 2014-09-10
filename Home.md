@@ -2,7 +2,7 @@ Using Git and Github
 ====================
 
 * [[Initial Git setup|InitialGitSetup]]
-* [[Open MPI's Git repositories on Github]]
+* [[Open MPI's Git repositories on Github|GithubRepos]]
 * [[Open MPI Git best practices|GitBestPractices]]
 * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
