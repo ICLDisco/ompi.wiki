@@ -5,27 +5,30 @@ You must have a Github account to submit bugs.
 
 If this is a code contribution / pull request, then you should file a pull request, not a normal Github issue.
 
-Choose labels
--------------
+Choose appropriate labels
+-------------------------
 
 When initially filing a Github issue, assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
 
-* Pick one of these three labels to identify the type of issue:
+1. Pick one of these three labels to identify the type of issue:
   * **Enhancement:** a request for a new feature
   * **Bug:** a bug
   * **Documentation:** fix something in Open MPI's documentation
-* Pick one of these labels to assign the severity level of the bug:
+1. Pick one of these labels to assign the severity level of the bug:
   * **Blocker:** this issue must be fixed ASAP
   * **Critical:** this issue must be fixed before the next release
   * **[no label at all]:** this is a "normal" severity issue
   * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
 
-Title / body
-------------
+Title
+-----
 
 Fill in a good title for the issue.  This should be a one-sentence/phrase concisely describing the issue you are reporting, such that if someone looks at it with zero other context, it should be at least reasonably clear as to what the ticket is about.
 
 **NEVER** leave a title blank.
+
+Body
+----
 
 Also fill in a good full description for the bug.  *Include as much information as possible! *  No developer has ever said, "Wow, this guy included too much information on the ticket."  Remember that we are not sitting there at your console to see the problem and therefore have no context other than what you include on the bug.  So include information.  Lots of it.  For example, be sure to include at least the following:
 
@@ -35,14 +38,6 @@ Also fill in a good full description for the bug.  *Include as much information 
 * Describe what the problem is -- include all relevant outputs and supplemental information.  Be over-obvious.  Supply *lots* of detail.  **Remember:** We are not sitting there next to you, and we have no idea what the setup is where you are trying to run.
 * If you have any suggested fixes, describe those as well (perhaps even attaching a patch!)
 
-
-After you submit the issue
---------------------------
-
-While it is optional, it is helpful to assign the Milestone: the first version where this defect/enhancement will be fixed/created.  By definition, it is impossible to apply fixes/new functionality to versions that have already been released.
-
-Also, if you know who to assign this bug to, go ahead and do so.  Otherwise, it's ok to not assign it to anyone.
-
 How do I add attachments?
 -------------------------
 
@@ -51,6 +46,13 @@ Attachments are *very* helpful -- you can supply code snipits, patches, short pr
 Unfortunately, Github issues only support picture attachments.  If you have a picture attachment, just drag it into the web interface and Github will do the Right Thing.
 
 For all other attachments, if they're too long to paste into the bug itself, then please post them elsewhere (e.g., [Github's Gist service](https://gist.github.com/) is a good choice) and then link to them in the body or a comment of the ticket.
+
+After you submit the issue
+--------------------------
+
+While it is optional, it is helpful to assign the Milestone: the first version where this defect/enhancement will be fixed/created.  By definition, it is impossible to apply fixes/new functionality to versions that have already been released.
+
+Also, if you know who to assign this bug to, go ahead and do so.  Otherwise, it's ok to not assign it to anyone.
 
 Who gets notified?
 ------------------
