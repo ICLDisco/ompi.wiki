@@ -57,7 +57,7 @@ have direct commit privileges to
 [open-mpi/ompi:master](https://github.com/open-mpi/ompi), then send a mail to
 devel-core@open-mpi.org so that someone can add you to the
 [open-mpi organization](https://github.com/open-mpi).  Note that in order to
-commit directly you need to have signed the Open MPI Contributor License
+commit directly, you need to have signed the Open MPI Contributor License
 Agreement.  See https://www.open-mpi.org/community/contribute/
 
 
@@ -74,7 +74,7 @@ OPTIONAL: Installing `gh` and `hub` on OS X
 Install Homebrew: http://brew.sh/
 
 Then:
-```
+```sh
 $ brew install npm
 ...
 
@@ -98,7 +98,7 @@ OPTIONAL: Installing `gh` On RHEL
 ---------------------------------
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
-```
+```sh
 ### install the Node Package Manager
 $ sudo yum install npm
 ...
@@ -120,7 +120,7 @@ OPTIONAL: Installing `hub` On RHEL
 ----------------------------------
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
-```
+```sh
 $ sudo yum install rubygem-rake
 ...
 
@@ -140,7 +140,7 @@ Setting Up A New Local Developer Repository
 Here we _clone_ the primary Open MPI repository to our local machine.  This
 gives us a complete local copy of the repository history.
 
-```
+```sh
 $ git clone git@github.com:open-mpi-demo/ompi.git
 Cloning into 'ompi'...
 remote: Counting objects: 250629, done.
@@ -171,7 +171,8 @@ to submit pull requests back to the restricted release branches (e.g., 1.8 and
 https://github.com/open-mpi-demo/ompi-release/fork
 
 You can also do this with the `gh` command if you already installed it:
-```
+
+```sh
 $ gh repo --fork ompi-release --user open-mpi-demo
 gh [info] Forking repo open-mpi-demo/ompi-release on goodell/ompi-release
 gh [success] https://github.com/goodell/ompi-release
@@ -189,7 +190,7 @@ This example demonstrates creating a topic branch, checking it out, and then
 creating two commits on that new branch.  Then the topic branch is merged back
 to master and pushed up to GitHub.
 
-```
+```sh
 $ git checkout -b topic/fix-examples master
 
 $ vim examples/ring_c.c
@@ -285,7 +286,7 @@ Fixing a Bug In Both `master` and `v1.8`
 Start by performing the steps in the previous subsection to fix the bug on
 `master`.  Then cherry pick the commit(s) to v1.8:
 
-```
+```sh
 $ git fetch release
 ...
 
