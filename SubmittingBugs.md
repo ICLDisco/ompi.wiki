@@ -8,16 +8,17 @@ If this is a code contribution / pull request, then you should file a pull reque
 Choose labels
 -------------
 
-* When initially filing a Github issue, assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
-  * Pick one of these three labels to identify the type of issue:
-    * Enhancement: a request for a new feature
-    * Bug: a bug
-    * Documentation: fix something in Open MPI's documentation
-  * Pick one of these labels to assign the severity level of the bug:
-    * Blocker: this issue must be fixed ASAP
-    * Critical: this issue must be fixed before the next release
-    * <no label at all>: this is a "normal" level issue
-    * Minor: this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
+When initially filing a Github issue, assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
+
+* Pick one of these three labels to identify the type of issue:
+  * **Enhancement:** a request for a new feature
+  * **Bug:** a bug
+  * **Documentation:** fix something in Open MPI's documentation
+* Pick one of these labels to assign the severity level of the bug:
+  * **Blocker:** this issue must be fixed ASAP
+  * **Critical:** this issue must be fixed before the next release
+  * **[no label at all]:** this is a "normal" severity issue
+  * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
 
 Title / body
 ------------
