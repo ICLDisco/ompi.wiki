@@ -1,8 +1,5 @@
-Initial Git Setup
-=================
-
 Obtaining Git
--------------
+=============
 
 You can obtain source releases from http://git-scm.com/.  Alternatively, most
 operating systems have a way to obtain a modern version of Git through the
@@ -10,7 +7,7 @@ package management system (e.g, `yum`, `brew`, etc.).
 
 
 Configuring Git
----------------
+===============
 
 Add the following to your `~/.gitconfig` file.  Don't forget to change the user name/email!
 
@@ -50,7 +47,7 @@ Add the following to your `~/.gitconfig` file.  Don't forget to change the user 
 ```
 
 Obtaining a GitHub Account
---------------------------
+==========================
 
 Sign up right on the home page at https://github.com/.  If you expect to also
 have direct commit privileges to
@@ -62,13 +59,14 @@ Agreement.  See https://www.open-mpi.org/community/contribute/
 
 
 Configuring `git` to Talk to GitHub
------------------------------------
+===================================
 
 Please see [the GitHub article on this topic](https://help.github.com/articles/set-up-git).
 
 
 OPTIONAL: Installing `gh` and `hub` on OS X
--------------------------------------------
+===========================================
+
 *(These packages enable some interactions with GitHub via the command line.)*
 
 Install Homebrew: http://brew.sh/
@@ -95,7 +93,8 @@ $ cat ~/.gh.json
 
 
 OPTIONAL: Installing `gh` On RHEL
----------------------------------
+=================================
+
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
 ```sh
@@ -117,7 +116,8 @@ $ cat ~/.gh.json
 ```
 
 OPTIONAL: Installing `hub` On RHEL
-----------------------------------
+==================================
+
 (Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
 
 ```sh
@@ -135,7 +135,7 @@ $ rake install prefix=/path/to/install/root
 
 
 Setting Up A New Local Developer Repository
--------------------------------------------
+===========================================
 
 Here we _clone_ the primary Open MPI repository to our local machine.  This
 gives us a complete local copy of the repository history.

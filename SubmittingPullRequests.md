@@ -1,5 +1,7 @@
-Submitting Changeset Move Requests (CMRs)
-=====
+Submitting Pull Requests
+========================
+
+Open MPI uses the Github "Pull Request" mechansim for getting code into release branches.
 
 **THIS PAGE IS MOSTLY MOOT AND WILL BE REPLACED FOR GITHUB-SPECIFIC CONTENT**
 

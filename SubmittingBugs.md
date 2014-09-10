@@ -1,9 +1,15 @@
-Submitting Bugs and Enhancements
-================================
-
 You must have a Github account to submit bugs.
 
 If this is a code contribution / pull request, then you should file a pull request, not a normal Github issue.
+
+
+Submitting a bug or enhancement is two general steps:
+
+1. Submit the title and body.
+1. Assign labels, a milestone, and a developer.
+
+Submit the title and body
+=========================
 
 Title
 -----
@@ -32,8 +38,8 @@ Unfortunately, Github issues only support picture attachments.  If you have a pi
 
 For all other attachments, if they're too long to paste into the bug itself, then please post them elsewhere (e.g., [Github's Gist service](https://gist.github.com/) is a good choice) and then link to them in the body or a comment of the ticket.
 
-After you submit the issue
---------------------------
+Assign labels, milestone, and developer
+=======================================
 
 Once you have submitted the initial issue, we ask that you do a few more things:
 
@@ -69,7 +75,7 @@ Assign to a developer (optional)
 Also, if you know to whom to assign this issue, go ahead and do so.  Otherwise, it's ok to not assign it to anyone.
 
 Who gets notified?
-------------------
+==================
 
 E-mails are sent out for most changes to the ticket (e.g., if you add a comment):
 
@@ -79,7 +85,7 @@ E-mails are sent out for most changes to the ticket (e.g., if you add a comment)
 * Whoever the ticket is assigned to
 
 Some best practices
--------------------
+===================
 
 * ***Always*** assign labels and a milestone.
 * Please *please* **please** read [Github Markdown wiki syntax](https://guides.github.com/features/mastering-markdown/) to see how to format text.
