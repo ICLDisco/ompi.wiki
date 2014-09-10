@@ -11,6 +11,10 @@ As such, to continue Open MPI's long tradition of only allowing Release Managers
   * All wiki pages for the Open MPI code base are on this project.
   * All bugs/enhancements are filed as Github issues on this project.
 1. `ompi-release`: This repository contains all the branches for all of Open MPI's official release series (as of this writing: v0.9, v1.0, ..., v1.8).
+  * There is *intentionally* no `master` branch in this repo.
+  * This repo *only* contains release branches.
+  * Only the Open MPI Release Managers and Gatekeepers have write access to this repo.
+  * The only way to get code into this repo is to [[submit a Github pull request|SubmittingPullRequests]].
 
 History
 -------
