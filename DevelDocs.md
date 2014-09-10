@@ -1,4 +1,3 @@
-
 Development Documents
 =====
 
@@ -11,8 +10,5 @@ Development Documents
 
   Random engineering notes
     [[libevent and history / notes|libevent]], including some random opal_progress() notes
-
-  The sm BTL source code
-    [[SmBtl]]
 
   Developer [[Configure Options|developer-ConfigureOptions]] for debugging, etc.
