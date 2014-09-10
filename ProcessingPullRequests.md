@@ -1,5 +1,3 @@
-Processing Pull Requests (PRs)
-
 ***A.K.A.*** Gatekeeper HOWTO
 
 Since only gatekeepers have write permissions to release branches in
@@ -7,11 +5,7 @@ the Open MPI repository, developers must [[submit pull
 requests|InitialGitSetup#workflow-for-cherry-pick-model]] to get
 commits on release branches.
 
-Pull Requests are usually fairly simple to apply -- [[Github usually
-can do it in a single
-click](https://github.com/blog/843-the-merge-button).  As such, the
-GK's job is usually pretty easy (the GK's role was more important back
-when Open MPI was using Subversion).
+Pull Requests are usually fairly simple to apply -- [[Github usually can do it in a single click](https://github.com/blog/843-the-merge-button).  As such, the GK's job is usually pretty easy (the GK's role was more important back when Open MPI was using Subversion).
 
 However, sometimes the GK needs to do a bit more than a single click.
 
