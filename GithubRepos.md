@@ -6,8 +6,9 @@ As of September 2014, Github does not support fine-grained directory-based ACLs 
 As such, to continue Open MPI's long tradition of only allowing Release Managers and Gatekeepers to write to release branches, Open MPI has two Git repositories:
 
 1. https://github.com/open-mpi/ompi This is the main repository for active development.  Active Open MPI developers have push access to this repository.  There is only ***one*** branch in this repository: `master`.
-  * Do *NOT* push additional branches into this repository.
+  * Do ***NOT*** push additional branches into this repository.
   * If you want to share a branch with someone, push it somewhere else (e.g., your own personal Github fork of the main `ompi` repository).
+  * Let me be totally clear: **do not push non-`master` branches into the community `ompi` repo!**  That's what your personal fork repos are for.
   * All wiki pages for the Open MPI code base are on this project.
   * All bugs/enhancements are filed as Github issues on this project.
 1. https://github.com/open-mpi/ompi-release This repository contains all the branches for all of Open MPI's official release series (as of this writing: v0.9, v1.0, ..., v1.8).
