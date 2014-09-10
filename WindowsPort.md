@@ -1,7 +1,7 @@
 Welcome to the Windows port Wiki.
 -----
 
-***NOTE:*** Native Windows support was removed starting with v1.7.  Starting with that version, Open MPI only supports Windows via Cygwin.  Much of the text below refers to the Native Windows support, and is only kept on the wiki for hysterical raisins (to be clear: it no longer exists in the code tree).
+> ***NOTE:*** Native Windows support was removed starting with v1.7.  Starting with that version, Open MPI only supports Windows via Cygwin.  Much of the text below refers to the Native Windows support, and is only kept on the wiki for hysterical raisins (to be clear: it no longer exists in the code tree).
 
 Over the time I expect to write down here everything I learn over my Windows programming expedition. Plus all the ways to deal with porting applications from the Unix world to the Windows operating system. Of course as a central place for the Windows port, this page will contain all possible advices for [Open MPI](http://www.open-mpi.org) people (and others) about how to keep a code base Windows friendly.
 
