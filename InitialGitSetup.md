@@ -12,12 +12,17 @@ package management system (e.g, `yum`, `brew`, etc.).
 Configuring Git
 ---------------
 
-Add the following to your `~/.gitconfig` file.  Don't forget to change the user
-name/email!
-```
+Add the following to your `~/.gitconfig` file.  Don't forget to change the user name/email!
+
+```inifile
+# You need to have name and email values.  If you don't,
+# git will use your_local_username@your_local_hostname,
+# which is almost certainly not what you want.
 [user]
         name = Joe Developer
         email = joe@example.org
+
+# The rest of these are optional, but helpful.
 
 [color]
         diff = auto
@@ -31,7 +36,8 @@ name/email!
         changed = red
         untracked = magenta
 
-# optional, but allows git to create 8-character abbreviated hashes, that are "trac-compatible" for automatic link generation in the comments.
+# optional, but allows git to create 8-character abbreviated hashes,
+# that are "trac-compatible" for automatic link generation in the comments.
 [core]
         whitespace = trailing-space,space-before-tab,indent-with-tab
         abbrev = 8
@@ -40,7 +46,6 @@ name/email!
 [alias]
         graph = log --graph --decorate --abbrev-commit --pretty=oneline
 ```
-
 
 Obtaining a GitHub Account
 --------------------------
