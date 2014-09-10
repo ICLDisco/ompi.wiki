@@ -15,8 +15,8 @@ If you include the a hash sign followed by an integer (e.g., `#1`)
 anywhere in your Git commit message, Github will add the following to
 the Github issue specified by the integer:
 
-> [username] references this issue from a commit on [date]
-> [First line of the commit message] [git commit hash]
+> [username] references this issue from a commit on [date]  
+> [First line of the commit message] [git commit hash]  
 > [...]
 
 You can both click on the git commit hash to see the full commit, and
