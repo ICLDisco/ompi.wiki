@@ -1,9 +1,6 @@
 Open MPI Wiki
 =====
 
-Developer Information
------
-
 * Using Git and Github
   * [[Initial Git setup|InitialGitSetup]]
   * [[Open MPI Git best practices|GitBestPractices]]
