@@ -22,7 +22,9 @@ Add the following to your `~/.gitconfig` file.  Don't forget to change the user 
         name = Joe Developer
         email = joe@example.org
 
+######################################################
 # The rest of these are optional, but helpful.
+######################################################
 
 [color]
         diff = auto
@@ -30,19 +32,19 @@ Add the following to your `~/.gitconfig` file.  Don't forget to change the user 
         branch = auto
         ui = auto
 
-# optional, but helps to distinguish between changed and untracked files
+# Helps to distinguish between changed and untracked files
 [color "status"]
         added = green
         changed = red
         untracked = magenta
 
-# optional, but allows git to create 8-character abbreviated hashes,
-# that are "trac-compatible" for automatic link generation in the comments.
+# Allows git to create 8-character abbreviated hashes and
+# highlight extra whitespace.
 [core]
         whitespace = trailing-space,space-before-tab,indent-with-tab
         abbrev = 8
 
-# optional, but allows better view of commits
+# Allows better view of commits.
 [alias]
         graph = log --graph --decorate --abbrev-commit --pretty=oneline
 ```
