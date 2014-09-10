@@ -17,7 +17,7 @@ Don't
 * **change published history!**
 * ***CHANGE PUBLISHED HISTORY!!***
 * push non-master branches to the main `ompi` repo
-* **push non-master branches to the main `ompi` repo!
+* **push non-master branches to the main `ompi` repo!**
 * delete or rename published tags, this is a real pain to unwind
 * make large rambling commits that intermix multiple unrelated changes
 * make unnecessary whitespace changes in the same commit where you are changing logic
