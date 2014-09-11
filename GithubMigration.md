@@ -77,21 +77,29 @@ The bulk of this work has been done when hwloc converted over to Git/Github.  Wi
 
 Note that the format of the nightly tarball names will be changing.  Instead of containing an absolute r number in the filename, like this:
 
-    openmpi-1.8.3a1r32695.tar.bz2
+```
+openmpi-1.8.3a1r32695.tar.bz2
+```
 
 and
 
-    openmpi-1.9a1r32706.tar.bz2
+```
+openmpi-1.9a1r32706.tar.bz2
+```
 
 It will be the number of commits from the last tag on that branch.  For example:
 
-    # 21 commits after the v1.9 tag
-    hwloc-1.9-21-gfd56b4e.tar.bz2
+```sh
+# 21 commits after the v1.9 tag
+hwloc-1.9-21-gfd56b4e.tar.bz2
+```
 
 and  
 
-    # 211 commits after the [artificial] "dev" tag
-    hwloc-dev-211-gddefb2f.tar.bz
+```
+# 211 commits after the [artificial] "dev" tag
+hwloc-dev-211-gddefb2f.tar.bz
+```
 
 Convert ompi-tests SVN to Git
 =============================
