@@ -84,12 +84,12 @@ openmpi-1.8.3a1r32695.tar.bz2
 
 and
 
-```
+```sh
 # On the SVN trunk, before the 1.9 release
 openmpi-1.9a1r32706.tar.bz2
 ```
 
-It will be the number of commits from the last tag on that branch.  For example:
+It will be the number of commits after the last tag on that branch.  For example:
 
 ```sh
 # On the v1.8 branch, 21 commits after the v1.9 tag
