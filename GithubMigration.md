@@ -1,3 +1,6 @@
+The Conversion
+==============
+
 There are several things that need to be migrated:
 
 1. SVN repository needs to be (intelligently) converted to Git
@@ -7,7 +10,7 @@ There are several things that need to be migrated:
 1. Convert ompi-tests SVN to a private Github repo
 
 SVN -> Git conversion
-======================
+---------------------
 
 The procedure is essentially:
 
@@ -51,7 +54,7 @@ The following Trac tickets were found above:
 ```
 
 Trac wiki -> Github Markdown
-=============================
+----------------------------
 
 Converted over all OMPI Trac wiki pages that were reachable from the main wiki page via some hand-written perl regular expressions.
 
@@ -60,7 +63,7 @@ After that, did a bunch of visual inspection to fix up remaining issues.
 Also updated pages about SVN/Trac interaction to be about Git/Github interaction.  ***[[Go read them.|Home]]***
 
 (Relevant) Trac tickets -> Github issues
-=========================================
+----------------------------------------
 
 There is a process ready to convert over all "relevant" Trac tickets into Github issues.
 
@@ -75,9 +78,9 @@ After the tickets have been migrated, you can set the "Subscribe" settings back 
 ***YOU HAVE BEEN WARNED***
 
 Nightly build scripts
-=====================
+---------------------
 
-The bulk of this work has been done when hwloc converted over to Git/Github.  Will simply adapt hwloc's scripts for Open MPI.
+The bulk of this work has already been done when hwloc converted over to Git/Github.  I will simply adapt hwloc's scripts for Open MPI.
 
 Note that the format of the nightly tarball names will be changing.  Instead of containing an absolute r number in the filename, like this:
 
@@ -108,6 +111,24 @@ hwloc-dev-211-gddefb2f.tar.bz
 ```
 
 Convert ompi-tests SVN to Git
-=============================
+-----------------------------
 
 Foo
+
+Scheduling
+==========
+
+I need approximately 1 business day to do this conversion.  Need to find a day to do it that is permissable in my schedule and as non-disruptive to the community as possible.
+
+When's good?
+
+After the conversion
+====================
+
+* All developers will start using the `ompi` repo `master` branch immediately.
+* All new tickets will be filed as Github issues.
+* Developers are encouraged to use the Github code review tools (annotation, etc.).  You can use @mentions to add someone else to a conversation thread.
+* All open CMRs will need to be re-filed as pull requests.  Trac CMRs are not automatically being converted.
+* Anyone using the existing Github `ompi-svn-mirror` repo will likely need to extract their non-upstream work and rebase it onto a fresh `ompi` clone.
+* **SVN and Trac will be preserved in read-only modes.**  I.e., old links to SVN and Trac will still *work*, but you won't be able to change anything.
+
