@@ -77,27 +77,29 @@ The bulk of this work has been done when hwloc converted over to Git/Github.  Wi
 
 Note that the format of the nightly tarball names will be changing.  Instead of containing an absolute r number in the filename, like this:
 
-```
+```sh
+# On the SVN v1.8 branch, before the 1.8.3 release
 openmpi-1.8.3a1r32695.tar.bz2
 ```
 
 and
 
 ```
+# On the SVN trunk, before the 1.9 release
 openmpi-1.9a1r32706.tar.bz2
 ```
 
 It will be the number of commits from the last tag on that branch.  For example:
 
 ```sh
-# 21 commits after the v1.9 tag
+# On the v1.8 branch, 21 commits after the v1.9 tag
 hwloc-1.9-21-gfd56b4e.tar.bz2
 ```
 
 and  
 
 ```sh
-# 211 commits after the [artificial] "dev" tag
+# On the master branch, 211 commits after the [artificial] "dev" tag
 hwloc-dev-211-gddefb2f.tar.bz
 ```
 
