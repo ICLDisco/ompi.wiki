@@ -62,7 +62,11 @@ Also updated pages about SVN/Trac interaction to be about Git/Github interaction
 (Relevant) Trac tickets -> Github issues
 =========================================
 
-Will convert over all open, non-CMR tickets.  Must have everyone added to the final OMPI Github repo first (so that it can assign tickets properly, etc.).
+There is a process ready to convert over all "relevant" Trac tickets into Github issues.
+
+"Relevant" means tickets that are both open and not CMRs.
+
+However, before running this procedure, I must have everyone added to the final OMPI Github repo first (so that it can assign tickets properly, etc.).  This is why I posted recently asking for everyone's Github IDs.
 
 ***WARNING:*** You *really* want to "Unwatch" the ompi Github repo, first.  Otherwise, Github will mail you for every Issue created and every comment/action added to that issue.  This will likely range from dozens to (many) hundreds of emails.
 
