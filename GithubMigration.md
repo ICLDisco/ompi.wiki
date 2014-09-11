@@ -96,7 +96,7 @@ hwloc-1.9-21-gfd56b4e.tar.bz2
 
 and  
 
-```
+```sh
 # 211 commits after the [artificial] "dev" tag
 hwloc-dev-211-gddefb2f.tar.bz
 ```
