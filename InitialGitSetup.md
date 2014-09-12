@@ -167,7 +167,7 @@ to submit pull requests back to the restricted release branches (e.g., 1.8 and
 1.9).  We can do this via the web interface by visiting:
 https://github.com/open-mpi/ompi-release/fork
 
-You can also do this with the `gh` command if you already installed it:
+You can also do this with the `gh` command if you already installed it (**`goodell` is my username below, replace it with your github user name**):
 
 ```sh
 $ gh repo --fork ompi-release --user open-mpi
@@ -295,6 +295,9 @@ To git@github.com:open-mpi/ompi.git
 And just to illustrate what really happened there, look at the output of `git log` with some handy graphing options:
 
 ```sh
+#####################################################
+# Just before the "git push"
+#####################################################
 $ git log --oneline --decorate --graph | head -n 7
 *   d9c7734 (HEAD, master) Merge branch 'topic/fix-examples'
 |\
@@ -302,6 +305,18 @@ $ git log --oneline --decorate --graph | head -n 7
 | * 5b8249b ring_c: turn up the volume!
 |/
 * a8540fe (origin/master, origin/HEAD) Fortran: add ompi/mpi/fortran/use-mpi-f08/mpi-f08-sizeof.F90 to the dist tarball.
+* 184b497 Fortran: fix OMPI_GENERATE_F77_BINDINGS macro invokation
+
+#####################################################
+# Just after the "git push" (note the moved branch labels)
+#####################################################
+$ git log --oneline --decorate --graph | head -n 7
+*   d9c7734 (HEAD, origin/master, origin/HEAD, master) Merge branch 'topic/fix-examples'
+|\
+| * 17aa2bf (topic/fix-examples) hello_mpifh: this example uses an old interface
+| * 5b8249b ring_c: turn up the volume!
+|/
+* a8540fe Fortran: add ompi/mpi/fortran/use-mpi-f08/mpi-f08-sizeof.F90 to the dist tarball.
 * 184b497 Fortran: fix OMPI_GENERATE_F77_BINDINGS macro invokation
 ```
 
