@@ -71,6 +71,8 @@ There is a process ready to convert over all "relevant" Trac tickets into Github
 
 However, before running this procedure, I must have everyone added to the final OMPI Github repo first (so that it can assign tickets properly, etc.).  This is why I posted recently asking for everyone's Github IDs.
 
+[[Read how to open new issues on Github|SubmittingBugs]].
+
 ***WARNING:*** You *really* want to "Unwatch" the ompi Github repo, first.  Otherwise, Github will mail you for every Issue created and every comment/action added to that issue.  This will likely range from dozens to (many) hundreds of emails.
 
 After the tickets have been migrated, you can set the "Subscribe" settings back to defaults (i.e., be notified when an issue is assigned to you, someone @mentions you, etc.).
@@ -113,7 +115,9 @@ hwloc-dev-211-gddefb2f.tar.bz
 Convert ompi-tests SVN to Git
 -----------------------------
 
-Foo
+The private `ompi-tests` SVN repository is now the private `ompi-tests` Git repo at Github.
+
+***It is still private.***
 
 Scheduling
 ==========
