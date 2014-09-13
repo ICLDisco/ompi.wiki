@@ -13,7 +13,7 @@ There are several things that need to be migrated:
 
 1. The abbreviated commit diff "svn" mailing list no longer exists.
 1. The full commit diff "svn-full" mailing list has been renamed to "ompi-commits".
-1. The Trac bug activity "bugs" mailing list no longer exists.  You must join the `ompi` repo at Github to receive email notifications for bugs.
+1. The Trac bug activity "bugs" mailing list no longer exists.  You must join the `ompi` repo at Github (and subscribe to notices) to receive email notifications for bugs.
 
 SVN -> Git conversion
 ---------------------
