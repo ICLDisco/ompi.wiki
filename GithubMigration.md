@@ -9,6 +9,12 @@ There are several things that need to be migrated:
 1. Nightly build scripts and release scripts need to be converted to Git
 1. Convert ompi-tests SVN to a private Github repo
 
+**Notes for developers:**
+
+1. The abbreviated commit diff "svn" mailing list no longer exists.
+1. The full commit diff "svn-full" mailing list has been renamed to "ompi-commits".
+1. The Trac bug activity "bugs" mailing list no longer exists.  You must join the `ompi` repo at Github to receive email notifications for bugs.
+
 SVN -> Git conversion
 ---------------------
 
