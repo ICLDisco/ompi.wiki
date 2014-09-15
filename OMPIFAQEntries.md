@@ -5,7 +5,8 @@ There are two ways of contributing FAQ content:
  1. Post content to the devel list at open-mpi.org and request that someone put it on the web site.  Ideally, the content will be in the appropriate PHP format, described below, with new values for $q, $anchor, and $a.
  1. Check out a Git clone of the web site, edit the relevant files, get permission to write to the FAQ area of the web site, and push your git changes back to Github yourself.
 
-### Web site implementation
+Web site implementation
+=======================
 
 The Open MPI web site is maintained in the "ompi-www" Git repository (https://github.com/open-mpi/ompi-www/).  (Normal Git conventions apply.  The "live" site is maintained in the master branch)  For example, to check out the entire web site, use:
 
@@ -25,7 +26,8 @@ The top-level file is `faq/index.php`.  There are multiple `faq/*.inc` files, ea
 
 Once you have pushed your changes back up to Github, your changes will become live on the main Open MPI web site within an hour or so (i.e., there's a cron job that runs "git pull" at least every hour).  The mirrors update at their own schedule, but will update at least once a day.
 
-### Guidelines for text
+Guidelines for text
+===================
 
 These important guidelines should be remembered when writing a FAQ entry:
 
@@ -36,11 +38,13 @@ These important guidelines should be remembered when writing a FAQ entry:
  1. Remember that your text will shortly become Google-able, and likely be cached in many places around the globe.  When writing your FAQ question, think about what a common user would want to search/google for in order to find the answer.
  1. If Open MPI displays specific error or warning messages, include that text in the FAQ entry somewhere (e.g., in a faqcode section in the answer).  Many users will cut-n-paste OMPI output into a google text box when looking for solutions to their problems.  Putting the exact text on the FAQ page makes the answer Google-able/findable.
 
-### Adding a new category
+Adding a new category
+=====================
 
 Essentially, edit the `faq/categories.inc` file, mimicking the syntax you see there.
 
-### Adding a new FAQ entry
+Adding a new FAQ entry
+======================
 
 Go to the `faq/*.inc` file for the appropriate category.  Again, mimic the structure and syntax you see there.  Specifically, add three new entries:
 
@@ -48,17 +52,19 @@ Go to the `faq/*.inc` file for the appropriate category.  Again, mimic the struc
  1. `$anchor[]` with an HTML anchor for use within this category (*.inc file or web page)
  1. `$a[]` with the text of the answer
 
-### Markup
+Markup
+======
 
 Again, there is limited markup, but you can embed HTML for richer presentation.  In any case, the rest of this page discusses various aspects of this markup.
 
 Quotes
-=====
+------
 
 If you include quotes (") in your question or answer, you *must* escape them!  Remember that these are PHP strings, so an un-escaped quote will terminate the string.  For example:
 
 ```php
 # This is bad and will cause a run-time PHP error
+# (note the syntax highlighting below shows the error)
 $q[] = "When did Socrates ask, "I drank what?"";
 
 $anchor[] = "mpirun-out-of-memory";
@@ -67,8 +73,8 @@ $anchor[] = "mpirun-out-of-memory";
 $a[] = "Socrates never said \"I drank what?\".  It is a line from the cult movie _Real Genius_.";
 ```
 
-Bold / asterisk
-=====
+Boldface / asterisk
+-------------------
 
 Asterisk (*): Putting asterisks around one or more words results in boldfacing those words in the output (`<strong>` and `</strong>`).  For example:
 
@@ -93,18 +99,18 @@ The qu<strong>ick brown f</strong>ox jumped over the lazy dog.
 This limitation applies to other markup such as underscores and square brackets as well.
 
 Emphasis / underscore
-=====
+---------------------
 
 Underscore (_): Putting underscores around one or more words results in emphasizing those words in the output (`<em>` and `</em>`).  For example:
 
 ```
-The *quick brown fox* jumped over the lazy dog.
+The _quick brown fox_ jumped over the lazy dog.
 ```
 
 will result in output like this: The *quick brown fox* jumped over the lazy dog.
 
 Fixed font / square brackets
-=====
+----------------------------
 
 Putting square brackets ([]) around one or more words results in using a fixed font (`<code>` and `</code>`).  For example:
 
@@ -115,17 +121,17 @@ The [quick brown fox] jumped over the lazy dog.
 will result in output like this: The `quick brown fox` jumped over the lazy dog.
 
 Long sections of fixed-width text
-=====
+---------------------------------
 
 To display some code or perhaps an example text file, use the `<faqcode>` and `</faqcode>` delimiters.  The FAQ engine will convert this to a `<code>`-based environment, but also set the background and an enclosing text box (similar to what Github does for multi-line 3-single-quote sections).  So don't use `<code>` and `</code>` directly -- use `<faqcode>` and `</faqcode>`.
 
 Linking to on-site URLs
-=====
+-----------------------
 
 Remember that the Open MPI web site is mirrored.  So, when linking to other pages in the Open MPI web site, you should almost always use relative links.  I.e., link to `$topdir/about/members/` instead of `http://www.open-mpi.org/about/members/`, where `$topdir` is a pre-defined PHP variable that will either be ".", or "..", or "../..", or whatever is relevant to reach the top-level directory relative to where the current page is located.
 
 Linking to off-site URLs
-=====
+------------------------
 
 We track Open MPI web site usage using Google Analytics.  As such, we also want to track when and how people navigate off the Open MPI web site to a remote site (i.e., the "exit point" from the Open MPI web site).  We have a PHP helper routine for assisting with creating the relevant HTML and javascript to tell Google Analytics when this happens.  If your answer contains a link to a URL that is outside of the Open MPI web site, use the `aurchin_click()` PHP routine to generate the HREF HTML for you.  For example, instead of:
 
