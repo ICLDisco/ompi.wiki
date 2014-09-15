@@ -136,7 +136,7 @@ Linking to off-site URLs
 We track Open MPI web site usage using Google Analytics.  As such, we also want to track when and how people navigate off the Open MPI web site to a remote site (i.e., the "exit point" from the Open MPI web site).  We have a PHP helper routine for assisting with creating the relevant HTML and javascript to tell Google Analytics when this happens.  If your answer contains a link to a URL that is outside of the Open MPI web site, use the `aurchin_click()` PHP routine to generate the HREF HTML for you.  For example, instead of:
 
 ```php
-$a[] = "Here is an off-site link to <a href="http://www.google.com/>Google</a>.";
+$a[] = "Here is an off-site link to <a href=\"http://www.google.com/\">Google</a>.";
 ```
 
 use:
