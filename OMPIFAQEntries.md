@@ -14,7 +14,7 @@ The Open MPI web site is maintained in the "ompi-www" Git repository (https://gi
 $ git clone https://github.com/open-mpi/ompi-www.git
 
 # This clone will be able ot push back up to Github
-$ git@github.com:open-mpi/ompi-www.git
+$ git clone git@github.com:open-mpi/ompi-www.git
 ```
 
 The FAQ is in the `faq/` subdirectory.
