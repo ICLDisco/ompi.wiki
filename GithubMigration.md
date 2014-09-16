@@ -132,6 +132,8 @@ I need approximately 1 business day to do this conversion.  Need to find a day t
 
 When's good?
 
+***DECIDED: Wednesday, September 24, 2014***
+
 After the conversion
 ====================
 
@@ -141,4 +143,3 @@ After the conversion
 * All open CMRs will need to be re-filed as pull requests.  Trac CMRs are not automatically being converted.
 * Anyone using the existing Github `ompi-svn-mirror` repo will likely need to extract their non-upstream work and rebase it onto a fresh `ompi` clone.
 * **SVN and Trac will be preserved in read-only modes.**  I.e., old links to SVN and Trac will still *work*, but you won't be able to change anything.
-
