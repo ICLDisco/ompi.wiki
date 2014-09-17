@@ -2,7 +2,7 @@ Open MPI bugs are tracked in the [Github Issues tracker](https://github.com/open
 
 You must have a Github account to submit bugs.
 
-If this is a code contribution / pull request, then you should file a pull request, not a normal Github issue.
+If this is a code contribution / pull request, then [you should file a pull request](https://help.github.com/articles/creating-a-pull-request), not a normal Github issue.
 
 
 [Submitting a bug or enhancement](https://github.com/open-mpi/ompi/issues) requires two general steps:
