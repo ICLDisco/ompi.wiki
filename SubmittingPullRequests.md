@@ -1,10 +1,8 @@
 In the Open MPI project, we track three main things:
 
-1. [[Bugs and enhancement|SubmittingBugs]] requests are tracked in the [Github Issues tracker *in the `ompi` repository*](https://github.com/open-mpi/ompi/issues).
-1. [[Requests to get code into the release branches|SubmittingPullRequests]] are tracked in the [Pull Requests *in the `ompi-release` repository*](https://github.com/open-mpi/ompi-release/pulls/).
-1. [[RFCs|SubmittingRFCs]] (i.e., "hey, I've got an idea -- what do people think about this?") are typically tracked in the [Pull Requests *in the `ompi` repository*](https://github.com/open-mpi/ompi/pulls/).
-
-If this is a code contribution / pull request, then [you should file a pull request](https://help.github.com/articles/creating-a-pull-request), not a normal Github issue.
+1. [[Bugs and enhancement requests|SubmittingBugs]]: These tracked in the Github Issues tracker *in the `ompi` repository*.
+1. [[Requests to get code into the release branches|SubmittingPullRequests]]: These are tracked in the Pull Requests *in the `ompi-release` repository*.
+1. [[RFCs|SubmittingRFCs]] (i.e., "hey, I've got an idea -- what do people think about this?"): These are typically tracked in the Pull Requests *in the `ompi` repository*.
 
 You must have a Github account to submit bugs or pull requests.
 
