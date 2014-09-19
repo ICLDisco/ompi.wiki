@@ -9,8 +9,6 @@ If this is a code contribution / pull request, then [you should file a pull requ
 
 You must have a Github account to submit bugs or pull requests.
 
-*-- This wiki page describes how to submit pull requests to get code into release branches --*
-
 Submitting a Pull Request
 =========================
 
