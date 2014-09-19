@@ -14,8 +14,8 @@ Submit a bug or enhancement request [via Github Issues in the `ompi` repository]
 1. Submit the title and body.
 1. Assign labels, a milestone, and a developer.
 
-Submit the title and body
--------------------------
+1. Submit the title and body
+----------------------------
 
 ### Title
 
@@ -41,8 +41,8 @@ Unfortunately, Github issues only support picture attachments.  If you have a pi
 
 For all other attachments, if they're too long to paste into the bug itself, then please post them elsewhere (e.g., [Github's Gist service](https://gist.github.com/) is a good choice) and then link to them in the body or a comment of the ticket.
 
-Assign labels, milestone, and developer
----------------------------------------
+2. Assign labels, milestone, and developer
+------------------------------------------
 
 Once you have submitted the initial issue, we ask that you do a few more things:
 
