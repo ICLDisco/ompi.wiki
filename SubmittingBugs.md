@@ -9,7 +9,7 @@ You must have a Github account to submit bugs or pull requests.
 Submitting a Bug/Enhancement Request
 ====================================
 
-[Submitting a bug or enhancement](https://github.com/open-mpi/ompi/issues) requires two general steps:
+Submit a bug or enhancement request [via Github Issues in the `ompi` repository](https://github.com/open-mpi/ompi/issues).  Submissions require two general steps:
 
 1. Submit the title and body.
 1. Assign labels, a milestone, and a developer.

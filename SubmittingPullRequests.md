@@ -9,6 +9,8 @@ You must have a Github account to submit bugs or pull requests.
 Submitting a Pull Request
 =========================
 
+Pull Requests for the Open MPI release branches are filed via developer's personal Github repositories, and end up in the [`ompi-release` repository Pull Requests listing](https://github.org/open-mpi/ompi-release/pulls).
+
 Generally, an Open MPI developer writes new code and pushes it to the `master` branch on the main `ompi` repo.  To get that code into a release branch, the developer must submit a Pull Request to get it pulled to the appropriate release branch.
 
 [[Recall that OMPI has the `ompi` and `ompi-release` repositories|GithubRepos]].  Main development work is done on `ompi`.  When code has been vetted, it is moved to an appropriate release branch in the `ompi-release` repo.  Official distribution tarballs are made from the `ompi-release` repo.
