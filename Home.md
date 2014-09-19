@@ -9,7 +9,8 @@ Using Git and Github
 * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
 * [[How to submit a bug or enhancement|SubmittingBugs]]
-* [[How to submit a pull request (i.e., move code to a release branch)|InitialGitSetup#workflow-for-cherry-pick-model]]
+* [[How to submit a pull request (i.e., move code to a release branch)|SubmittingPullRequests]]
+* [[How to submit an RFC|SubmittingRFCs]]
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 
