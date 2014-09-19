@@ -26,6 +26,6 @@ The general scheme of how this works is:
 1. Developer pushes their topic branch to their personal Github repo (**NOT** the main `ompi` repo!).
 1. Developer files a Pull Request to bring the code to the relevant branch in the `ompi-release` repo.
 
-Once the Pull Request is filed, there can be discussion on the PR, and the developer may revise their patch (or series of patches) on the topic branch.  Finally, when the PR is merged into the target branch on `ompi-release`, the PR is closed and the topic branch at Github and in the developer's local repo can be deleted.
+Once the Pull Request is filed, there can be discussion on the PR, and the developer may revise their patch (or series of patches) on the topic branch, and re-push to their personal Github repo to allow others to see the changes.  Finally, when the PR is merged into the target branch on `ompi-release`, the PR is closed and the topic branch at Github and in the developer's local repo can be deleted.
 
 An example of this developer process -- and its associated git commands -- [[is shown on this wiki page|InitialGitSetup#workflow-for-cherry-pick-model]].
