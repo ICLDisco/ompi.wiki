@@ -13,7 +13,7 @@ Pull Requests for the Open MPI release branches are filed via developer's person
 
 Generally, an Open MPI developer writes new code and pushes it to the `master` branch on the main `ompi` repo.  To get that code into a release branch, the developer must submit a Pull Request to get it pulled to the appropriate release branch.
 
-[[Recall that OMPI has the `ompi` and `ompi-release` repositories|GithubRepos]].  Main development work is done on `ompi`.  When code has been vetted, it is moved to an appropriate release branch in the `ompi-release` repo.  Official distribution tarballs are made from the `ompi-release` repo.
+[Recall that Open MPI has `ompi` and `ompi-release` Github repositories|GithubRepos].  Main development work is done on `ompi`.  When code has been vetted, it is moved to an appropriate release branch in the `ompi-release` repo.  Official distribution tarballs are made from the `ompi-release` repo.
 
 Further recall that developers do not have write access into `ompi-release`.  When they have code they want to get included in a release branch, they must submit a Github Pull Request.
 
