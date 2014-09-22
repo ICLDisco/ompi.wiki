@@ -28,7 +28,7 @@ Nice to Have Features
 * MPI 4 features
   - endpoints proposal
   - ULMF?
-* ROMIO refresh (to bad can't handle as git submodule)
+* ROMIO refresh (too bad can't handle as git submodule)
 
 Terminating support
 -----
