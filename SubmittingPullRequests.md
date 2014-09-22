@@ -22,7 +22,7 @@ The general scheme of how this works is:
 1. Developer writes/commits code in the `master` branch of their local `ompi` clone.
 1. Developer pushes this code up to the `ompi` repo on Github.
 1. Developer creates a topic branch in their local repo from the desired release branch in their local repo.
-1. Developer merges the changes from `master` to their local topic branch.
+1. Developer cherry-picks the changes from `master` to their local topic branch.
 1. Developer pushes their topic branch to their personal Github repo (**NOT** the main `ompi` repo!).
 1. Developer files a Pull Request to bring the code to the relevant branch in the `ompi-release` repo.
 
