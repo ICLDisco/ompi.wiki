@@ -1,35 +1,52 @@
-Notes for the v1.7
+Notes for the v1.9
 =====
 
 Timeline
 -----
 
-* June 22 commit new features to trunk for 1.7.0
-* June 29 trunk branches to 1.7.0
-* Aug 15th 1.7.0 feature complete
-* Oct 1 release of 1.7.0 (tentative)
+* Mid December (12/17/14) master branched to 1.9.0
+* March (3/10/15) 1.9.0 feature complete
+* June (6/8/15) release of 1.9.0 
 
-Branch point gating
+Must Have Features
 -----
 
-* ORTE State Machine (Complete)
-* uGNI / Cray XE support
+* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, IBVERBS)
+* Support for thread-based asynchronous progress for BTLs
+* Switch to using OMPI I/O as default
+* Switch to vader as default for shared memory BTL (contingent on thread safety of vader)
+* PMIx features
+* relevant MPI 3.1 tickets 
+* relevant MPI 3.0 errata
 * Non-blocking Collectives
   - Fortran bindings
   - Implementation of good ones
   - bring in libnbc for basic
-* grdma mpool
-* June 22nd goal for all gating to be in
-* June 29th goal for branching
+
+Nice to Have Features
+-----
+
+* cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
+* support for MLNX DC protocol in ibverbs BTL?
+* libfabric support (at least an MTL)
+* MPI 4 features
+  - endpoints proposal
+  - ULMF?
+* ROMIO refresh (to bad can't handle as git submodule)
+
+Terminating support
+-----
+* Cray XT legacy items (ESS alps component, etc.)
+* MX
+  - what other BTLs do delete?
+* Clean up README, if we can't test it, don't say we support it
+* Other code cleanup, e.g. coll hierarch component.
 
 Topics of Focus
 -----
 
 * [[MPI-2.2 Compliance|MPIConformance#MPI2.2]]
 * [[MPI-3 Compliance|MPIConformance#MPI3.0]]
-* State-machine based ORTE
-* Thread safety (progress and MPI)
- - Turn ORTE progress thread on by default for now, see what breaks over next few weeks. If all is okay, then remove option
 * BTL Resiliance
   - Failover (PML issue?)
   - Recovery from resource exhaustion
