@@ -11,10 +11,10 @@ Timeline
 Must Have Features
 -----
 
-* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER, IBVERBS)
+* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, IBVERBS)
 * Support for thread-based asynchronous progress for BTLs
 * Switch to using OMPI I/O as default
-* Switch to vader as default for shared memory BTL (contingent on thread safety of vader)
+* Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14)
 * PMIx features
 * relevant MPI 3.1 tickets 
 * relevant MPI 3.0 errata
