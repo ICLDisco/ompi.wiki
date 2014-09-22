@@ -11,17 +11,13 @@ Timeline
 Must Have Features
 -----
 
-* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, IBVERBS)
+* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER, IBVERBS)
 * Support for thread-based asynchronous progress for BTLs
 * Switch to using OMPI I/O as default
 * Switch to vader as default for shared memory BTL (contingent on thread safety of vader)
 * PMIx features
 * relevant MPI 3.1 tickets 
 * relevant MPI 3.0 errata
-* Non-blocking Collectives
-  - Fortran bindings
-  - Implementation of good ones
-  - bring in libnbc for basic
 
 Nice to Have Features
 -----
@@ -57,14 +53,9 @@ Testing
 -----
 
 * What do we want to test?
-  - Need to come up with options list
-  - Who can write tests?
+  - More threadsafety tests
+  - OMPI I/O tests, refresh from HDF group?
 
-Workshop
------
-
-* Open MPI 1.7 release item
-* PML code-forking issue
 
 Stale code check
 -----
