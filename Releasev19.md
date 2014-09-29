@@ -176,22 +176,17 @@ Stale code check
 | ompi | allocator    | basic          | NVIDIA |
 | ompi | allocator    | bucket         | NVIDIA |
 | ompi | bml          | r2             | SNL |
-| ompi | btl          | elan           | removed from trunk |
-| ompi | btl          | gm             | removed from trunk |
-| ompi | btl          | mx             | removed from 1.7 |
-| ompi | btl          | ofud           | removed from 1.7 |
 | ompi | btl          | openib         | Mellanox |
-| ompi | btl          | portals        | removed from 1.7 |
-| ompi | btl          | sctp           | removed from 1.7 |
+| ompi | btl          | portals4       | SNL |
+| ompi | btl          | scif           | ? |
 | ompi | btl          | self           | UTK |
 | ompi | btl          | sm             | LANL |
 | ompi | btl          | smcuda         | NVIDIA |
 | ompi | btl          | tcp            | UTK |
 | ompi | btl          | template       | removed from 1.7 |
-| ompi | btl          | udapl          | Oracle (removed from 1.7) |
 | ompi | btl          | ugni           | LANL |
+| ompi | btl          | usnic          | Cisco |
 | ompi | btl          | vader          | LANL |
-| ompi | btl          | wv             | HLRS |
 | ompi | coll         | basic          | UH |
 | ompi | coll         | demo           | removed from 1.7 |
 | ompi | coll         | fca            | Mellanox |
@@ -230,7 +225,6 @@ Stale code check
 | ompi | mpool        | sm             | LANL |
 | ompi | mtl          | mx             | SNL |
 | ompi | mtl          | mxm            | Mellanox |
-| ompi | mtl          | portals        | removed from 1.7 |
 | ompi | mtl          | portals4       | SNL |
 | ompi | mtl          | psm            | SNL/Intel |
 | ompi | op           | example        | Cisco (removed from 1.7) |
@@ -240,9 +234,7 @@ Stale code check
 | ompi | pml          | bfo            | Oracle |
 | ompi | pml          | cm             | SNL |
 | ompi | pml          | crcpw          | IU |
-| ompi | pml          | csum           | removed from 1.7 **(remove from trunk?)** |
-| ompi | pml          | dr             | removed from 1.7 **(remove from trunk?)** |
-| ompi | pml          | example        | removed from 1.7 |
+| ompi | pml          | example        | ?    |
 | ompi | pml          | ob1            | LANL |
 | ompi | pml          | v              | UTK |
 | ompi | pubsub       | orte           | rhc |
