@@ -62,6 +62,8 @@ Stale code check
 
 |      |  Framework   |  Component     |  Responsible Organization  |
 |---|---|---|---|
+| opal | allocator    | basic          | NVIDIA |
+| opal | allocator    | bucket         | NVIDIA |
 | opal | backtrace    | execinfo       | SNL |
 | opal | backtrace    | none           | SNL |
 | opal | backtrace    | printstack     | SNL |
