@@ -60,7 +60,7 @@ Testing
   - OMPI I/O tests, refresh from HDF group?
 
 
-Stale code check
+Stale code check - Opal
 -----
 
 |      |  Framework   |  Component     |  Responsible Organization  |
@@ -128,6 +128,12 @@ Stale code check
 | opal | timer        | linux          | SNL |
 | opal | timer        | solaris        | Oracle |
 | opal | timer        | windows        | HLRS |
+
+Stale code check - ORTE
+-----
+
+|      |  Framework   |  Component     |  Responsible Organization  |
+|---|---|---|---|
 | orte | errmgr       | default_app    | rhc |
 | orte | errmgr       | default_hnp    | rhc |
 | orte | errmgr       | default_orted  | rhc |
@@ -191,8 +197,12 @@ Stale code check
 | orte | state        | staged_hnp     | ? |
 | orte | state        | staged_orte    | ? |
 | orte | state        | tool           | ? |
-| opal | allocator    | basic          | NVIDIA |
-| opal | allocator    | bucket         | NVIDIA |
+
+Stale code check - OMPI
+-----
+
+|      |  Framework   |  Component     |  Responsible Organization  |
+|---|---|---|---|
 | ompi | bml          | r2             | SNL |
 | ompi | coll         | basic          | UH |
 | ompi | coll         | cuda           | NVIDIA |
