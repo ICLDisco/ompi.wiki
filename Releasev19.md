@@ -95,8 +95,8 @@ Stale code check
 | opal | crs          | self           | UTK |
 | opal | event        | libevent2019   | rhc |
 | opal | hwloc        | external       | Cisco |
-| opal | hwloc        | hwloc172       | ? |
-| opal | hwloc        | hwloc191       | ? |
+| opal | hwloc        | hwloc172       | Cisco - delete this? |
+| opal | hwloc        | hwloc191       | Intel |
 | opal | if           | bsdx_ipv4      | rhc |
 | opal | if           | bsdx_ipv6      | rhc |
 | opal | if           | linux_ipv6     | rhc |
