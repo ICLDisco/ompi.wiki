@@ -186,39 +186,39 @@ Stale code check
 | ompi | coll         | sync           | removed from trunk |
 | ompi | coll         | tuned          | UTK |
 | ompi | coll         | libnbc         | SNL |
-| ompi | common       | cuda           | NVIDIA |
-| ompi | common       | mx             | SNL |
-| ompi | common       | portals        | removed from 1.7 |
-| ompi | common       | sm             | LANL |
-| ompi | common       | ugni           | LANL |
+| opal | common       | cuda           | NVIDIA |
+| opal | common       | ofacm          | ? |
+| opal | common       | sm             | LANL |
+| opal | common       | ugni           | LANL |
+| opal | common       | verbs          | ? |
 | ompi | crcp         | bkmrk          | IU |
 | ompi | dpm          | orte           | rhc |
 | ompi | fbtl         | posix          | UH |
+| ompi | fbtl         | plfs           | ? |
 | ompi | fbtl         | pvfs2          | UH |
-| ompi | fcache       | ux             | UH **(probably remove before 1.7)** |
 | ompi | fcoll        | dynamic        | UH |
 | ompi | fcoll        | individual     | UH |
 | ompi | fcoll        | static         | UH |
 | ompi | fcoll        | two_phase      | UH |
-| ompi | fcoll        | ylib           | UH **(no 1.7)** |
 | ompi | fs           | lustre         | UH |
+| ompi | fs           | plfs           | ?  |
 | ompi | fs           | pvfs2          | UH |
 | ompi | fs           | ufs            | UH |
 | ompi | io           | ompio          | UH |
 | ompi | io           | romio          | Cisco |
-| ompi | mpool        | fake           | removed from 1.7 |
-| ompi | mpool        | gpusm          | NVIDIA |
-| ompi | mpool        | grdma          | LANL |
-| ompi | mpool        | rdma           | Mellanox **(likely removed for grdma)** |
-| ompi | mpool        | rgpusm         | NVIDIA |
-| ompi | mpool        | sm             | LANL |
+| opal | mpool        | gpusm          | NVIDIA |
+| opal | mpool        | grdma          | LANL |
+| opal | mpool        | rgpusm         | NVIDIA |
+| opal | mpool        | sm             | LANL |
+| opal | mpool        | udreg          | LANL |
 | ompi | mtl          | mxm            | Mellanox |
 | ompi | mtl          | portals4       | SNL |
 | ompi | mtl          | psm            | SNL/Intel |
 | ompi | op           | example        | Cisco (removed from 1.7) |
 | ompi | op           | x86            | Cisco (removed from 1.7) |
-| ompi | osc          | pt2pt          | **remove from 1.7** |
+| ompi | osc          | portals4       | SNL |
 | ompi | osc          | rdma           | SNL |
+| ompi | osc          | sm             | ? |
 | ompi | pml          | bfo            | Oracle |
 | ompi | pml          | cm             | SNL |
 | ompi | pml          | crcpw          | IU |
@@ -227,9 +227,10 @@ Stale code check
 | ompi | pml          | v              | UTK |
 | ompi | pubsub       | orte           | rhc |
 | ompi | pubsub       | pmi            | rhc |
-| ompi | rcache       | rb             | NVIDIA |
-| ompi | rcache       | vma            | LANL |
-| ompi | sharedfp     | dummy          | UH |
-| ompi | topo         | unity          | Cisco |
+| opal | rcache       | vma            | LANL |
+| ompi | sharedfp     | addproc        | UH |
+| ompi | sharedfp     | individual     | UH |
+| ompi | sharedfp     | lockedfile     | UH |
+| ompi | sharedfp     | sm             | UH |
 | ompi | vprotocol    | example        | UTK |
 | ompi | vprotocol    | pessimist      | UTK |
