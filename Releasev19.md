@@ -74,7 +74,7 @@ Stale code check
 | opal | crs          | self           | UTK |
 | opal | event        | libevent2019   | rhc |
 | opal | hwloc        | external       | Cisco |
-| opal | hwloc        | hwloc132       | Cisco |
+| opal | hwloc        | hwloc172       | ? |
 | opal | if           | bsdx_ipv4      | rhc |
 | opal | if           | bsdx_ipv6      | rhc |
 | opal | if           | linux_ipv6     | rhc |
@@ -104,35 +104,25 @@ Stale code check
 | orte | errmgr       | default_app    | rhc |
 | orte | errmgr       | default_hnp    | rhc |
 | orte | errmgr       | default_orted  | rhc |
-| orte | ess          | alps           | LANL
-| orte | ess          | cnos           | Defunct (deleted from trunk) |
+| orte | ess          | alps           | LANL |
 | orte | ess          | env            | rhc |
 | orte | ess          | generic        | rhc |
 | orte | ess          | hnp            | rhc |
 | orte | ess          | lsf            | rhc |
 | orte | ess          | pmi            | rhc |
-| orte | ess          | portals4_shmem | Defunct (deleted from trunk) |
 | orte | ess          | singleton      | rhc |
 | orte | ess          | slurm          | rhc |
 | orte | ess          | tm             | rhc |
 | orte | ess          | tool           | rhc |
 | orte | filem        | rsh            | IU |
 | orte | grpcomm      | bad            | rhc |
-| orte | grpcomm      | cnos           | removed from trunk |
 | orte | grpcomm      | hier           | rhc |
 | orte | grpcomm      | pmi            | rhc |
-| orte | grpcomm      | portals4_shmem | removed from trunk |
 | orte | iof          | hnp            | rhc |
 | orte | iof          | mr_hnp         | rhc |
 | orte | iof          | mr_orted       | rhc |
 | orte | iof          | orted          | rhc |
 | orte | iof          | tool           | rhc |
-| orte | notifier     | command        | removed from trunk |
-| orte | notifier     | file           | removed from trunk |
-| orte | notifier     | ftb            | removed from trunk |
-| orte | notifier     | hnp            | removed from trunk |
-| orte | notifier     | smtp           | removed from trunk |
-| orte | notifier     | syslog         | removed from trunk |
 | orte | odls         | default        | rhc |
 | orte | odls         | process        | HLRS |
 | orte | oob          | tcp            | rhc |
@@ -140,7 +130,6 @@ Stale code check
 | orte | plm          | alps           | rhc |
 | orte | plm          | ccp            | HLRS |
 | orte | plm          | lsf            | IBM |
-| orte | plm          | poe            | removed from trunk |
 | orte | plm          | process        | HLRS |
 | orte | plm          | rsh            | rhc |
 | orte | plm          | slurm          | rhc |
@@ -223,7 +212,6 @@ Stale code check
 | ompi | mpool        | rdma           | Mellanox **(likely removed for grdma)** |
 | ompi | mpool        | rgpusm         | NVIDIA |
 | ompi | mpool        | sm             | LANL |
-| ompi | mtl          | mx             | SNL |
 | ompi | mtl          | mxm            | Mellanox |
 | ompi | mtl          | portals4       | SNL |
 | ompi | mtl          | psm            | SNL/Intel |
