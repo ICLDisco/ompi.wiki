@@ -65,6 +65,22 @@ Stale code check
 | opal | backtrace    | execinfo       | SNL |
 | opal | backtrace    | none           | SNL |
 | opal | backtrace    | printstack     | SNL |
+| opal | btl          | openib         | Mellanox |
+| opal | btl          | portals4       | SNL |
+| opal | btl          | scif           | ? |
+| opal | btl          | self           | UTK |
+| opal | btl          | sm             | LANL |
+| opal | btl          | smcuda         | NVIDIA |
+| opal | btl          | tcp            | UTK |
+| opal | btl          | template       | removed from 1.7 |
+| opal | btl          | ugni           | LANL |
+| opal | btl          | usnic          | Cisco |
+| opal | btl          | vader          | LANL |
+| opal | common       | cuda           | NVIDIA |
+| opal | common       | ofacm          | ? |
+| opal | common       | sm             | LANL |
+| opal | common       | ugni           | LANL |
+| opal | common       | verbs          | ? |
 | opal | compress     | bzip           | IU |
 | opal | compress     | gzip           | IU |
 | opal | crs          | blcr           | UTK |
@@ -88,8 +104,14 @@ Stale code check
 | opal | memchecker   | valgrind       | HLRS |
 | opal | memory       | linux          | Mellanox |
 | opal | memory       | malloc_solaris | Oracle |
+| opal | mpool        | gpusm          | NVIDIA |
+| opal | mpool        | grdma          | LANL |
+| opal | mpool        | rgpusm         | NVIDIA |
+| opal | mpool        | sm             | LANL |
+| opal | mpool        | udreg          | LANL |
 | opal | pstat        | linux          | rhc |
 | opal | pstat        | test           | rhc |
+| opal | rcache       | vma            | LANL |
 | opal | shmem        | mmap           | Oracle/LANL |
 | opal | shmem        | posix          | LANL |
 | opal | shmem        | sysv           | LANL |
@@ -167,17 +189,6 @@ Stale code check
 | opal | allocator    | basic          | NVIDIA |
 | opal | allocator    | bucket         | NVIDIA |
 | ompi | bml          | r2             | SNL |
-| opal | btl          | openib         | Mellanox |
-| opal | btl          | portals4       | SNL |
-| opal | btl          | scif           | ? |
-| opal | btl          | self           | UTK |
-| opal | btl          | sm             | LANL |
-| opal | btl          | smcuda         | NVIDIA |
-| opal | btl          | tcp            | UTK |
-| opal | btl          | template       | removed from 1.7 |
-| opal | btl          | ugni           | LANL |
-| opal | btl          | usnic          | Cisco |
-| opal | btl          | vader          | LANL |
 | ompi | coll         | basic          | UH |
 | ompi | coll         | cuda           | NVIDIA |
 | ompi | coll         | demo           | removed from 1.7 |
@@ -192,11 +203,6 @@ Stale code check
 | ompi | coll         | sm             | LANL |
 | ompi | coll         | tuned          | UTK |
 | ompi | coll         | libnbc         | SNL |
-| opal | common       | cuda           | NVIDIA |
-| opal | common       | ofacm          | ? |
-| opal | common       | sm             | LANL |
-| opal | common       | ugni           | LANL |
-| opal | common       | verbs          | ? |
 | ompi | crcp         | bkmrk          | IU |
 | ompi | dpm          | orte           | rhc |
 | ompi | fbtl         | posix          | UH |
@@ -212,11 +218,6 @@ Stale code check
 | ompi | fs           | ufs            | UH |
 | ompi | io           | ompio          | UH |
 | ompi | io           | romio          | Cisco |
-| opal | mpool        | gpusm          | NVIDIA |
-| opal | mpool        | grdma          | LANL |
-| opal | mpool        | rgpusm         | NVIDIA |
-| opal | mpool        | sm             | LANL |
-| opal | mpool        | udreg          | LANL |
 | ompi | mtl          | mxm            | Mellanox |
 | ompi | mtl          | portals4       | SNL |
 | ompi | mtl          | psm            | SNL/Intel |
@@ -233,7 +234,6 @@ Stale code check
 | ompi | pml          | v              | UTK |
 | ompi | pubsub       | orte           | rhc |
 | ompi | pubsub       | pmi            | rhc |
-| opal | rcache       | vma            | LANL |
 | ompi | sharedfp     | addproc        | UH |
 | ompi | sharedfp     | individual     | UH |
 | ompi | sharedfp     | lockedfile     | UH |
