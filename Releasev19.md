@@ -18,17 +18,25 @@ Must Have Features
 * PMIx features
 * relevant MPI 3.1 tickets 
 * relevant MPI 3.0 errata
+* ROMIO refresh
+
+Must Have Architecture Specific Features
+-----
+
+* Rationalized configuration for Cray XE/XC
+* Scalingn features, maintainability work for Cray uGNI BTL
+* usNIC stuff: libusd, .. etc.
+* ---whatever else others add here...
 
 Nice to Have Features
 -----
 
 * cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* support for MLNX DC protocol in ibverbs BTL?
+* support for MLNX DC protocol in ibverbs BTL
 * libfabric support (at least an MTL)
 * MPI 4 features
   - endpoints proposal
   - ULMF?
-* ROMIO refresh (too bad can't handle as git submodule)
 
 Terminating support
 -----
@@ -41,13 +49,8 @@ Terminating support
 Topics of Focus
 -----
 
-* [[MPI-2.2 Compliance|MPIConformance#MPI2.2]]
-* [[MPI-3 Compliance|MPIConformance#MPI3.0]]
-* BTL Resiliance
-  - Failover (PML issue?)
-  - Recovery from resource exhaustion
-  - Flow control
-* Process failure notification
+* [[MPI-3 Errata Items|MPIConformance#MPI2.2]]
+* [[MPI-3.1 Compliance|MPIConformance#MPI3.0]]
 
 Testing
 -----
