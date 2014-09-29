@@ -16,8 +16,8 @@ Must Have Features
 * Switch to using OMPI I/O as default
 * Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14)
 * PMIx features
-* relevant MPI 3.1 tickets 
-* relevant MPI 3.0 errata
+* relevant [[MPI-3 Errata Items|MPIConformance#MPI2.2]]
+* relevant [[MPI-3.1 Compliance|MPIConformance#MPI3.0]]
 * ROMIO refresh
 
 Must Have Architecture Specific Features
@@ -45,12 +45,6 @@ Terminating support
   - what other BTLs do delete?
 * Clean up README, if we can't test it, don't say we support it
 * Other code cleanup, e.g. coll hierarch component.
-
-Topics of Focus
------
-
-* [[MPI-3 Errata Items|MPIConformance#MPI2.2]]
-* [[MPI-3.1 Compliance|MPIConformance#MPI3.0]]
 
 Testing
 -----
