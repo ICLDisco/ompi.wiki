@@ -24,7 +24,7 @@ Must Have Architecture Specific Features
 -----
 
 * Rationalized configuration for Cray XE/XC
-* Scalingn features, maintainability work for Cray uGNI BTL
+* Scaling features, maintainability work for Cray uGNI BTL
 * usNIC stuff: libusd, .. etc.
 * ---whatever else others add here...
 
