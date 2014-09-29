@@ -231,7 +231,7 @@ Stale code check
 | ompi | osc          | portals4       | SNL |
 | ompi | osc          | rdma           | SNL |
 | ompi | osc          | sm             | ? |
-| ompi | pml          | bfo            | Oracle |
+| ompi | pml          | bfo            | Oracle - should this be dropped |
 | ompi | pml          | cm             | SNL |
 | ompi | pml          | crcpw          | IU |
 | ompi | pml          | example        | ?    |
