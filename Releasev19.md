@@ -58,7 +58,7 @@ Stale code check - Opal
 -----
 
 |      |  Framework   |  Component     | include in 1.9 |  status |  Responsible Organization  |
-|---|---|---|---| --- | --- |
+|---|---|---|---| --- | ---- |
 | opal | allocator    | basic          | yes |    maintenance |      NVIDIA |
 | opal | allocator    | bucket         | yes |    maintenance |      NVIDIA |
 | opal | backtrace    | execinfo       | yes  |   maintenance |         SNL |
@@ -95,33 +95,33 @@ Stale code check - Opal
 | opal | if           | bsdx_ipv6      | yes  |   maintenance |           rhc |
 | opal | if           | linux_ipv6     | yes  |   maintenance |           rhc |
 | opal | if           | posix_ipv4     | yes  |   maintenance |           rhc |
-| opal | if           | solaris_ipv6   | | | Oracle |
-| opal | if           | windows        | | | HLRS |
-| opal | installdirs  | config         | | |  SNL |
-| opal | installdirs  | env            | | |  SNL |
-| opal | installdirs  | windows        | | |  SNL |
-| opal | memchecker   | valgrind       | | | HLRS |
-| opal | memory       | linux          | | | Mellanox |
-| opal | memory       | malloc_solaris | | | Oracle |
-| opal | mpool        | gpusm          | | | NVIDIA |
-| opal | mpool        | grdma          | | |   LANL |
-| opal | mpool        | rgpusm         | | | NVIDIA |
-| opal | mpool        | sm             | | |   LANL |
-| opal | mpool        | udreg          | | |   LANL |
-| opal | pstat        | linux          | | |    rhc |
-| opal | pstat        | test           | | |    rhc |
-| opal | rcache       | vma            | | |    LANL |
-| opal | shmem        | mmap           | | |   Oracle/LANL |
-| opal | shmem        | posix          | | |    LANL |
-| opal | shmem        | sysv           | | |    LANL |
-| opal | shmem        | windows        | | |    HLRS |
-| opal | timer        | aix            | | |     IBM |
-| opal | timer        | altix          | | |     SNL |
-| opal | timer        | catamount      | | |      SNL - this should go |
-| opal | timer        | darwin         | | |     SNL |
-| opal | timer        | linux          | | |     SNL |
-| opal | timer        | solaris        | | |   Oracle |
-| opal | timer        | windows        | | | HLRS |
+| opal | if           | solaris_ipv6   | ? | inactive | Oracle |
+| opal | if           | windows        | ? (may need for cygwin) | inactive | HLRS |
+| opal | installdirs  | config         | yes | maintenance |  SNL? |
+| opal | installdirs  | env            | yes | maintenance |  SNL? |
+| opal | installdirs  | windows        | ?   | ? |  SNL? |
+| opal | memchecker   | valgrind       | yes | maintenance | HLRS? |
+| opal | memory       | linux          | yes | active | Mellanox |
+| opal | memory       | malloc_solaris | ? | inactive  | Oracle |
+| opal | mpool        | gpusm          | yes | active | NVIDIA |
+| opal | mpool        | grdma          | yes | maintenance |   LANL |
+| opal | mpool        | rgpusm         | yes | active | NVIDIA |
+| opal | mpool        | sm             | yes | maintenance |   LANL |
+| opal | mpool        | udreg          | yes | active |   LANL |
+| opal | pstat        | linux          | yes | maintenance |    rhc |
+| opal | pstat        | test           | yes | maintenance |    rhc |
+| opal | rcache       | vma            | yes | active |    LANL |
+| opal | shmem        | mmap           | yes | maintenance |   Oracle/LANL |
+| opal | shmem        | posix          | yes | maintenance |    LANL |
+| opal | shmem        | sysv           | yes | maintenance |    LANL |
+| opal | shmem        | windows        | ? | inactive |    HLRS? |
+| opal | timer        | aix            | ? | inactive |     IBM? |
+| opal | timer        | altix          | no | inactive |     SNL? |
+| opal | timer        | catamount      | no | inactive |      SNL - this should go |
+| opal | timer        | darwin         | yes | maintenance |     SNL |
+| opal | timer        | linux          | yes | maintenance |     SNL |
+| opal | timer        | solaris        | no | inactive |   Oracle? |
+| opal | timer        | windows        | no | inactive | HLRS? |
 
 Stale code check - ORTE
 -----
