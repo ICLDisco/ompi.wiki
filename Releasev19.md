@@ -57,71 +57,71 @@ Testing
 Stale code check - Opal
 -----
 
-|      |  Framework   |  Component     |  Responsible Organization  |
-|---|---|---|---|
-| opal | allocator    | basic          | NVIDIA |
-| opal | allocator    | bucket         | NVIDIA |
-| opal | backtrace    | execinfo       | SNL |
-| opal | backtrace    | none           | SNL |
-| opal | backtrace    | printstack     | SNL |
-| opal | btl          | openib         | Mellanox |
-| opal | btl          | portals4       | SNL |
-| opal | btl          | scif           | ? |
-| opal | btl          | self           | UTK |
-| opal | btl          | sm             | LANL |
-| opal | btl          | smcuda         | NVIDIA |
-| opal | btl          | tcp            | UTK |
-| opal | btl          | template       | removed from 1.7 |
-| opal | btl          | ugni           | LANL |
-| opal | btl          | usnic          | Cisco |
-| opal | btl          | vader          | LANL |
-| opal | common       | cuda           | NVIDIA |
-| opal | common       | ofacm          | ? |
-| opal | common       | sm             | LANL |
-| opal | common       | ugni           | LANL |
-| opal | common       | verbs          | ? |
-| opal | compress     | bzip           | IU |
-| opal | compress     | gzip           | IU |
-| opal | crs          | blcr           | UTK |
-| opal | crs          | crui           | ? |
-| opal | crs          | dmtcp          | UTK |
-| opal | crs          | none           | UTK |
-| opal | crs          | self           | UTK |
-| opal | event        | libevent2019   | rhc |
-| opal | hwloc        | external       | Cisco |
-| opal | hwloc        | hwloc172       | Cisco - delete this? |
-| opal | hwloc        | hwloc191       | Intel |
-| opal | if           | bsdx_ipv4      | rhc |
-| opal | if           | bsdx_ipv6      | rhc |
-| opal | if           | linux_ipv6     | rhc |
-| opal | if           | posix_ipv4     | rhc |
-| opal | if           | solaris_ipv6   | Oracle |
-| opal | if           | windows        | HLRS |
-| opal | installdirs  | config         | SNL |
-| opal | installdirs  | env            | SNL |
-| opal | installdirs  | windows        | SNL |
-| opal | memchecker   | valgrind       | HLRS |
-| opal | memory       | linux          | Mellanox |
-| opal | memory       | malloc_solaris | Oracle |
-| opal | mpool        | gpusm          | NVIDIA |
-| opal | mpool        | grdma          | LANL |
-| opal | mpool        | rgpusm         | NVIDIA |
-| opal | mpool        | sm             | LANL |
-| opal | mpool        | udreg          | LANL |
-| opal | pstat        | linux          | rhc |
-| opal | pstat        | test           | rhc |
-| opal | rcache       | vma            | LANL |
-| opal | shmem        | mmap           | Oracle/LANL |
-| opal | shmem        | posix          | LANL |
-| opal | shmem        | sysv           | LANL |
-| opal | shmem        | windows        | HLRS |
-| opal | timer        | aix            | IBM |
-| opal | timer        | altix          | SNL |
-| opal | timer        | catamount      | SNL - this should go |
-| opal | timer        | darwin         | SNL |
-| opal | timer        | linux          | SNL |
-| opal | timer        | solaris        | Oracle |
-| opal | timer        | windows        | HLRS |
+|      |  Framework   |  Component     | include in 1.9 |  status |  Responsible Organization  |
+|---|---|---|---| --- | --- |
+| opal | allocator    | basic          | yes |    maintenance |      NVIDIA |
+| opal | allocator    | bucket         | yes |    maintenance |      NVIDIA |
+| opal | backtrace    | execinfo       | yes  |   maintenance |         SNL |
+| opal | backtrace    | none           | yes  |   maintenance |         SNL |
+| opal | backtrace    | printstack     | yes  |   maintenance |         SNL |
+| opal | btl          | openib         | yes  |   maintenance |      Mellanox ? / LANL |
+| opal | btl          | portals4       | yes  |   active      |         SNL |
+| opal | btl          | scif           | yes? |   maintenance |         LANL |
+| opal | btl          | self           | yes  |   maintenance |          UTK |
+| opal | btl          | sm             | yes  |   maintenance |         LANL |
+| opal | btl          | smcuda         | yes  |   active      |       NVIDIA |
+| opal | btl          | tcp            | yes  |   active      |          UTK |
+| opal | btl          | template       | ?    |   maintenance |           ?  |
+| opal | btl          | ugni           | yes  |   active      |         LANL |
+| opal | btl          | usnic          | yes  |   active      |        Cisco |
+| opal | btl          | vader          | yes  |   active      |         LANL |
+| opal | common       | cuda           | yes  |   active      |       NVIDIA |
+| opal | common       | ofacm          | likely no | obsolete |          ?   |
+| opal | common       | sm             | yes  |   maintenance |         LANL |
+| opal | common       | ugni           | yes  |   active      |         LANL |
+| opal | common       | verbs          | yes  |   maintenance |  Mellanox/LANL? |
+| opal | compress     | bzip           | yes  |   maintenance |           IU? |
+| opal | compress     | gzip           | yes  |   maintenance |           IU? |
+| opal | crs          | blcr           | yes  |   inactive  ? |          UTK |
+| opal | crs          | criu           |  ?   |   active?     |      Cisco, kind of |
+| opal | crs          | dmtcp          |  ?   |       ?       | UTK |
+| opal | crs          | none           | yes  |   inactive    |           UTK |
+| opal | crs          | self           | yes  |   inactive    |  UTK |
+| opal | event        | libevent2019   | yes  |   active      |  rhc |
+| opal | hwloc        | external       | yes  |   maintenance |         Cisco |
+| opal | hwloc        | hwloc172       | no   |   obsolete    |         Cisco |
+| opal | hwloc        | hwloc191       | yes  |   maintenance |         Intel |
+| opal | if           | bsdx_ipv4      | yes  |   maintenance |           rhc |
+| opal | if           | bsdx_ipv6      | yes  |   maintenance |           rhc |
+| opal | if           | linux_ipv6     | yes  |   maintenance |           rhc |
+| opal | if           | posix_ipv4     | yes  |   maintenance |           rhc |
+| opal | if           | solaris_ipv6   | | | Oracle |
+| opal | if           | windows        | | | HLRS |
+| opal | installdirs  | config         | | |  SNL |
+| opal | installdirs  | env            | | |  SNL |
+| opal | installdirs  | windows        | | |  SNL |
+| opal | memchecker   | valgrind       | | | HLRS |
+| opal | memory       | linux          | | | Mellanox |
+| opal | memory       | malloc_solaris | | | Oracle |
+| opal | mpool        | gpusm          | | | NVIDIA |
+| opal | mpool        | grdma          | | |   LANL |
+| opal | mpool        | rgpusm         | | | NVIDIA |
+| opal | mpool        | sm             | | |   LANL |
+| opal | mpool        | udreg          | | |   LANL |
+| opal | pstat        | linux          | | |    rhc |
+| opal | pstat        | test           | | |    rhc |
+| opal | rcache       | vma            | | |    LANL |
+| opal | shmem        | mmap           | | |   Oracle/LANL |
+| opal | shmem        | posix          | | |    LANL |
+| opal | shmem        | sysv           | | |    LANL |
+| opal | shmem        | windows        | | |    HLRS |
+| opal | timer        | aix            | | |     IBM |
+| opal | timer        | altix          | | |     SNL |
+| opal | timer        | catamount      | | |      SNL - this should go |
+| opal | timer        | darwin         | | |     SNL |
+| opal | timer        | linux          | | |     SNL |
+| opal | timer        | solaris        | | |   Oracle |
+| opal | timer        | windows        | | | HLRS |
 
 Stale code check - ORTE
 -----
