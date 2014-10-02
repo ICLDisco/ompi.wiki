@@ -8,9 +8,12 @@ The public lists are open to all, but every list requires a subscription in orde
  * [Announcements:](http://www.open-mpi.org/mailman/listinfo.cgi/announce) For announcements of new releases of Open MPI
  * [User discussions:](http://www.open-mpi.org/mailman/listinfo.cgi/users) For user-level questions / discussions about Open MPI
  * [Development discussions:](http://www.open-mpi.org/mailman/listinfo.cgi/devel) For developer discussions about Open MPI
- * [Bug tracking activity:](http://www.open-mpi.org/mailman/listinfo.cgi/bugs) Mail is sent to this list by the bug tracking system for every activity that happens on a ticket
- * [Public SVN commits:](http://www.open-mpi.org/mailman/listinfo.cgi/svn) Mail is sent to this list for every public SVN commit, but the diff of the change is not included if it is over 40k
- * [Public SVN commits (full):](http://www.open-mpi.org/mailman/listinfo.cgi/svn-full) Mail is sent to this list for every public SVN commit; the diff of the change is *always* included in the mail, regardless of size
+ * [Commits:](http://www.open-mpi.org/mailman/listinfo.cgi/ompi-commites) Mail is sent to this list for every push to Github in the following repositories:
+    * [ompi](https://github.com/open-mpi/ompi)
+    * [ompi-release](https://github.com/open-mpi/ompi-release)
+    * [ompi-tests](https://github.com/open-mpi/ompi-tests)
+    * [ompi-www](https://github.com/open-mpi/ompi-www)
+    * [ompi-docs](https://github.com/open-mpi/ompi-docs)
  * [Open MPI web site mirrors:](http://www.open-mpi.org/mailman/listinfo.cgi/mirrors) Low volume mailing list for owners of Open MPI web site mirrors
  * [Nightly tarball creation results:](http://www.open-mpi.org/mailman/listinfo.cgi/testing) Mail is sent to this list every night for each Open MPI nightly snapshot tarball that is created 
  * [MTT Open MPI testing results:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-results) Mail is sent to this list Mon-Thu evenings and Tue-Fri containing the 12 and 24 hour daily Open MPI regression testing results; mail is sent on Monday morning for the weekend Open MPI regression testing results
@@ -20,20 +23,17 @@ Sub-projects:
  * [MTT announcements:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-announce) For announcements of new releases of the MPI Testing Tool (MTT)
  * [MTT users:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-users) For user-level questions / discussions about MTT
  * [MTT devel:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-devel) For developer discussions about MTT
- * [MTT bug tracking activity:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-bugs) Mail is sent to this list by the bug tracking system for every activity that happens on an MTT ticket
- * [MTT commits (full):](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-svn) Mail is sent to this list for every SVN commit; the diff of the change is *always* included in the mail, regardless of size
+ * [MTT commits:](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-svn) Mail is sent to this list for every push to Github.
 
  * [Hwloc announcements:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-announce) For announcements of new releases of the Hardware Locality (hwloc)
  * [Hwloc users:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-users) For user-level questions / discussions about Hwloc
  * [Hwloc devel:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-devel) For developer discussions about Hwloc
- * [Hwloc bug tracking activity:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-bugs) Mail is sent to this list by the bug tracking system for every activity that happens on an Hwloc ticket
- * [Hwloc commits:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-svn) Mail is sent to this list for every SVN commit
+ * [Hwloc commits:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-svn) Mail is sent to this list for every push to Github.
 
  * [PMIx announcements:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-announce) For announcements of new releases of the PMIx library
  * [PMIx users:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-users) For user-level questions / discussions about PMIx
  * [PMIx devel:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-devel) For developer discussions about PMIx
- * [PMIx bug tracking activity:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-bugs) Mail is sent to this list by the bug tracking system for every activity that happens on a PMIx ticket
- * [PMIx commits:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-svn) Mail is sent to this list for every SVN commit
+ * [PMIx commits:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-svn) Mail is sent to this list for every push to Github.
 
 Private lists
 =====
@@ -48,5 +48,3 @@ Here are the private lists (admission to these lists is restricted):
 
  * [Administrative:](http://www.open-mpi.org/mailman/listinfo.cgi/admin) The administrative steering group for Open MPI (see [[Admistrative-rules]])
  * [Development core:](http://www.open-mpi.org/mailman/listinfo.cgi/devel-core) Development group core
- * [Private SVN commits:](http://www.open-mpi.org/mailman/listinfo.cgi/svn-private) Private SVN commits, including the OMPI SVN /tmp branches and the OMPI documents tree (for academic / not-yet-published papers), but the diff of the change is not included if it is over 40k
- * [Private SVN commits (full):](http://www.open-mpi.org/mailman/listinfo.cgi/svn-private-full) Private SVN commits, including the OMPI SVN /tmp branches and the OMPI documents tree (for academic / not-yet-published papers); the diff of the change is *always* included in the mail, regardless of size
