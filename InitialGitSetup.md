@@ -147,6 +147,8 @@ Receiving objects: 100% (250629/250629), 67.77 MiB | 12.65 MiB/s, done.
 Resolving deltas: 100% (206704/206704), done.
 Checking connectivity... done.
 
+$ cd ompi
+
 $ git remote add release git@github.com:open-mpi/ompi-release.git
 
 $ git fetch release
