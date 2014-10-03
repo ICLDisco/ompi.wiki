@@ -232,7 +232,7 @@ Stale code check - OMPI
 | ompi | io           | romio          | yes(2) | LANL/Cisco |
 | ompi | mtl          | mxm            | yes | Mellanox |
 | ompi | mtl          | portals4       | yes | SNL |
-| ompi | mtl          | psm            | SNL/Intel |
+| ompi | mtl          | psm            | yes | SNL/Intel |
 | ompi | op           | example        | ? | Cisco |
 | ompi | op           | x86            | yes | Cisco  |
 | ompi | osc          | portals4       | yes | SNL |
