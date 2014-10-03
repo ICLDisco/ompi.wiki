@@ -16,9 +16,20 @@ Must Have Features
 * Switch to using OMPI I/O as default
 * Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14)
 * PMIx features
-* relevant [[MPI-3 Errata Items|MPIConformance#MPI2.2]]
-* relevant [[MPI-3.1 Compliance|MPIConformance#MPI3.0]]
-* ROMIO refresh
+* relevant [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+  - 438,  MPI_WIN_BASE attribute for shared memory windows
+  - 437,434,435 - active target sync for shared memory  - need to check that ompi is okay with this one?
+  - 428 - non-profile-able mpi routines
+  - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
+  - 424 - check fortran9X/F08 interface for MPI_IMPROBE
+  - 415, 345, 388,3 90 more fortran interface stuff
+* relevant [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+  - Ticket 349 (MPI_Aint_add) - 1.8.4 candidate
+  - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.8.4 candidate, maybe
+  - Ticket 273 (non blocking coll I/O, non trivial).  Edgar says they have this functioning but it requires changes to libnbc.
+  - Ticket 404 (MPI_Aint_diff) - 1.8.4 candidate
+  - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for ompi thread models)
+* ROMIO refresh - talked with Rob Latham about this.  He recommends going to ROMIO in MPICH 3.2.
 
 Must Have Architecture Specific Features
 -----
