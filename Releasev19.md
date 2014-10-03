@@ -146,10 +146,8 @@ Stale code check - ORTE
 | orte | ess          | tm             | yes | Intel |
 | orte | ess          | tool           | yes | Intel |
 | orte | filem        | raw            | ? | ? |
-| orte | grpcomm      | bad            | ? | Intel |
 | orte | grpcomm      | brks           | ? | Intel |
 | orte | grpcomm      | direct         | ? | Intel |
-| orte | grpcomm      | pmi            | yes | Intel |
 | orte | grpcomm      | rcd            | ? | Intel |
 | orte | iof          | hnp            | yes |Intel |
 | orte | iof          | mr_hnp         | yes | Intel |
