@@ -65,7 +65,7 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | backtrace    | execinfo       | yes  |   m |         SNL |
 | opal | backtrace    | none           | yes  |   m |         SNL |
 | opal | backtrace    | printstack     | yes  |   m |         SNL |
-| opal | btl          | openib         | yes  |   m |      Mellanox ? / LANL |
+| opal | btl          | openib         | yes  |   m |      Mellanox/ LANL |
 | opal | btl          | portals4       | yes  |   a      |         SNL |
 | opal | btl          | scif           | yes |   m |         LANL |
 | opal | btl          | self           | yes  |   m |          UTK |
