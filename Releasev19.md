@@ -88,9 +88,9 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | crs          | dmtcp          |  ?   |       ?       | UTK |
 | opal | crs          | none           | yes  |   i    |           UTK |
 | opal | crs          | self           | yes  |   i    |  UTK |
-| opal | event        | libevent2019   | yes  |   a      | Intel |
+| opal | event        | external       | yes  |   a | Cisco |
+| opal | event        | libevent2021   | yes  |   a      | Intel |
 | opal | hwloc        | external       | yes  |   m |         Cisco |
-| opal | hwloc        | hwloc172       | no   |   o    |         Cisco |
 | opal | hwloc        | hwloc191       | yes  |   m |         Intel |
 | opal | if           | bsdx_ipv4      | yes  |   m |         Intel |
 | opal | if           | bsdx_ipv6      | yes  |   m |           Intel |
@@ -145,10 +145,10 @@ Stale code check - ORTE
 | orte | ess          | slurm          | yes | Intel |
 | orte | ess          | tm             | yes | Intel |
 | orte | ess          | tool           | yes | Intel |
-| orte | filem        | raw            | ? | ? |
-| orte | grpcomm      | brks           | ? | Intel |
-| orte | grpcomm      | direct         | ? | Intel |
-| orte | grpcomm      | rcd            | ? | Intel |
+| orte | filem        | raw            | yes | Intel |
+| orte | grpcomm      | brks           | yes | Intel |
+| orte | grpcomm      | direct         | yes | Intel |
+| orte | grpcomm      | rcd            | yes | Intel |
 | orte | iof          | hnp            | yes |Intel |
 | orte | iof          | mr_hnp         | yes | Intel |
 | orte | iof          | mr_orted       | yes | Intel |
@@ -159,14 +159,14 @@ Stale code check - ORTE
 | orte | oob          | ud             | ? | LANL |
 | orte | plm          | alps           | yes | LANL |
 | orte | plm          | isolated       | yes | Intel |
-| orte | plm          | lsf            | ? | IBM? |
+| orte | plm          | lsf            | yes | Intel |
 | orte | plm          | rsh            | yes | Intel |
 | orte | plm          | slurm          | yes | Intel|
 | orte | plm          | tm             | yes | Intel |
 | orte | ras          | alps           | yes | LANL |
 | orte | ras          | gridengine     | yes | Oracle? |
 | orte | ras          | loadleveler    | ? | IBM? |
-| orte | ras          | lsf            | ? | IBM? |
+| orte | ras          | lsf            | yes | Intel |
 | orte | ras          | simulator      | yes | Intel |
 | orte | ras          | slurm          | yes | Intel |
 | orte | ras          | tm             | yes | Intel |
@@ -215,7 +215,7 @@ Stale code check - OMPI
 | ompi | coll         | tuned          | UTK |
 | ompi | coll         | libnbc         | SNL |
 | ompi | crcp         | bkmrk          | IU |
-| ompi | dpm          | orte           | rhc |
+| ompi | dpm          | orte           | Intel |
 | ompi | fbtl         | posix          | UH |
 | ompi | fbtl         | plfs           | ? |
 | ompi | fbtl         | pvfs2          | UH |
@@ -243,8 +243,8 @@ Stale code check - OMPI
 | ompi | pml          | example        | ?    |
 | ompi | pml          | ob1            | LANL |
 | ompi | pml          | v              | UTK |
-| ompi | pubsub       | orte           | rhc |
-| ompi | pubsub       | pmi            | rhc |
+| ompi | pubsub       | orte           | Intel |
+| ompi | pubsub       | pmi            | Intel |
 | ompi | sharedfp     | addproc        | UH |
 | ompi | sharedfp     | individual     | UH |
 | ompi | sharedfp     | lockedfile     | UH |
