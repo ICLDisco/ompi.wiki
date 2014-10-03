@@ -57,7 +57,9 @@ Testing
 Stale code check - Opal
 -----
 
-|      |  Framework   |  Component     | include in 1.9 |  status |  Responsible Organization  |
+The *status* column indicates how active the component is: m == maintenance, i == inactive, a == active.
+
+|      |  Framework   |  Component     | include in 1.9 |  status |  Organization  |
 |---|---|---|---|:-:|:-:|
 | opal | allocator    | basic          | yes |      m |    NVIDIA |
 | opal | allocator    | bucket         | yes |    m |      NVIDIA |
@@ -66,7 +68,7 @@ Stale code check - Opal
 | opal | backtrace    | printstack     | yes  |   m |         SNL |
 | opal | btl          | openib         | yes  |   m |      Mellanox ? / LANL |
 | opal | btl          | portals4       | yes  |   a      |         SNL |
-| opal | btl          | scif           | yes? |   m |         LANL |
+| opal | btl          | scif           | yes |   m |         LANL |
 | opal | btl          | self           | yes  |   m |          UTK |
 | opal | btl          | sm             | yes  |   m|         LANL |
 | opal | btl          | smcuda         | yes  |   a     |       NVIDIA |
