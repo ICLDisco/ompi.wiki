@@ -32,7 +32,6 @@ Nice to Have Features
 -----
 
 * cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* support for MLNX DC protocol in ibverbs BTL
 * libfabric support (at least an MTL)
 * MPI 4 features
   - endpoints proposal
@@ -59,8 +58,8 @@ Stale code check - Opal
 
 The *status* column indicates how active the component is: m == maintenance, i == inactive, a == active.
 
-|      |  Framework   |  Component     | include in 1.9 |  status |  Organization  |
-|---|---|---|---|:-:|:-:|
+|      |  Framework   |  Component     | include in 1.9 |  status |  Org.  |
+|---|---|---|:-:|:-:|:-:|
 | opal | allocator    | basic          | yes |      m |    NVIDIA |
 | opal | allocator    | bucket         | yes |    m |      NVIDIA |
 | opal | backtrace    | execinfo       | yes  |   m |         SNL |
@@ -78,7 +77,7 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | btl          | usnic          | yes  |   a      |        Cisco |
 | opal | btl          | vader          | yes  |   a      |         LANL |
 | opal | common       | cuda           | yes  |   a      |       NVIDIA |
-| opal | common       | ofacm          | no | o |          nb   |
+| opal | common       | ofacm          | no | o | nobody   |
 | opal | common       | sm             | yes  |   m |         LANL |
 | opal | common       | ugni           | yes  |   a      |         LANL |
 | opal | common       | openib          | yes  |   m |  Mellanox/LANL |
@@ -90,7 +89,7 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | crs          | none           | yes  |   i    |           UTK |
 | opal | crs          | self           | yes  |   i    |  UTK |
 | opal | event        | libevent2019   | yes  |   a      | Intel |
-| opal | hwloc        | external       | yes  |   ma |         Cisco |
+| opal | hwloc        | external       | yes  |   m |         Cisco |
 | opal | hwloc        | hwloc172       | no   |   o    |         Cisco |
 | opal | hwloc        | hwloc191       | yes  |   m |         Intel |
 | opal | if           | bsdx_ipv4      | yes  |   m |         Intel |
@@ -98,12 +97,12 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | if           | linux_ipv6     | yes  |   m |           Intel |
 | opal | if           | posix_ipv4     | yes  |   m |           Intel |
 | opal | if           | solaris_ipv6   | no | i | Oracle |
-| opal | if           | windows        | ? (may need for cygwin) | i | HLRS |
+| opal | if           | windows        | no(1) | i | HLRS |
 | opal | installdirs  | config         | yes | m |  SNL |
 | opal | installdirs  | env            | yes | m |  SNL |
 | opal | installdirs  | windows        | ?   | ? |  SNL? |
 | opal | memchecker   | valgrind       | yes | i |  HLRS? |
-| opal | memory       | linux          | yes | a | Mellanox |
+| opal | memory       | linux          | yes | a | Mellanox/Cisco |
 | opal | memory       | malloc_solaris | no | i  | Oracle |
 | opal | mpool        | gpusm          | yes | a | NVIDIA |
 | opal | mpool        | grdma          | yes | m |   LANL |
@@ -124,6 +123,9 @@ The *status* column indicates how active the component is: m == maintenance, i =
 | opal | timer        | linux          | yes | m |     SNL |
 | opal | timer        | solaris        | no | i |   Oracle? |
 | opal | timer        | windows        | no | i | HLRS? |
+
+Notes:
+(1) - this component may be needed for cygwin?
 
 Stale code check - ORTE
 -----
