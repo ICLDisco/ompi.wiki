@@ -136,7 +136,6 @@ Stale code check - ORTE
 | orte | errmgr       | default_hnp    | yes| Intel |
 | orte | errmgr       | default_orted  | yes | Intel |
 | orte | errmgr       | default_tool   | yes | Intel |
-| orte | ess          | alps           | no |  LANL |
 | orte | ess          | env            | yes | Intel |
 | orte | ess          | hnp            | yes | Intel |
 | orte | ess          | lsf            | yes | Intel |
@@ -193,6 +192,8 @@ Stale code check - ORTE
 | orte | state        | staged_hnp     | yes | Intel |
 | orte | state        | staged_orte    | yes | Intel |
 | orte | state        | tool           | yes | Intel |
+
+Notes (1) - de Bruijn doesn't work as of 10/3/14.
 
 Stale code check - OMPI
 -----
