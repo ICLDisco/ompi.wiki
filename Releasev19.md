@@ -130,71 +130,71 @@ Notes:
 Stale code check - ORTE
 -----
 
-|      |  Framework   |  Component     |  Responsible Organization  |
-|---|---|---|---|
-| orte | errmgr       | default_app    | rhc |
-| orte | errmgr       | default_hnp    | rhc |
-| orte | errmgr       | default_orted  | rhc |
-| orte | errmgr       | default_tool   | rhc |
-| orte | ess          | alps           | LANL |
-| orte | ess          | env            | rhc |
-| orte | ess          | hnp            | rhc |
-| orte | ess          | lsf            | rhc |
-| orte | ess          | pmi            | rhc |
-| orte | ess          | singleton      | rhc |
-| orte | ess          | slurm          | rhc |
-| orte | ess          | tm             | rhc |
-| orte | ess          | tool           | rhc |
-| orte | filem        | raw            | ? |
-| orte | grpcomm      | bad            | rhc |
-| orte | grpcomm      | brks           | rhc |
-| orte | grpcomm      | direct         | rhc |
-| orte | grpcomm      | pmi            | rhc |
-| orte | grpcomm      | rcd            | rhc |
-| orte | iof          | hnp            | rhc |
-| orte | iof          | mr_hnp         | rhc |
-| orte | iof          | mr_orted       | rhc |
-| orte | iof          | orted          | rhc |
-| orte | iof          | tool           | rhc |
-| orte | odls         | default        | rhc |
-| orte | oob          | tcp            | rhc |
-| orte | oob          | ud             | LANL |
-| orte | plm          | alps           | rhc |
-| orte | plm          | isolated       | rhc |
-| orte | plm          | lsf            | IBM |
-| orte | plm          | rsh            | rhc |
-| orte | plm          | slurm          | rhc |
-| orte | plm          | tm             | rhc |
-| orte | ras          | alps           | rhc |
-| orte | ras          | gridengine     | Oracle |
-| orte | ras          | loadleveler    | IBM |
-| orte | ras          | lsf            | IBM |
-| orte | ras          | simulator      | rhc |
-| orte | ras          | slurm          | rhc |
-| orte | ras          | tm             | rhc |
-| orte | rmaps        | lama           | ?  |
-| orte | rmaps        | mindist        | ?  |
-| orte | rmaps        | ppr            | rhc |
-| orte | rmaps        | rank_file      | rhc |
-| orte | rmaps        | resilient      | rhc |
-| orte | rmaps        | round_robin    | rhc |
-| orte | rmaps        | seq            | rhc |
-| orte | rmaps        | staged         | rhc |
-| orte | rml          | ftrm           | IU |
-| orte | rml          | oob            | rhc |
-| orte | routed       | binomial       | rhc |
-| orte | routed       | debruijn       | LANL |
-| orte | routed       | direct         | ? |
-| orte | routed       | radix          | rhc |
-| orte | snapc        | full           | IU |
-| orte | sstore       | central        | IU |
-| orte | sstore       | stage          | IU |
-| orte | state        | app            | rhc |
-| orte | state        | hnp            | rhc |
-| orte | state        | orted          | rhc |
-| orte | state        | staged_hnp     | ? |
-| orte | state        | staged_orte    | ? |
-| orte | state        | tool           | ? |
+|      |  Framework   |  Component     | Include in 1.9 |  Org  |
+|---|---|---|:-:|:-:|:-:|
+| orte | errmgr       | default_app    | yes| Intel |
+| orte | errmgr       | default_hnp    | yes| Intel |
+| orte | errmgr       | default_orted  | yes | Intel |
+| orte | errmgr       | default_tool   | yes | Intel |
+| orte | ess          | alps           | no |  LANL |
+| orte | ess          | env            | yes | Intel |
+| orte | ess          | hnp            | yes | Intel |
+| orte | ess          | lsf            | yes | Intel |
+| orte | ess          | pmi            | yes | Intel |
+| orte | ess          | singleton      | yes | Intel |
+| orte | ess          | slurm          | yes | Intel |
+| orte | ess          | tm             | yes | Intel |
+| orte | ess          | tool           | yes | Intel |
+| orte | filem        | raw            | ? | ? |
+| orte | grpcomm      | bad            | ? | Intel |
+| orte | grpcomm      | brks           | ? | Intel |
+| orte | grpcomm      | direct         | ? | Intel |
+| orte | grpcomm      | pmi            | yes | Intel |
+| orte | grpcomm      | rcd            | ? | Intel |
+| orte | iof          | hnp            | yes |Intel |
+| orte | iof          | mr_hnp         | yes | Intel |
+| orte | iof          | mr_orted       | yes | Intel |
+| orte | iof          | orted          | yes | Intel |
+| orte | iof          | tool           | yes | Intel |
+| orte | odls         | default        | yes | Intel |
+| orte | oob          | tcp            | yes | Intel|
+| orte | oob          | ud             | ? | LANL |
+| orte | plm          | alps           | yes | LANL |
+| orte | plm          | isolated       | yes | Intel |
+| orte | plm          | lsf            | ? | IBM? |
+| orte | plm          | rsh            | yes | Intel |
+| orte | plm          | slurm          | yes | Intel|
+| orte | plm          | tm             | yes | Intel |
+| orte | ras          | alps           | yes | LANL |
+| orte | ras          | gridengine     | yes | Oracle? |
+| orte | ras          | loadleveler    | ? | IBM? |
+| orte | ras          | lsf            | ? | IBM? |
+| orte | ras          | simulator      | yes | Intel |
+| orte | ras          | slurm          | yes | Intel |
+| orte | ras          | tm             | yes | Intel |
+| orte | rmaps        | lama           | ?  | ? |
+| orte | rmaps        | mindist        | ?  | ? |
+| orte | rmaps        | ppr            | yes | Intel |
+| orte | rmaps        | rank_file      | yes | Intel |
+| orte | rmaps        | resilient      | yes | Intel |
+| orte | rmaps        | round_robin    | yes | Intel |
+| orte | rmaps        | seq            | yes | Intel |
+| orte | rmaps        | staged         | yes | Intel |
+| orte | rml          | ftrm           | ? | IU? |
+| orte | rml          | oob            | yes | Intel |
+| orte | routed       | binomial       | yes | Intel |
+| orte | routed       | debruijn       | yes(1)| LANL |
+| orte | routed       | direct         | yes | Intel |
+| orte | routed       | radix          | yes | Intel |
+| orte | snapc        | full           | yes | IU? |
+| orte | sstore       | central        | yes | IU? |
+| orte | sstore       | stage          | yes | IU? |
+| orte | state        | app            | yes | Intel |
+| orte | state        | hnp            | yes | Intel |
+| orte | state        | orted          | yes | Intel |
+| orte | state        | staged_hnp     | yes | Intel |
+| orte | state        | staged_orte    | yes | Intel |
+| orte | state        | tool           | yes | Intel |
 
 Stale code check - OMPI
 -----
