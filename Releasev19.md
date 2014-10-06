@@ -67,73 +67,72 @@ Testing
 Stale code check - Opal
 -----
 
-The *status* column indicates how active the component is: m == maintenance, i == inactive, a == active.
 
-|      |  Framework   |  Component     | include in 1.9 |  status |  Org.  |
-|---|---|---|:-:|:-:|:-:|
-| opal | allocator    | basic          | yes |      m |    NVIDIA |
-| opal | allocator    | bucket         | yes |    m |      NVIDIA |
-| opal | backtrace    | execinfo       | yes  |   m |         SNL |
-| opal | backtrace    | none           | yes  |   m |         SNL |
-| opal | backtrace    | printstack     | yes  |   m |         SNL |
-| opal | btl          | openib         | yes  |   m |      Mellanox/ LANL |
-| opal | btl          | portals4       | yes  |   a      |         SNL |
-| opal | btl          | scif           | yes |   m |         LANL |
-| opal | btl          | self           | yes  |   m |          UTK |
-| opal | btl          | sm             | yes  |   m|         LANL |
-| opal | btl          | smcuda         | yes  |   a     |       NVIDIA |
-| opal | btl          | tcp            | yes  |   a      |          UTK |
-| opal | btl          | template       | ?    |   m |           ?  |
-| opal | btl          | ugni           | yes  |   a     |         LANL |
-| opal | btl          | usnic          | yes  |   a      |        Cisco |
-| opal | btl          | vader          | yes  |   a      |         LANL |
-| opal | common       | cuda           | yes  |   a      |       NVIDIA |
-| opal | common       | ofacm          | no | o | nobody   |
-| opal | common       | sm             | yes  |   m |         LANL |
-| opal | common       | ugni           | yes  |   a      |         LANL |
-| opal | common       | openib          | yes  |   m |  Mellanox/LANL |
-| opal | compress     | bzip           | yes  |   m |           IU? |
-| opal | compress     | gzip           | yes  |   m |           IU? |
-| opal | crs          | blcr           | yes  |   i |          UTK |
-| opal | crs          | criu           |  yes   |   a     |      Cisco |
-| opal | crs          | dmtcp          |  ?   |       ?       | UTK |
-| opal | crs          | none           | yes  |   i    |           UTK |
-| opal | crs          | self           | yes  |   i    |  UTK |
-| opal | event        | external       | yes  |   a | Cisco |
-| opal | event        | libevent2021   | yes  |   a      | Intel |
-| opal | hwloc        | external       | yes  |   m |         Cisco |
-| opal | hwloc        | hwloc191       | yes  |   m |         Intel |
-| opal | if           | bsdx_ipv4      | yes  |   m |         Intel |
-| opal | if           | bsdx_ipv6      | yes  |   m |           Intel |
-| opal | if           | linux_ipv6     | yes  |   m |           Intel |
-| opal | if           | posix_ipv4     | yes  |   m |           Intel |
-| opal | if           | solaris_ipv6   | no | i | Oracle |
-| opal | if           | windows        | no(1) | i | HLRS |
-| opal | installdirs  | config         | yes | m |  SNL |
-| opal | installdirs  | env            | yes | m |  SNL |
-| opal | installdirs  | windows        | ?   | ? |  SNL? |
-| opal | memchecker   | valgrind       | yes | i |  HLRS? |
-| opal | memory       | linux          | yes | a | Mellanox/Cisco |
-| opal | memory       | malloc_solaris | no | i  | Oracle |
-| opal | mpool        | gpusm          | yes | a | NVIDIA |
-| opal | mpool        | grdma          | yes | m |   LANL |
-| opal | mpool        | rgpusm         | yes | a | NVIDIA |
-| opal | mpool        | sm             | yes | m |   LANL |
-| opal | mpool        | udreg          | yes | a |   LANL |
-| opal | pstat        | linux          | yes | m |   Intel |
-| opal | pstat        | test           | yes | m |   Intel |
-| opal | rcache       | vma            | yes | a |    LANL |
-| opal | shmem        | mmap           | yes | m |   Oracle/LANL |
-| opal | shmem        | posix          | yes | m |    LANL |
-| opal | shmem        | sysv           | yes | m |    LANL |
-| opal | shmem        | windows        | no | i |    HLRS? |
-| opal | timer        | aix            | ? | i |     IBM? |
-| opal | timer        | altix          | no | i |     SNL? |
-| opal | timer        | catamount      | no | i |      SNL |
-| opal | timer        | darwin         | yes | m |     SNL |
-| opal | timer        | linux          | yes | m |     SNL |
-| opal | timer        | solaris        | no | i |   Oracle? |
-| opal | timer        | windows        | no | i | HLRS? |
+|      |  Framework   |  Component     | include in 1.9 |  Org.  |
+|---|---|---|:-:|:-:|
+| opal | allocator    | basic          | yes | NVIDIA |
+| opal | allocator    | bucket         | yes | NVIDIA |
+| opal | backtrace    | execinfo       | yes  |   SNL |
+| opal | backtrace    | none           | yes  |   SNL |
+| opal | backtrace    | printstack     | yes  |   SNL |
+| opal | btl          | openib         | yes  |   Mellanox/ LANL |
+| opal | btl          | portals4       | yes  |   SNL |
+| opal | btl          | scif           | yes |   LANL |
+| opal | btl          | self           | yes  |  UTK |
+| opal | btl          | sm             | yes  |  LANL |
+| opal | btl          | smcuda         | yes  |  NVIDIA |
+| opal | btl          | tcp            | yes  |  UTK |
+| opal | btl          | template       | yes    |  community  |
+| opal | btl          | ugni           | yes  |          LANL |
+| opal | btl          | usnic          | yes  |        Cisco |
+| opal | btl          | vader          | yes  |      LANL |
+| opal | common       | cuda           | yes  |   NVIDIA |
+| opal | common       | ofacm          | no |  nobody   |
+| opal | common       | sm             | yes  | LANL |
+| opal | common       | ugni           | yes  |   LANL |
+| opal | common       | openib          | yes  | Mellanox/LANL |
+| opal | compress     | bzip           | yes  |  IU? |
+| opal | compress     | gzip           | yes  |  IU? |
+| opal | crs          | blcr           | yes  |  UTK |
+| opal | crs          | criu           |  yes   | Cisco |
+| opal | crs          | dmtcp          |  ?   |  UTK |
+| opal | crs          | none           | yes  |  UTK |
+| opal | crs          | self           | yes  |  UTK |
+| opal | event        | external       | yes  |  Cisco |
+| opal | event        | libevent2021   | yes  |  Intel |
+| opal | hwloc        | external       | yes  |   Cisco |
+| opal | hwloc        | hwloc191       | yes  |  Intel |
+| opal | if           | bsdx_ipv4      | yes  |  Intel |
+| opal | if           | bsdx_ipv6      | yes  | Intel |
+| opal | if           | linux_ipv6     | yes  | Intel |
+| opal | if           | posix_ipv4     | yes  | Intel |
+| opal | if           | solaris_ipv6   | no | Oracle |
+| opal | if           | windows        | no(1) | HLRS |
+| opal | installdirs  | config         | yes |  SNL |
+| opal | installdirs  | env            | yes |  SNL |
+| opal | installdirs  | windows        | ?   |  SNL? |
+| opal | memchecker   | valgrind       | yes | HLRS? |
+| opal | memory       | linux          | yes | Mellanox/Cisco |
+| opal | memory       | malloc_solaris | no | Oracle |
+| opal | mpool        | gpusm          | yes | NVIDIA |
+| opal | mpool        | grdma          | yes |  LANL |
+| opal | mpool        | rgpusm         | yes | NVIDIA |
+| opal | mpool        | sm             | yes |  LANL |
+| opal | mpool        | udreg          | yes |  LANL |
+| opal | pstat        | linux          | yes |  Intel |
+| opal | pstat        | test           | yes |  Intel |
+| opal | rcache       | vma            | yes |   LANL |
+| opal | shmem        | mmap           | yes |  Oracle/LANL |
+| opal | shmem        | posix          | yes |   LANL |
+| opal | shmem        | sysv           | yes |   LANL |
+| opal | shmem        | windows        | no |   HLRS? |
+| opal | timer        | aix            | ? |    IBM? |
+| opal | timer        | altix          | no |    SNL? |
+| opal | timer        | catamount      | no |     SNL |
+| opal | timer        | darwin         | yes |     SNL |
+| opal | timer        | linux          | yes |     SNL |
+| opal | timer        | solaris        | no |   Oracle? |
+| opal | timer        | windows        | no | HLRS? |
 
 Notes:
 (1) - this component may be needed for cygwin?
