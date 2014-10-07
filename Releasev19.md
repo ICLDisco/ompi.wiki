@@ -218,13 +218,12 @@ Stale code check - OMPI
 | ompi | coll         | hcoll          | no | Mellanox  |
 | ompi | coll         | hierarch       | ? | UH |
 | ompi | coll         | inter          | yes | UH |
-| ompi | coll         | libnbc         | yes | ?  |
+| ompi | coll         | libnbc         | yes | community  |
 | ompi | coll         | ml             | yes(1) | ?  |
 | ompi | coll         | portals4       | yes | SNL |
 | ompi | coll         | self           | yes | Cisco |
 | ompi | coll         | sm             | yes | LANL |
 | ompi | coll         | tuned          | yes | UTK |
-| ompi | coll         | libnbc         | yes | SNL |
 | ompi | crcp         | bkmrk          | yes? | IU? |
 | ompi | dpm          | orte           | yes | Intel |
 | ompi | fbtl         | posix          | yes | UH |
@@ -234,7 +233,7 @@ Stale code check - OMPI
 | ompi | fcoll        | individual     | yes | UH |
 | ompi | fcoll        | static         | yes | UH |
 | ompi | fcoll        | two_phase      | yes | UH |
-| ompi | fs           | lustre         | UH |
+| ompi | fs           | lustre         | yes | UH |
 | ompi | fs           | plfs           | yes | ?  |
 | ompi | fs           | pvfs2          | yes | UH |
 | ompi | fs           | ufs            | yes | UH |
