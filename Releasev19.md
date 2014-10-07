@@ -215,11 +215,11 @@ Stale code check - OMPI
 | ompi | coll         | cuda           | yes | NVIDIA |
 | ompi | coll         | demo           | ? | ? |
 | ompi | coll         | fca            | yes | Mellanox |
-| ompi | coll         | hcoll          | no | ?  |
+| ompi | coll         | hcoll          | no | Mellanox  |
 | ompi | coll         | hierarch       | ? | UH |
 | ompi | coll         | inter          | yes | UH |
 | ompi | coll         | libnbc         | yes | ?  |
-| ompi | coll         | ml             | yes(1) | ORNL?  |
+| ompi | coll         | ml             | yes(1) | ?  |
 | ompi | coll         | portals4       | yes | SNL |
 | ompi | coll         | self           | yes | Cisco |
 | ompi | coll         | sm             | yes | LANL |
@@ -248,7 +248,7 @@ Stale code check - OMPI
 | ompi | osc          | portals4       | yes | SNL |
 | ompi | osc          | rdma           | yes | SNL |
 | ompi | osc          | sm             | yes | ? |
-| ompi | pml          | bfo            | no? | Oracle? |
+| ompi | pml          | bfo            | yes | not maintained |
 | ompi | pml          | cm             | yes | SNL |
 | ompi | pml          | crcpw          | ? | IU |
 | ompi | pml          | example        | ? | ? |
