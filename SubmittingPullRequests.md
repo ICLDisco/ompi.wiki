@@ -17,10 +17,16 @@ Generally, an Open MPI developer writes new code and pushes it to the `master` b
 
 Further recall that developers do not have write access into `ompi-release`.  When they have code they want to get included in a release branch, they must submit a Github Pull Request.
 
+-----
+
 **NOTE:** Pull requests on `ompi-release` must include a hash reference in the body/comments corresponding to the commit(s) on `ompi:master` from which it is derived.  Specifically: the intent is that code only goes to the `ompi-release` repository after it has been committed to the `ompi:master` development branch.  Normally, you can just list a Git hash in a PR body/comment, and Github will auto-link it.  But since since `ompi:master` is a different Github repository than `ompi-release`, you must prefix hashes with `open-mpi/<repo_name>` so that Github will know to link it to the other repo.  For example:
 
 * A commit in `ompi:master`: [open-mpi/ompi@ce8e33447ff342859c7ffd5216e8aa793d676428](https://github.com/open-mpi/ompi/commit/ce8e33447ff342859c7ffd5216e8aa793d676428)
 * A commit in `ompi-release:v1.8`: [open-mpi/ompi-release@514ea9f6cc59bcd6426ec3f524ffdfb4279491e0](https://github.com/open-mpi/ompi-release/commit/514ea9f6cc59bcd6426ec3f524ffdfb4279491e0)
+
+
+General scheme
+--------------
 
 The general scheme of how this works is:
 
