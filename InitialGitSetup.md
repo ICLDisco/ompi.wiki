@@ -425,8 +425,14 @@ You can do this in one of several ways:
 $ hub pull-request -m "fix examples" \
     -b open-mpi/ompi-release:v1.8 \
     -h goodell:topic/fix-examples-v1.8
-# DJG: I think there's a way to do this with `gh` too,
-# but I haven't sorted out the syntax yet
+```
+
+or with 'gh' utility:
+
+```sh
+$ gh pull-request -m "fix examples" \
+    -b open-mpi/ompi-release:v1.8 \
+    -h goodell:topic/fix-examples-v1.8
 ```
 
 ***NOTE:*** When creating the pull request, follow the procedures
