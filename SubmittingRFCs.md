@@ -15,8 +15,11 @@ Github provides a nice code review functionality for exactly this purpose: Pull 
 
 In this case, the developer will file a Pull Requests **to the `master` branch on the `ompi` repo** (as opposed to a release branch in the `ompi-release` repo).
 
+In addition to filing a Pull Request, the developer still needs to send something to the open-mpi development list.
+
 As such, the process for an RFC is quite similar to that of a Pull Request to a release branch:
 
+1. Developer sends RFC to the mailing list.
 1. Developer creates a topic branch off their `master` branch in their local `ompi` clone.
 1. Developer writes/commits code in this topic branch.
 1. Developer pushes their topic branch to their personal Github repo (**NOT** the main `ompi` repo!).
