@@ -6,7 +6,7 @@ This is a standalone meeting; it is not being held in conjunction with an MPI Fo
 Logistics
 -----
 
-Doodle for chossing the date: https://doodle.com/48mew6i9uqm2nyf2
+Doodle for chossing the date: https://doodle.com/zzaupgxge9y6medu
 
  * Date: TBD, but in 1Q 2015.
  * Location: TBD, looking at Cisco Richardson facility
