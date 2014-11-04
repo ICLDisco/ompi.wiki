@@ -6,7 +6,7 @@ This is a standalone meeting; it is not being held in conjunction with an MPI Fo
 Logistics
 -----
 
-Doodle for chossing the date:
+Doodle for chossing the date: https://doodle.com/48mew6i9uqm2nyf2
 
  * Date: TBD, but in 1Q 2015.
  * Location: TBD, looking at Cisco Richardson facility
@@ -15,6 +15,7 @@ Attendees
 -----
 
 * Jeff Squyres
+* Howard Pritchard
 * ...please add your name if you plan to attend...
 
 Topics
