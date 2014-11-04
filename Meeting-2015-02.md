@@ -17,6 +17,7 @@ Attendees
 * Jeff Squyres
 * Howard Pritchard
 * Ralph Castain
+* George Bosilca
 * ...please add your name if you plan to attend...
 
 Topics
