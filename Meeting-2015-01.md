@@ -6,10 +6,10 @@ This is a standalone meeting; it is not being held in conjunction with an MPI Fo
 Logistics
 -----
 
-Doodle for chossing the date: https://doodle.com/zzaupgxge9y6medu
+Doodle for choosing the date: https://doodle.com/zzaupgxge9y6medu
 
- * Date: Jan 27-29, 2014
- * Location: Probably Cisco Richardson, TX facility (outside Dallas)
+ * Date: Jan 27-29, 2015
+ * Location: TBD, but probably Cisco Richardson, TX facility (outside Dallas)
 
 Attendees
 -----
@@ -23,7 +23,7 @@ Attendees
 Topics
 -----
 
-* Jenkins integration with Github: 
+* Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
 
 Resolved
