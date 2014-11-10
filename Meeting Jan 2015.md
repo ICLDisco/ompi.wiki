@@ -23,7 +23,8 @@ Attendees
 Topics
 -----
 
-* TBD
+* Jenkins integration with Github: 
+  * how do we do multiple Jenkins servers? (e.g., running at different organizations)
 
 Resolved
 -----
