@@ -46,7 +46,7 @@ Nice to Have Features
 * libfabric support (at least an MTL)
 * MPI 4 features
   - endpoints proposal
-  - ULMF?
+  - ULFM?
 
 Terminating support
 -----
