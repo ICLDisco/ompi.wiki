@@ -1,4 +1,4 @@
-Jan or Feb 2015 OMPI Developer's Meeting
+January 2015 OMPI Developer's Meeting
 =====
 
 This is a standalone meeting; it is not being held in conjunction with an MPI Forum meeting.
@@ -8,8 +8,8 @@ Logistics
 
 Doodle for chossing the date: https://doodle.com/zzaupgxge9y6medu
 
- * Date: TBD, but in 1Q 2015.
- * Location: TBD, looking at Cisco Richardson facility
+ * Date: Jan 27-29, 2014
+ * Location: Probably Cisco Richardson, TX facility (outside Dallas)
 
 Attendees
 -----
