@@ -9,7 +9,10 @@ Logistics
 Doodle for choosing the date: https://doodle.com/zzaupgxge9y6medu
 
  * Date: Jan 27-29, 2015
- * Location: TBD, but probably Cisco Richardson, TX facility (outside Dallas)
+ * Location: Cisco facility (outside Dallas):
+
+> 2200 East President George Bush Highway<br />
+> Richardson, Texas 75082-3550
 
 Attendees
 -----
