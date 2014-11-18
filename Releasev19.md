@@ -4,9 +4,9 @@ Notes for the v1.9
 Timeline
 -----
 
-* Mid December (12/17/14) master branched to 1.9.0
-* March (3/10/15) 1.9.0 feature complete
-* June (6/8/15) release of 1.9.0 
+* Late January (1/29/15) master branched to 1.9.0
+* Mid-April (4/20/15) 1.9.0 feature complete
+* July (7/13/15) release of 1.9.0 
 
 Must Have Features
 -----
