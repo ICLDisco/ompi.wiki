@@ -31,6 +31,10 @@ Topics
 * Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
 * Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)])
+* Async modex, static endpoint support
+* RTE-MPI sharing of BTLs
+* Memory footprint reduction
+* Revising process naming scheme
 
 Resolved
 -----
