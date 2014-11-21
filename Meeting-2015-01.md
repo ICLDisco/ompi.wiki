@@ -35,6 +35,8 @@ Topics
 * RTE-MPI sharing of BTLs
 * Memory footprint reduction
 * Revising process naming scheme
+* Progress on async progress
+* Progress on thread-multiple support
 
 Resolved
 -----
