@@ -37,6 +37,8 @@ Topics
 * Revising process naming scheme
 * Progress on async progress
 * Progress on thread-multiple support
+* MTL overhead reduction
+* Error response planning
 
 Resolved
 -----
