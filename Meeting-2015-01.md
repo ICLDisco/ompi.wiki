@@ -23,6 +23,7 @@ Attendees
 * Howard Pritchard
 * Ralph Castain
 * George Bosilca
+* Dave Goodell
 * ...please add your name if you plan to attend...
 
 Topics
