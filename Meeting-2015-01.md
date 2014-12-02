@@ -42,6 +42,7 @@ Topics
 * Progress on thread-multiple support
 * MTL overhead reduction
 * Error response planning
+* Collective switching points - what is required to change them
 
 Resolved
 -----
