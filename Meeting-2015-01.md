@@ -43,6 +43,7 @@ Topics
 * MTL overhead reduction
 * Error response planning
 * Collective switching points & MPI tuning params - what is required to change them
+* Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
 
 Resolved
 -----
