@@ -24,6 +24,7 @@ Attendees
 * Ralph Castain
 * George Bosilca
 * Dave Goodell
+* Artem Polyakov
 * ...please add your name if you plan to attend...
 
 Topics
