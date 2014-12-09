@@ -75,7 +75,7 @@ Stale code check - Opal
 | opal | backtrace    | execinfo       | yes  |   SNL |
 | opal | backtrace    | none           | yes  |   SNL |
 | opal | backtrace    | printstack     | yes  |   SNL |
-| opal | btl          | openib         | yes  |   Mellanox/ LANL |
+| opal | btl          | openib         | yes  |   Mellanox/Chelsio |
 | opal | btl          | portals4       | yes  |   SNL |
 | opal | btl          | scif           | yes |   LANL |
 | opal | btl          | self           | yes  |  UTK |
@@ -90,7 +90,7 @@ Stale code check - Opal
 | opal | common       | ofacm          | no |  nobody   |
 | opal | common       | sm             | yes  | LANL |
 | opal | common       | ugni           | yes  |   LANL |
-| opal | common       | openib          | yes  | Mellanox/LANL |
+| opal | common       | openib          | yes  | Mellanox/Chelsio |
 | opal | compress     | bzip           | yes  |  IU? |
 | opal | compress     | gzip           | yes  |  IU? |
 | opal | crs          | blcr           | yes  |  UTK |
