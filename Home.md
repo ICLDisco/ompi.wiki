@@ -13,6 +13,7 @@ Using Git and Github
 * [[How to submit an RFC|SubmittingRFCs]]
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
+* [[How to test pull request with Jenkins|PRJenkins]]
 
 Development Documents
 =====================
