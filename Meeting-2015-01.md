@@ -33,6 +33,9 @@ Topics
 * Branch for v1.9
 * Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
+* Review: v1.8 series / RM experience with Github and Jenkins and the release process
+  * Ralph's feedback: lots more PRs than we used to have CMRs
+  * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
 * Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)])
 * Async modex, static endpoint support
 * RTE-MPI sharing of BTLs
