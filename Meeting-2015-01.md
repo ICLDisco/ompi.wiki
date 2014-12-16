@@ -25,6 +25,7 @@ Attendees
 * George Bosilca
 * Dave Goodell
 * Artem Polyakov
+* Edgar Gabriel (not Monday probably)
 * ...please add your name if you plan to attend...
 
 Topics
