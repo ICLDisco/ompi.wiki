@@ -11,6 +11,7 @@ The smoke-testing contains packs of tests:
 * help_txt - run contrib/check-help-strings.pl and test help files (default: off)
 * oshmem - run oshmem tests (default: on)
 * vader - run vader tests (default: on)
+* known_issues - run tests for known issues (default: off)
 * all - do all of the above (default: off)
 
 In order to select specific test packs for submitted pull request - one should update PR title (check "Edit" button next to the title) with a string in the following format:
