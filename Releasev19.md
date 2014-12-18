@@ -11,10 +11,10 @@ Timeline
 Must Have Features
 -----
 
-* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, IBVERBS)
+* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, OPENIB)
 * Support for thread-based asynchronous progress for BTLs
 * Switch to using OMPI I/O as default
-* Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14)
+* Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14) 
 * PMIx features
 * relevant [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
@@ -31,6 +31,15 @@ Must Have Features
   - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for ompi thread models)
 * ROMIO refresh - talked with Rob Latham about this.  He recommends going to ROMIO in MPICH 3.2.
 
+ABI Compatibility
+-----
+
+Proposed change to Open MPI's ABI compatibility story for the 1.9/2.0 release stream:
+- provide no ABI compatibility guarantees in an odd release series
+- provide the same ABI compatibility guarantees throughout an even series
+
+Motivation for changing the ABI story is the fact that few production sites make use of the odd releases, and its difficult, especially early in the odd release cycle, to maintain ABI compatibility.
+
 Must Have Architecture Specific Features
 -----
 
@@ -43,14 +52,14 @@ Nice to Have Features
 -----
 
 * cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* libfabric support (at least an MTL)
+* libfabric support (at least an MTL) (DONE)
 * MPI 4 features
   - endpoints proposal
   - ULFM?
 
 Terminating support
 -----
-* Cray XT legacy items (ESS alps component, etc.)
+* Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC)
 * MX
   - what other BTLs do delete?
 * Clean up README, if we can't test it, don't say we support it
