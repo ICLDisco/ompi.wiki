@@ -26,6 +26,7 @@ Attendees
 * Dave Goodell
 * Artem Polyakov
 * Edgar Gabriel (not Monday probably)
+* Vish Venkatesan (not Tuesday)
 * ...please add your name if you plan to attend...
 
 Topics
