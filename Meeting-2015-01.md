@@ -44,6 +44,7 @@ Topics
 * Memory footprint reduction
 * Revising process naming scheme
 * Progress on async progress
+  * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
 * Progress on thread-multiple support
 * MTL overhead reduction
 * Error response planning
