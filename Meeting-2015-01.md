@@ -29,6 +29,7 @@ Attendees
 * Vish Venkatesan (not Tuesday)
 * Geoff Paulsen - IBM
 * Joshua Ladd - Mellanox Technologies 
+* Rayaz Jagani - IBM
 * ...please add your name if you plan to attend...
 
 Topics
