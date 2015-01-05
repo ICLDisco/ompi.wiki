@@ -27,6 +27,7 @@ Attendees
 * Artem Polyakov
 * Edgar Gabriel (not Monday probably)
 * Vish Venkatesan (not Tuesday)
+* Geoff Paulsen - IBM
 * ...please add your name if you plan to attend...
 
 Topics
