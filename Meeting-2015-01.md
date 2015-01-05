@@ -28,6 +28,7 @@ Attendees
 * Edgar Gabriel (not Monday probably)
 * Vish Venkatesan (not Tuesday)
 * Geoff Paulsen - IBM
+* Joshua Ladd - Mellanox Technologies 
 * ...please add your name if you plan to attend...
 
 Topics
