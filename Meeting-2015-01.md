@@ -46,7 +46,9 @@ Topics
 * Async modex, static endpoint support
 * RTE-MPI sharing of BTLs
 * Memory footprint reduction
-* Revising process naming scheme
+* Data passing down to OPAL
+  * Revising process naming scheme
+  * MPI_Info
 * Progress on async progress
   * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
 * Progress on thread-multiple support
