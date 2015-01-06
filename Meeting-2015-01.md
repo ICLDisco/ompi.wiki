@@ -31,6 +31,7 @@ Attendees
 * Joshua Ladd - Mellanox Technologies 
 * Rayaz Jagani - IBM
 * Dave Solt - IBM
+* Nathan Hjelm (remote)
 * ...please add your name if you plan to attend...
 
 Topics
