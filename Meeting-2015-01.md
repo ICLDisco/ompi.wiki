@@ -59,6 +59,9 @@ Topics
 * Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
 * MPI extensions: MPIX_ prefix, or OMPI_ prefix?
 * PMIx and ORCM updates
+* --disable-smp-locks: remove this option?
+  * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
+  * See, in particular, George's replies
 
 Resolved
 -----
