@@ -47,8 +47,8 @@ Topics
 * Scalable startup, including:
   * Async modex, static endpoint support
   * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
+  * Memory footprint reduction
 * RTE-MPI sharing of BTLs
-* Memory footprint reduction
 * Data passing down to OPAL
   * Revising process naming scheme
   * MPI_Info
