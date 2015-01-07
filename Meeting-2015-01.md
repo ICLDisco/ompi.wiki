@@ -44,7 +44,9 @@ Topics
   * Ralph's feedback: lots more PRs than we used to have CMRs
   * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
 * Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)])
-* Async modex, static endpoint support
+* Scalable startup, including:
+  * Async modex, static endpoint support
+  * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
 * RTE-MPI sharing of BTLs
 * Memory footprint reduction
 * Data passing down to OPAL
