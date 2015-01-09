@@ -32,6 +32,8 @@ Attendees
 * Rayaz Jagani - IBM
 * Dave Solt - IBM
 * Nathan Hjelm (remote)
+* Naoyuki Shida - Fujitsu
+* Shinji Sumimoto - Fujitsu
 * ...please add your name if you plan to attend...
 
 Topics
@@ -64,6 +66,7 @@ Topics
 * --disable-smp-locks: remove this option?
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
+* Fujitsu future plans for Open MPI development
 
 Resolved
 -----
