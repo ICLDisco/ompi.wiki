@@ -19,19 +19,19 @@ Google maps link: https://goo.gl/maps/SNrbu
 Attendees
 -----
 
-* Jeff Squyres
-* Howard Pritchard
-* Ralph Castain
-* George Bosilca
-* Dave Goodell
-* Artem Polyakov
-* Edgar Gabriel (not Monday probably)
-* Vish Venkatesan (not Tuesday)
+* Jeff Squyres - Cisco
+* Howard Pritchard - Los Alamos
+* Ralph Castain - Intel
+* George Bosilca - U. Tennessee, Knoxville
+* Dave Goodell - Cisco
+* Artem Polyakov - ?
+* Edgar Gabriel (not Monday probably) - U. Houston
+* Vish Venkatesan (not Tuesday) - U. Houston
 * Geoff Paulsen - IBM
 * Joshua Ladd - Mellanox Technologies 
 * Rayaz Jagani - IBM
 * Dave Solt - IBM
-* Nathan Hjelm (remote)
+* Nathan Hjelm (remote) - Los Alamos
 * Naoyuki Shida - Fujitsu
 * Shinji Sumimoto - Fujitsu
 * ...please add your name if you plan to attend...
