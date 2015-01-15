@@ -9,8 +9,9 @@ Logistics
 Doodle for choosing the date: https://doodle.com/zzaupgxge9y6medu
 
  * Date: 9am Tuesday, January 27 through 3pm Thursday, January 29, 2015
- * Location: Cisco facility (outside Dallas):
+ * Location: Cisco Richardson facility (outside Dallas), building 4:
 
+> Cisco Building 4
 > 2200 East President George Bush Highway<br />
 > Richardson, Texas 75082-3550
 
