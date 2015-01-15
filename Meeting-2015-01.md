@@ -19,22 +19,27 @@ Google maps link: https://goo.gl/maps/SNrbu
 Attendees
 -----
 
-* Jeff Squyres - Cisco
-* Howard Pritchard - Los Alamos
-* Ralph Castain - Intel
-* George Bosilca - U. Tennessee, Knoxville
-* Dave Goodell - Cisco
-* Edgar Gabriel (not Monday probably) - U. Houston
-* Vish Venkatesan (not Tuesday) - Intel
-* Geoff Paulsen - IBM
-* Joshua Ladd - Mellanox Technologies 
-* Rayaz Jagani - IBM
-* Dave Solt - IBM
-* Perry Schmidt - IBM
-* Nathan Hjelm (remote) - Los Alamos
-* Naoyuki Shida - Fujitsu
-* Shinji Sumimoto - Fujitsu
+Local attendees:
+* (*) Jeff Squyres - Cisco
+* (*) Howard Pritchard - Los Alamos
+* (*) Ralph Castain - Intel
+* (*) George Bosilca - U. Tennessee, Knoxville
+* (*) Dave Goodell - Cisco
+* (*) Edgar Gabriel (not Monday probably) - U. Houston
+* (*) Vish Venkatesan (not Tuesday) - Intel
+* (*) Geoff Paulsen - IBM
+* (*) Joshua Ladd - Mellanox Technologies 
+* (*) Rayaz Jagani - IBM
+* (*) Dave Solt - IBM
+* (*) Perry Schmidt - IBM
+* (*) Naoyuki Shida - Fujitsu
+* (*) Shinji Sumimoto - Fujitsu
 * ...please add your name if you plan to attend...
+
+(*) = Registered (by Jeff)
+
+Remote attendees
+* Nathan Hjelm - Los Alamos
 
 Topics
 -----
