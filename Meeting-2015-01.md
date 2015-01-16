@@ -75,6 +75,8 @@ Topics
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
 * Fujitsu: future plans for Open MPI development
+* extracting libnbc core from the collective component into a standalone directory such that it can be used
+from OMPIO and other locations
 
 Resolved
 -----
