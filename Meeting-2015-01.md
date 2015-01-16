@@ -26,7 +26,7 @@ Local attendees:
 * (*) Ralph Castain - Intel
 * (*) George Bosilca - U. Tennessee, Knoxville
 * (*) Dave Goodell - Cisco
-* (*) Edgar Gabriel (not Monday probably) - U. Houston
+* (*) Edgar Gabriel - U. Houston
 * (*) Vish Venkatesan (not Tuesday) - Intel
 * (*) Geoff Paulsen - IBM
 * (*) Joshua Ladd - Mellanox Technologies 
