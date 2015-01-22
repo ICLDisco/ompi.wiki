@@ -42,7 +42,7 @@ Local attendees:
 
 Remote attendees
 * Nathan Hjelm - Los Alamos
-* Ryan Grant - Sandia
+* Ryan Grant - Sandia (planning to attend for the MTL and 1.9 branch discussions) 
 
 Topics
 -----
