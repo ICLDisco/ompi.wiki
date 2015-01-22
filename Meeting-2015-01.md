@@ -42,6 +42,7 @@ Local attendees:
 
 Remote attendees
 * Nathan Hjelm - Los Alamos
+* Ryan Grant - Sandia
 
 Topics
 -----
