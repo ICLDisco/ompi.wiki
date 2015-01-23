@@ -35,7 +35,7 @@ Local attendees:
 * (*) Perry Schmidt - IBM
 * (*) Naoyuki Shida - Fujitsu
 * (*) Shinji Sumimoto - Fujitsu
-* () Stan Graves - IBM
+* (*) Stan Graves - IBM
 * ...please add your name if you plan to attend...
 
 (*) = Registered (by Jeff)
