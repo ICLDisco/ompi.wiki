@@ -80,6 +80,10 @@ Topics
 * extracting libnbc core from the collective component into a standalone directory such that it can be used
 from OMPIO and other locations
 * Jeff: libtool 2.4.4 bug / libltdl may no longer be embeddable.  Should we embed manually, or should we just tell people to have libltdl-devel installed?
+* Howard/George: fate of coll ML
+ * see http://www.open-mpi.org/community/lists/devel/2015/01/16820.php
+ *  who owns it?
+ * should we try to fix it or disable by default?
 
 Resolved
 -----
