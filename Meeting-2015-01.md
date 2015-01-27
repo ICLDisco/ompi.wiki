@@ -36,6 +36,7 @@ Local attendees:
 * (*) Naoyuki Shida - Fujitsu
 * (*) Shinji Sumimoto - Fujitsu
 * (*) Stan Graves - IBM
+* (*) Mark Allen - IBM
 * ...please add your name if you plan to attend...
 
 (*) = Registered (by Jeff)
