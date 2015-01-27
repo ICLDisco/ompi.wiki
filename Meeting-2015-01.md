@@ -73,6 +73,9 @@ Topics
 * Fujitsu: future plans for Open MPI development
 * Edgar: extracting libnbc core from the collective component into a standalone directory such that it can be used
 from OMPIO and other locations
+   - move the libnbc core portions into a subdirectory in ompi
+   - modification to libnbc will include new read/write primitives as well as new send/recv primitives
+     with an additional indirection level for buffer pointers.
 
 
 Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
