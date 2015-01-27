@@ -48,7 +48,6 @@ Remote attendees
 Topics
 -----
 
-* Jeff/Howard: Branch for v1.9
 * Jeff/Howard: Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
 * Ralph: Review: v1.8 series / RM experience with Github and Jenkins and the release process
@@ -85,7 +84,7 @@ from OMPIO and other locations
  * see http://www.open-mpi.org/community/lists/devel/2015/01/16820.php
  *  who owns it?
  * should we try to fix it or disable by default?
-* Is there a PR pending for the guy who submitted the COMM_SPLIT_TYPE stuff?  Are we going to accept that?  (are the new types in the man pages, are they OMPI_* types, ...etc.)
+*  COMM_SPLIT_TYPE PR: https://github.com/open-mpi/ompi/pull/326 -- what about IP issues?
 
 
 Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
@@ -93,6 +92,9 @@ Since this will be a full meeting in itself, we'll have a good amount of time fo
 Resolved
 -----
 
+* Jeff/Howard: Branch for v1.9
+  * Releasev19 wiki page
+  * We need to make a list of features for v1.9.0 to see if we're ready to branch yet
 * Jeff: libtool 2.4.4 bug / libltdl may no longer be embeddable.  Should we embed manually, or should we just tell people to have libltdl-devel installed?
   * Resolved: let's stop embedding; we'll always link against external libltdl.
   * However: this means people need to have the libltdl headers installed (e.g., libltdl-devel RPM).  We don't care about telling developers to do this, but we are a little worried about telling users to do this (because it raises the bar for building Open MPI -- the assumption that libltldl-devel is almost certainly *not* installed on most user machines).
