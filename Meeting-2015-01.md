@@ -121,3 +121,5 @@ Resolved
       * still a blocking call
       * Nathan: if one-sided calls BTLs directly, then need to check/call add_procs
     * need to check with MTL owners on impact to them
+    * will only add_procs a peer proc at most once before it is del_proc'd
+  * del_procs needs to release memory and NULL the proc entry to ensure that you get NULL when you next look for the proc
