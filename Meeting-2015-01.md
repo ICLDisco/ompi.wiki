@@ -56,6 +56,7 @@ Topics
   * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
 * Ralph: Scalable startup, including:
+  * Current state of opal_pmix integration
   * Async modex, static endpoint support
   * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
   * Memory footprint reduction
