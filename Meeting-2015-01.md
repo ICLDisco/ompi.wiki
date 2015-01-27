@@ -81,11 +81,11 @@ Topics
 * Fujitsu: future plans for Open MPI development
 * extracting libnbc core from the collective component into a standalone directory such that it can be used
 from OMPIO and other locations
-* Jeff: libtool 2.4.4 bug / libltdl may no longer be embeddable.  Should we embed manually, or should we just tell people to have libltdl-devel installed?
 * Howard/George: fate of coll ML
  * see http://www.open-mpi.org/community/lists/devel/2015/01/16820.php
  *  who owns it?
  * should we try to fix it or disable by default?
+* Is there a PR pending for the guy who submitted the COMM_SPLIT_TYPE stuff?  Are we going to accept that?  (are the new types in the man pages, are they OMPI_* types, ...etc.)
 
 
 Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
