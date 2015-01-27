@@ -104,8 +104,20 @@ Resolved
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
   * much discussion in the room.  Seems like a good idea to have multiple Jenkins polling github and running their own smoke tests.  Need to figure out how to have them report results.  Mike Dubman/Eugene V/Dave G will go investigate how to do this.
 * Startup scalability discussions
-  * Point was rasied that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
+  * Point was raised that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
 
 
 * Branch for v1.9
   * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
+
+* Fast startup/memory reduction
+  * Revive sparse groups
+    * determine whether we need a hash version
+      * very simple, 1-way static setup of group hash
+  * remove add_procs from MPI_Init unless preconnect called
+    * PML calls add_procs with 1 proc on first send to peer
+      * need centralized method to check if we need to make a proc (must be thread safe)
+      * may need to poll BTLs...etc. Expensive! Async? Must also be done thread safe
+      * still a blocking call
+      * Nathan: if one-sided calls BTLs directly, then need to check/call add_procs
+    * need to check with MTL owners on impact to them
