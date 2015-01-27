@@ -130,4 +130,4 @@ Resolved
     * communication
     * non-communication
   * need to check BTL/MTLs to see how they handle messages from peers that we don't have an ompi_proc_t for
-
+    * need way for BTL/MTL to upcall the PML with the message so the PML can create a new ompi_proc_t, call add_proc, handle message
