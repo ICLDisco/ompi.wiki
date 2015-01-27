@@ -16,6 +16,7 @@ Must Have Features
 * Switch to using OMPI I/O as default (DONE)
 * Switch to vader as default for shared memory BTL (DONE)
 * PMIx features
+ - Josh says this may be worse than what's in 1.8 (pmix_native).  May be gating issue for branch?
 * relevant [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
   - 437,434,435 - active target sync for shared memory  - need to check that ompi is okay with this one?
