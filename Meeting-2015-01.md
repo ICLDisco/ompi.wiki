@@ -111,7 +111,7 @@ Resolved
   * Async modex, static endpoint support
   * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
   * Memory footprint reduction
-  ********** Resolved
+  * Resolved:
   * Revive sparse groups
     * determine whether we need a hash version
       * very simple, 1-way static setup of group hash, current optimize for MCW
