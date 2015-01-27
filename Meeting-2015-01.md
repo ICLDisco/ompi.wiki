@@ -123,7 +123,7 @@ Resolved
       * may need to poll BTLs...etc. Expensive! Async? Must also be done thread safe
       * still a blocking call
       * Nathan: if one-sided calls BTLs directly, then need to check/call add_procs
-    * call add_procs with all procs for preconnect-all and in connect/accept
+    * call add_procs with all procs for preconnect-all and in connect/accept, or if PML component indicates it needs to add_procs with all procs
     * need to check with MTL owners on impact to them
     * will only add_procs a peer proc at most once before it is del_proc'd
   * del_procs needs to release memory and NULL the proc entry to ensure that you get NULL when you next look for the proc
