@@ -86,9 +86,19 @@ from OMPIO and other locations
  *  who owns it?
  * should we try to fix it or disable by default?
 
+
+Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
+
 Resolved
 -----
 
-* TBD
+* Jeff: libtool 2.4.4 bug / libltdl may no longer be embeddable.  Should we embed manually, or should we just tell people to have libltdl-devel installed?
+  * Resolved: let's stop embedding; we'll always link against external libltdl.
+  * However: this means people need to have the libltdl headers installed (e.g., libltdl-devel RPM).  We don't care about telling developers to do this, but we are a little worried about telling users to do this (because it raises the bar for building Open MPI -- the assumption that libltldl-devel is almost certainly *not* installed on most user machines).
+  * The question becomes: what is configure's default behavior when it can't find ltdl.h?
+    1. Abort
+    1. Just fall back to --disable-dlopen behavior (i.e., slurp in plugins)
+  * Let's bring up the "default behavior" issue as an RFC / beer discussion.
 
-Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
+* Branch for v1.9
+  * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
