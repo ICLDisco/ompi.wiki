@@ -48,8 +48,6 @@ Remote attendees
 Topics
 -----
 
-* Jeff/Howard: Jenkins integration with Github:
-  * how do we do multiple Jenkins servers? (e.g., running at different organizations)
 * Ralph: Review: v1.8 series / RM experience with Github and Jenkins and the release process
   * Ralph's feedback: lots more PRs than we used to have CMRs
   * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
@@ -102,6 +100,10 @@ Resolved
     1. Abort
     1. Just fall back to --disable-dlopen behavior (i.e., slurp in plugins)
   * Let's bring up the "default behavior" issue as an RFC / beer discussion.
+* Jeff/Howard: Jenkins integration with Github:
+  * how do we do multiple Jenkins servers? (e.g., running at different organizations)
+  * much discussion in the room.  Seems like a good idea to have multiple Jenkins polling github and running their own smoke tests.  Need to figure out how to have them report results.  Mike Dubman/Eugene V/Dave G will go investigate how to do this.
+
 
 * Branch for v1.9
   * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
