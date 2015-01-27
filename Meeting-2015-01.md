@@ -103,6 +103,8 @@ Resolved
 * Jeff/Howard: Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
   * much discussion in the room.  Seems like a good idea to have multiple Jenkins polling github and running their own smoke tests.  Need to figure out how to have them report results.  Mike Dubman/Eugene V/Dave G will go investigate how to do this.
+* Startup scalability discussions
+  * Point was rasied that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
 
 
 * Branch for v1.9
