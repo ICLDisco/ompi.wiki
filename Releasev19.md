@@ -12,9 +12,9 @@ Must Have Features
 -----
 
 * Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, OPENIB)
-* Support for thread-based asynchronous progress for BTLs
-* Switch to using OMPI I/O as default
-* Switch to vader as default for shared memory BTL (contingent on thread safety of vader, doesn't pass thread safety tests as of 9/22/14) 
+* Support for thread-based asynchronous progress for BTLs (DONE?)
+* Switch to using OMPI I/O as default (DONE)
+* Switch to vader as default for shared memory BTL (DONE)
 * PMIx features
 * relevant [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
@@ -52,7 +52,8 @@ Nice to Have Features
 -----
 
 * cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* libfabric support (at least an MTL) (DONE)
+* libfabric support (Intel MTL, Cisco BTL) (DONE)
+* one-sided extensions to MTLs
 * MPI 4 features
   - endpoints proposal
   - ULFM?
@@ -70,7 +71,7 @@ Testing
 
 * What do we want to test?
   - More threadsafety tests
-  - OMPI I/O tests, refresh from HDF group?
+  - OMPI I/O tests, refresh from HDF group? (DONE)
 
 
 Stale code check - Opal
