@@ -73,10 +73,6 @@ Topics
 * Fujitsu: future plans for Open MPI development
 * Edgar: extracting libnbc core from the collective component into a standalone directory such that it can be used
 from OMPIO and other locations
-* Howard/George: fate of coll ML
- * see http://www.open-mpi.org/community/lists/devel/2015/01/16820.php
- *  who owns it?
- * should we try to fix it or disable by default?
 *  COMM_SPLIT_TYPE PR: https://github.com/open-mpi/ompi/pull/326 -- what about IP issues?
 
 
@@ -98,10 +94,14 @@ Resolved
 * Jeff/Howard: Jenkins integration with Github:
   * how do we do multiple Jenkins servers? (e.g., running at different organizations)
   * much discussion in the room.  Seems like a good idea to have multiple Jenkins polling github and running their own smoke tests.  Need to figure out how to have them report results.  Mike Dubman/Eugene V/Dave G will go investigate how to do this.
-* Startup scalability discussions
-  * Point was raised that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
-  * Pasha: disable it for now, ORNL will fix and re-enable
 
+* Howard/George: fate of coll ML
+ * see http://www.open-mpi.org/community/lists/devel/2015/01/16820.php
+ *  who owns it?
+ * should we try to fix it or disable by default?
+ * Point was raised that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
+ * Pasha: disable it for now, ORNL will fix and re-enable
+ * DONE: George opal_ignore'd the coll/ml component
 
 * Branch for v1.9
   * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
