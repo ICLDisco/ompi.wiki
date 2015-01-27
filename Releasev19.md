@@ -65,8 +65,8 @@ Terminating support
 * Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC)
 * MX
   - what other BTLs do delete?
-* Clean up README, if we can't test it, don't say we support it
-* Other code cleanup, e.g. coll hierarch component.
+* Clean up README (DONE?)
+* Other code cleanup, e.g. coll hierarch component, should coll ML be disabled?
 
 Testing
 -----
