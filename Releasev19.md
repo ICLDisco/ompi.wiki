@@ -44,7 +44,7 @@ Must Have Architecture Specific Features
 -----
 
 * Rationalized configuration for Cray XE/XC
-* Scaling features, maintainability work for Cray uGNI BTL
+* Scaling features, maintainability work for Cray XC/XE
 * usNIC stuff: libusd, .. etc.
 * ---whatever else others add here...
 
@@ -56,7 +56,9 @@ Nice to Have Features
 * one-sided extensions to MTLs
 * MPI 4 features
   - endpoints proposal
-  - ULFM?
+  - ULFM
+  - MPI T extensions
+
 
 Terminating support
 -----
