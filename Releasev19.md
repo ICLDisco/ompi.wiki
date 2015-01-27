@@ -54,6 +54,7 @@ Nice to Have Features
 * cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
 * libfabric support (Intel MTL, Cisco BTL) (DONE)
 * one-sided extensions to MTLs
+* better tuning for collectives (coll tuned?)
 * MPI 4 features
   - endpoints proposal
   - ULFM
