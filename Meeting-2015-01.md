@@ -52,11 +52,6 @@ Topics
   * Ralph's feedback: lots more PRs than we used to have CMRs
   * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
-* Ralph: Scalable startup, including:
-  * Current state of opal_pmix integration
-  * Async modex, static endpoint support
-  * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
-  * Memory footprint reduction
 * Ralph: RTE-MPI sharing of BTLs
 * Ralph: Data passing down to OPAL
   * Revising process naming scheme
@@ -111,10 +106,16 @@ Resolved
 * Branch for v1.9
   * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
 
-* Fast startup/memory reduction
+* Ralph: Scalable startup, including:
+  * Current state of opal_pmix integration
+  * Async modex, static endpoint support
+  * Re-define the role of PML/BTL add_procs: need to move to a more lazy-based setup of peers
+  * Memory footprint reduction
+  ********** Resolved
   * Revive sparse groups
     * determine whether we need a hash version
-      * very simple, 1-way static setup of group hash
+      * very simple, 1-way static setup of group hash, current optimize for MCW
+      * Edgar checked: passes smoke test today
   * remove add_procs from MPI_Init unless preconnect called
     * PML calls add_procs with 1 proc on first send to peer
       * need centralized method to check if we need to make a proc (must be thread safe)
