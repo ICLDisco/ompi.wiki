@@ -48,9 +48,6 @@ Remote attendees
 Topics
 -----
 
-* Ralph: Review: v1.8 series / RM experience with Github and Jenkins and the release process
-  * Ralph's feedback: lots more PRs than we used to have CMRs
-  * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
 * Ralph: RTE-MPI sharing of BTLs
 * Ralph: Data passing down to OPAL
@@ -141,3 +138,8 @@ from OMPIO and other locations
    - move the libnbc core portions into a subdirectory in ompi
    - modification to libnbc will include new read/write primitives as well as new send/recv primitives
      with an additional indirection level for buffer pointers.
+
+* Ralph: Review: v1.8 series / RM experience with Github and Jenkins and the release process
+  * Ralph's feedback: lots more PRs than we used to have CMRs
+  * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
+  * Github fans will look at creating some helpful scrips to support MTT testing of PRs
