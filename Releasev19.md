@@ -88,7 +88,7 @@ Stale code check - Opal
 | opal | backtrace    | execinfo       | yes  |   SNL |
 | opal | backtrace    | none           | yes  |   SNL |
 | opal | backtrace    | printstack     | yes  |   SNL |
-| opal | btl          | openib         | yes  |   Mellanox/Chelsio |
+| opal | btl          | openib         | yes  | Chelsio |
 | opal | btl          | portals4       | yes  |   SNL |
 | opal | btl          | scif           | yes |   LANL |
 | opal | btl          | self           | yes  |  UTK |
