@@ -73,7 +73,6 @@ Topics
 * Fujitsu: future plans for Open MPI development
 * Edgar: extracting libnbc core from the collective component into a standalone directory such that it can be used
 from OMPIO and other locations
-*  COMM_SPLIT_TYPE PR: https://github.com/open-mpi/ompi/pull/326 -- what about IP issues?
 
 
 Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
@@ -132,3 +131,7 @@ Resolved
     * non-communication
   * need to check BTL/MTLs to see how they handle messages from peers that we don't have an ompi_proc_t for
     * need way for BTL/MTL to upcall the PML with the message so the PML can create a new ompi_proc_t, call add_proc, handle message
+
+*  COMM_SPLIT_TYPE PR: https://github.com/open-mpi/ompi/pull/326 -- what about IP issues?
+  * Jeff added request to PR that the author mark it as released as BSD so we can properly ingest it
+  * George to contact offlist to discuss enhancements
