@@ -105,6 +105,7 @@ Resolved
   * much discussion in the room.  Seems like a good idea to have multiple Jenkins polling github and running their own smoke tests.  Need to figure out how to have them report results.  Mike Dubman/Eugene V/Dave G will go investigate how to do this.
 * Startup scalability discussions
   * Point was raised that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
+  * Pasha: disable it for now, ORNL will fix and re-enable
 
 
 * Branch for v1.9
