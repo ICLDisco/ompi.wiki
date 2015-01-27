@@ -113,9 +113,10 @@ Resolved
   * Memory footprint reduction
   * Resolved:
   * Revive sparse groups
-    * determine whether we need a hash version
-      * very simple, 1-way static setup of group hash, current optimize for MCW
-      * Edgar checked: passes smoke test today
+    * Edgar checked: passes smoke test today
+    * first phase: replace ompi_proc_t array with pointer array to ompi_proc_t's
+      * investigate further reduction in footprint
+        * very simple, 1-way static setup of group hash, current optimize for MCW
   * remove add_procs from MPI_Init unless preconnect called
     * PML calls add_procs with 1 proc on first send to peer
       * need centralized method to check if we need to make a proc (must be thread safe)
