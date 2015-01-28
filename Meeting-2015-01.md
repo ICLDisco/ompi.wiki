@@ -45,7 +45,7 @@ Remote attendees
 * Nathan Hjelm - Los Alamos
 * Ryan Grant - Sandia (planning to attend for the MTL and 1.9 branch discussions) 
 
-Topics
+Topics still to discuss
 -----
 
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
