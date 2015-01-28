@@ -48,23 +48,29 @@ Remote attendees
 Topics still to discuss
 -----
 
-* Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
-* Ralph: RTE-MPI sharing of BTLs
-* Jeff: Progress on thread-multiple support
-* Ralph/Nathan: MTL overhead reduction
-* Intel/LANL: MTL selection issue (PSM vs. OFI)
-* Nathan: Enhance MTL interface to include one-sided and atomics
-* Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
+Wed afternoon (in priority order)
 * Vish: Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
-* Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
+* Fujitsu: future plans for Open MPI development
+* Jeff: Progress on thread-multiple support
+* Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
+
+Thurs morning
 * Ralph: ORCM update
   * Roadmap
   * Instant On launch planning
 * Nathan: --disable-smp-locks: remove this option?
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
-* Fujitsu: future plans for Open MPI development
-   
+ 
+To be Scheduled
+* Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
+* Ralph/Nathan: MTL overhead reduction
+* Intel/LANL: MTL selection issue (PSM vs. OFI)
+* Nathan: Enhance MTL interface to include one-sided and atomics
+* Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
+
+Deferred
+* Ralph: RTE-MPI sharing of BTLs
 
 Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
 
