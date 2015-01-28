@@ -146,3 +146,8 @@ from OMPIO and other locations
 
 * Ralph: PMIx update
   * Given orally at meeting
+
+Presentation Material
+-----
+* [Jenkins and CI Testing] (https://github.com/open-mpi/ompi/wiki/jenkins_ci_testing_etc.pdf)
+
