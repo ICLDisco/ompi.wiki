@@ -53,6 +53,7 @@ Wed afternoon (in priority order)
 * Fujitsu: future plans for Open MPI development
 * Jeff: Progress on thread-multiple support
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
+* Intel/LANL: MTL selection issue (PSM vs. OFI)
 
 Thurs morning
 * Ralph: ORCM update
@@ -65,7 +66,6 @@ Thurs morning
 To be Scheduled
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
 * Ralph/Nathan: MTL overhead reduction
-* Intel/LANL: MTL selection issue (PSM vs. OFI)
 * Nathan: Enhance MTL interface to include one-sided and atomics
 * Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
 
@@ -166,4 +166,3 @@ from OMPIO and other locations
 Presentation Material
 -----
 * [Jenkins and CI Testing] (https://github.com/open-mpi/ompi/wiki/jenkins_ci_testing_etc.pdf)
-
