@@ -159,7 +159,7 @@ from OMPIO and other locations
         * next 4 levels for BTLs
         * lowest 3 levels for ORTE/RTE
 
- * Howard: Progress on async progress
+* Howard: Progress on async progress
   * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
      * Ralph will implement a global opal_event_base as part of the error response, as per above
 
