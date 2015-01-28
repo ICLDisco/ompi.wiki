@@ -50,8 +50,6 @@ Topics still to discuss
 
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
 * Ralph: RTE-MPI sharing of BTLs
-* Howard: Progress on async progress
-  * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
 * Jeff: Progress on thread-multiple support
 * Ralph/Nathan: MTL overhead reduction
 * Intel/LANL: MTL selection issue (PSM vs. OFI)
@@ -147,7 +145,17 @@ from OMPIO and other locations
       * Dave Salt from IBM volunteered
   * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
     * Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
-      * Ralph will implement
+      * Ralph will move the orte_event_base + progress thread down to OPAL
+      * Ralph will provide opal_errhandler registration and callback mechanism
+      * Ralph will integrate the pmix progress thread to the OPAL one
+      * opal_event_base priority reservations:
+        * error handler (top)
+        * next 4 levels for BTLs
+        * lowest 3 levels for ORTE/RTE
+
+ * Howard: Progress on async progress
+  * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
+     * Ralph will implement a global opal_event_base as part of the error response, as per above
 
 Presentation Material
 -----
