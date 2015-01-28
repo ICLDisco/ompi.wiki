@@ -50,10 +50,6 @@ Topics still to discuss
 
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
 * Ralph: RTE-MPI sharing of BTLs
-* Ralph: Data passing down to OPAL
-  * Revising process naming scheme
-  * MPI_Info
-  * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
 * Howard: Progress on async progress
   * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
 * Jeff: Progress on thread-multiple support
@@ -143,6 +139,15 @@ from OMPIO and other locations
 
 * Ralph: PMIx update
   * Given orally at meeting
+
+* Ralph: Data passing down to OPAL
+  * Revising process naming scheme
+  * MPI_Info
+    * OPAL_info (renamed) object and typedef it at the OMPI layer
+      * Dave Salt from IBM volunteered
+  * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
+    * Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
+      * Ralph will implement
 
 Presentation Material
 -----
