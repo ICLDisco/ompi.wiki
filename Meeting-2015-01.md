@@ -78,7 +78,7 @@ Resolved
 -----
 
 * Jeff/Howard: Branch for v1.9
-  * Releasev19 wiki page
+  * See [Releasev19](Releasev19) wiki page
   * We need to make a list of features for v1.9.0 to see if we're ready to branch yet
 * Jeff: libtool 2.4.4 bug / libltdl may no longer be embeddable.  Should we embed manually, or should we just tell people to have libltdl-devel installed?
   * Resolved: let's stop embedding; we'll always link against external libltdl.
@@ -98,9 +98,6 @@ Resolved
  * Point was raised that coll/ml is very expensive during communicator creation -- including MPI_COMM_WORLD. Should we delete coll/ml?  George asked Pasha; Pasha is checking.
  * Pasha: disable it for now, ORNL will fix and re-enable
  * DONE: George opal_ignore'd the coll/ml component
-
-* Branch for v1.9
-  * We need to make a feature list for v1.9.0 and decide when it makes sense to branch
 
 * Ralph: Scalable startup, including:
   * Current state of opal_pmix integration
