@@ -63,7 +63,9 @@ Topics
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
 * Vish: Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
 * Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
-* Ralph: ORCM updates
+* Ralph: ORCM update
+  * Roadmap
+  * Instant On launch planning
 * Nathan: --disable-smp-locks: remove this option?
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
