@@ -53,17 +53,17 @@ Topics
 * Ralph: Data passing down to OPAL
   * Revising process naming scheme
   * MPI_Info
+  * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
 * Howard: Progress on async progress
   * What happened to this proposal: http://www.open-mpi.org/community/lists/devel/2014/02/14170.php
 * Jeff: Progress on thread-multiple support
 * Ralph/Nathan: MTL overhead reduction
 * Intel/LANL: MTL selection issue (PSM vs. OFI)
 * Nathan: Enhance MTL interface to include one-sided and atomics
-* Ralph: Error response planning (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
 * Vish: Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
 * Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
-* Ralph: PMIx and ORCM updates
+* Ralph: ORCM updates
 * Nathan: --disable-smp-locks: remove this option?
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
@@ -141,3 +141,6 @@ from OMPIO and other locations
   * Ralph's feedback: lots more PRs than we used to have CMRs
   * Ralph's feedback: people seem to be relying on Jenkins for correctness, when Jenkins is really just a smoke test
   * Github fans will look at creating some helpful scrips to support MTT testing of PRs
+
+* Ralph: PMIx update
+  * Given orally at meeting
