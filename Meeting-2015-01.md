@@ -194,7 +194,24 @@ from OMPIO and other locations
 * Fujitsu: future plans for [Open MPI development](https://github.com/open-mpi/ompi/wiki/OMPI-WS-ExaMPI-WS-Invited-20150129-2.pdf)
 
 * Ralph/Nathan: MTL overhead reduction
-  * ...more...
+  * Why does Yalla perform better?  I.e., why was it better to move it to a PML than just fix CM?
+  * Part of it was atomics in freelists; fixed in master and v1.8
+  * Also atomics in OBJ_FREE/RELEASE; fixed in master and v1.8
+  * But Nathan says there are more fixes that are needed.
+  * Josh: moving to PML just short-circuited some code paths, e.g., filling in descriptors.
+  * Nathan: perhaps we should apply same kind of optimization that we did in ob1 -- don't create/make descriptors that we don't need to.  I'll look into this in the next month or so.
+  * Meta question: So what is cm for?
+  * After much discussion -- it seems like CM might not be necessary before.  In the case of MXM, it literally just added overhead.  Hence, moving it to PML made the message rates much better.
+  * Supposition: Brian basically did it for Portals 3 and 4.  Portals API
+is a bit higher abstraction and PSM and MXM and whatnot.
+  * Q: What happens if yalla job calls MPI_PUT?
+    * Will use osc/pt2pt.  So it's still *correct*.
+    * Could write osc/mxm if Mellanox ever cares.  Today, the functionality is *correct* -- but could be more optimized if osc/mxm is provided.
+  * So... perhaps PSM, OFI should move up to PMLs?
+    * Then should OFI and MXM write osc modules?
+    * Nathan: there is potential for a lot of common code between these.
+    * Perhaps put the common code in osc/base...?
+  * We need to talk to the MTL authors about this before going forward.  ..we setup time to talk to MTL authors tomorrow at 1pm US Central.  More notes after this discussion.
 
 * Jeff: MPI extensions (and not-yet-published MPI symbols): MPIX_ prefix, or OMPI_ prefix?
   * Just a discussion between Jeff and George.
