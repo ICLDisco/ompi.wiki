@@ -49,8 +49,6 @@ Topics still to discuss
 -----
 
 Wed afternoon (in priority order)
-* Vish: Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
-* Fujitsu: future plans for Open MPI development
 
 Thurs morning
 * Ralph: ORCM update
@@ -158,10 +156,51 @@ from OMPIO and other locations
 * Nathan: --disable-smp-locks: remove this option?
   * See RFC email http://www.open-mpi.org/community/lists/devel/2015/01/16736.php
   * See, in particular, George's replies
+  * In short: atomics are only used when multi-threading is enabled.  But sm and vader *need* the smp locks.
+  * However, people are discovering --disable-smp-locks, but this breaks sm/vader.
+  * OMPI atomic functions:
+    * CAPS versions: only enabled when opal_using_threads() is true
+      * true when set_opal_using_thread(true), which is
+        MPI_THREAD_MULTIPLE
+    * lower_case version: only on when --enable-smp-locks
+  * George misunderstood: now he gets it and agrees with Nathan: remove the --enable-smp-locks option.
 
 * Nathan: Performance of freelists and other common OPAL classes with OPAL_ENABLE_MULTI_THREADS==1 (as discussed in [[GitHub](https://github.com/open-mpi/ompi/issues/258#issuecomment-61500141)]).  Part of this is done already -- LIFO is a bit faster now (with threads), etc.
+  * This is pretty much already resolved (after this item was added to the agenda) -- a fix went in on master for this, and a different fix went in for v1.8.
+  * So the issue is now moot.
+
+* Vish: Memkind integration: see http://www.open-mpi.org/community/lists/devel/2014/11/16320.php
+  * Vish has slides that he will post here.
+  * Notes from the discussion in the room:
+    * We all generally agree that memkind introduces some new, desirable functionality
+    * With some discussion in the room, it seems "easy" to to add this functionality to MPI_ALLOC_MEM/MPI_FREE_MEM.
+    * We decided that it's quite hard to know how to use this internally in the rest of the OMPI code base right now.  We assume we *will* want to use it; we just don't know *how* yet (there are many variables).  So let's get some experience with memkind in MPI_ALLOC_MEM first and revisit how to use this internally in the rest of the code base.
+    * Here's the 4 steps we think we need to do:
+      1. remove "allocator" framework use from ob1, replace it with malloc (because the use of allocator there seems to be pretty useless)
+      1. create new allocator modules for things like:
+        * posix_memalign
+        * mmap
+        * malloc
+        * ...?
+      1. change the mpool framework/modules to use allocator modules to get memory
+      1. update MPI_Alloc_mem to:
+         * lazily create allocator modules from memkind when each memkind type requested
+         * make an mpool with that allocator
+         * allocate memory from the mpool associated with that memkind allocator type
+         * (somehow) register the memory with all other mpools (e.g., mpools in use by the BTLs)
+         * MPI_FREE_MEM needs to unregister with all mpools (probably already done?)
+         * MPI_FREE_MEM needs to return the memory to the right mpool
+    * Nathan and Vish will coordinate to move forward on this.
+    * George and NAthan are digging in to ensure that allocator is not already being used in a way that will be problematic.  ob1 usage seems to be understood / ok to change.  sm mpool needs to be investigated -- it uses allocator, too.
+
+* Fujitsu: future plans for Open MPI development
+  * Shinji will post slides here.
+
 * Ralph/Nathan: MTL overhead reduction
+  * ...more...
+
 * Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
+  * Just a discussion between Jeff and George.
 
 
 Presentation Material
