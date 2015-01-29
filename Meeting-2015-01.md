@@ -54,7 +54,8 @@ Thurs morning
   * Instant On launch planning
 * All: Progress on thread-multiple support
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
-* MTL issues (which might become moot...?):
+* MTL issues (some of which might become moot...?):
+  * Review note Jeff sent out yesterday about MTL idea
   * Intel/LANL: MTL selection issue (PSM vs. OFI)
   * Nathan: Enhance MTL interface to include one-sided and atomics
 
