@@ -48,16 +48,15 @@ Remote attendees
 Topics still to discuss
 -----
 
-Wed afternoon (in priority order)
-
 Thurs morning
 * Ralph: ORCM update
   * Roadmap
   * Instant On launch planning
-* Jeff: Progress on thread-multiple support
+* All: Progress on thread-multiple support
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
-* Intel/LANL: MTL selection issue (PSM vs. OFI)
-* Nathan: Enhance MTL interface to include one-sided and atomics
+* MTL issues (which might become moot...?):
+  * Intel/LANL: MTL selection issue (PSM vs. OFI)
+  * Nathan: Enhance MTL interface to include one-sided and atomics
 
  Deferred
 * Ralph: RTE-MPI sharing of BTLs
