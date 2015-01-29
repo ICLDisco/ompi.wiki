@@ -225,4 +225,4 @@ is a bit higher abstraction and PSM and MXM and whatnot.
 Presentation Material
 -----
 * [Jenkins and CI Testing] (https://github.com/open-mpi/ompi/wiki/jenkins_ci_testing_etc.pdf)
-* [ORCM Overview] (https://github.com/open-mpi/ompi/wiki/ORCM-Overview.ppt)
+* [ORCM Overview] (https://github.com/open-mpi/ompi/wiki/ORCM-Overview.pdf)
