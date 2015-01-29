@@ -49,9 +49,6 @@ Topics still to discuss
 -----
 
 Thurs morning
-* Ralph: ORCM update
-  * Roadmap
-  * Instant On launch planning
 * All: Progress on thread-multiple support
 * Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
 * MTL issues (some of which might become moot...?):
@@ -220,6 +217,11 @@ is a bit higher abstraction and PSM and MXM and whatnot.
     * If the symbol is intended to be standardized -- i.e., other MPI implementations may pick it up (e.g., ULFM functionality), give it an "MPIX_" prefix.
     * If the symbol has passed at least one vote at the MPI Forum (and subjectively passed it "easily"), i.e., the symbol looks like it's going to get into an official MPI standard but just hasn't done so yet, give it an "MPI_" prefix.
     * Jeff added ompi/mpiext/README.txt file with this rule of thumb.
+
+* Ralph: ORCM update
+  * Roadmap
+  * Instant On launch planning
+  * See presentation below
 
 
 Presentation Material
