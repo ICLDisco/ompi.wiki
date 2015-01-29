@@ -138,6 +138,7 @@ from OMPIO and other locations
   * MPI_Info
     * OPAL_info (renamed) object and typedef it at the OMPI layer
       * Dave Salt from IBM volunteered
+      * Perry is going to ensure that IBM's Schedule A is up-to-date
   * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
     * Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
       * Ralph will move the orte_event_base + progress thread down to OPAL
