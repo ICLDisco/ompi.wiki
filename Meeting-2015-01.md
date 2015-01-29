@@ -192,7 +192,6 @@ from OMPIO and other locations
   * George and NAthan are digging in to ensure that allocator is not already being used in a way that will be problematic.  ob1 usage seems to be understood / ok to change.  sm mpool needs to be investigated -- it uses allocator, too.
 
 * Fujitsu: future plans for [Open MPI development](https://github.com/open-mpi/ompi/wiki/OMPI-WS-ExaMPI-WS-Invited-20150129-2.pdf)
-  * Shinji will post slides here.
 
 * Ralph/Nathan: MTL overhead reduction
   * ...more...
