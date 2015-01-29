@@ -48,18 +48,8 @@ Remote attendees
 Topics still to discuss
 -----
 
-Thurs morning
-* All: Progress on thread-multiple support
-* Ralph: Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
-* MTL issues (some of which might become moot...?):
-  * Review note Jeff sent out yesterday about MTL idea
-  * Intel/LANL: MTL selection issue (PSM vs. OFI)
-  * Nathan: Enhance MTL interface to include one-sided and atomics
-
- Deferred
+Deferred
 * Ralph: RTE-MPI sharing of BTLs
-
-Since this will be a full meeting in itself, we'll have a good amount of time for discussion, design, and for *hacking!*
 
 Resolved
 -----
@@ -223,8 +213,40 @@ is a bit higher abstraction and PSM and MXM and whatnot.
   * Instant On launch planning
   * See presentation below
 
+* MTL issues (some of which might become moot...?):
+  * Review note Jeff sent out yesterday about MTL idea
+    * General discussion: PSM and OFI MTL maintainers said that they would look into moving to a PML; they do not think it will be a problem.  Portals maintainers need to investigate further.
+    * There was some discussion and clarification about osc components (e.g., PSM and OFI might make their own osc components.  There is already a portals4 osc component).
+  * Intel/LANL: MTL selection issue (PSM vs. OFI)
+    * Howard committed it.  If most/all MTLs move to be PMLs, then Howard volunteers to do the same kind of fix for PML selection.
+  * Nathan: Enhance MTL interface to include one-sided and atomics
+    * All of the above seems to make the idea of adding one-sided interfaces to the MTL be moot.
+
+* Collective switching points & MPI tuning params - what is required to change them.  Had a discussion brought up by Mellanox, and we never finished this.
+  * Much discussion.  Random points:
+    * Those bencmarking to look Open MPI bad will always find something that they can point to that their MPI does better.  So we're not trying to fix that problem (we can't).
+    * What we do want to fix is to allow vendors to provide their own coll/tuned cut point text config files.  But those are challenging to create.
+    * LANL and UH are interested in collaborating to make the creation of these files easier (and mostly/fully automated).
+    * Additionally, George is going to move all the naked algorithm routines out of the tuned coll and put them in the coll/base.  This will allow others to write their own coll modules and use these naked routines without needing to duplicate them.
+    * The tuned coll will therefore become much smaller, but still be functionally identical (i.e., still have the same decision tables, still allow loading config text files, etc.).
+
+* All: Progress on thread-multiple support
+  * Refresher on current status:
+    * Must configure with `--enable-mpi-thread-multiple`
+    * Someone was going to remove the `--with-threads` option -- that hasn't happened yet?  We all still agree -- this option is now useless, because we require POSIX threads.  No need for Sun thread support any more.
+    * there is a question as to whether the openib BTL is thread safe or not -- no one seems to know.
+    * usnic BTL is (probably) not thread safe yet
+    * all other MPI objects are (nominally) thread safe -- but really need to be tested.
+    * collectives are (nominally) thread safe -- but really need to be stress tested
+    * Dave points out that we should run an MTT with `--enable-mpi-thread-multiple1 and setenv `OMPI_MPI_THREAD_LEVEL` to effect MPI_THREAD_MULTIPLE.  Cisco and LANL will do this in MTT.
+    * There are only a handful of THREAD_MULTIPLE tests in our repo.  Mellanox will investigate if they can share more.
+  * George thinks that his pending MPI_TEST/WAIT fixes will go a long way to fixing THREAD_MULTIPLE performance problems.  Will need to re-evaluate THREAD_MULTIPLE performance once these have been applied to see where we are.
+
 
 Presentation Material
 -----
 * [Jenkins and CI Testing] (https://github.com/open-mpi/ompi/wiki/jenkins_ci_testing_etc.pdf)
+
 * [ORCM Overview] (https://github.com/open-mpi/ompi/wiki/ORCM-Overview.pdf)
+
+* Fujitsu: future plans for [Open MPI development](https://github.com/open-mpi/ompi/wiki/OMPI-WS-ExaMPI-WS-Invited-20150129-2.pdf)
