@@ -238,7 +238,7 @@ is a bit higher abstraction and PSM and MXM and whatnot.
     * usnic BTL is (probably) not thread safe yet
     * all other MPI objects are (nominally) thread safe -- but really need to be tested.
     * collectives are (nominally) thread safe -- but really need to be stress tested
-    * Dave points out that we should run an MTT with `--enable-mpi-thread-multiple1 and setenv `OMPI_MPI_THREAD_LEVEL` to effect MPI_THREAD_MULTIPLE.  Cisco and LANL will do this in MTT.
+    * Dave points out that we should run an MTT with `--enable-mpi-thread-multiple` and setenv `OMPI_MPI_THREAD_LEVEL` to effect MPI_THREAD_MULTIPLE.  Cisco and LANL will do this in MTT.
     * There are only a handful of THREAD_MULTIPLE tests in our repo.  Mellanox will investigate if they can share more.
   * George thinks that his pending MPI_TEST/WAIT fixes will go a long way to fixing THREAD_MULTIPLE performance problems.  Will need to re-evaluate THREAD_MULTIPLE performance once these have been applied to see where we are.
 
