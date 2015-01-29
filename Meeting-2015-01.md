@@ -195,8 +195,13 @@ from OMPIO and other locations
 * Ralph/Nathan: MTL overhead reduction
   * ...more...
 
-* Jeff: MPI extensions: MPIX_ prefix, or OMPI_ prefix?
+* Jeff: MPI extensions (and not-yet-published MPI symbols): MPIX_ prefix, or OMPI_ prefix?
   * Just a discussion between Jeff and George.
+  * Resolved to have a "rule of thumb" about naming symbols in mpi-ext:
+    * If the symbol is never intended to be something outside of OMPI (e.g., OMPI_Paffinity_str), give it an "OMPI_" prefix.
+    * If the symbol is intended to be standardized -- i.e., other MPI implementations may pick it up (e.g., ULFM functionality), give it an "MPIX_" prefix.
+    * If the symbol has passed at least one vote at the MPI Forum (and subjectively passed it "easily"), i.e., the symbol looks like it's going to get into an official MPI standard but just hasn't done so yet, give it an "MPI_" prefix.
+    * Jeff added ompi/mpiext/README.txt file with this rule of thumb.
 
 
 Presentation Material
