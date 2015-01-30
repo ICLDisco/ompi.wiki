@@ -233,7 +233,6 @@ is a bit higher abstraction and PSM and MXM and whatnot.
 * All: Progress on thread-multiple support
   * Refresher on current status:
     * Must configure with `--enable-mpi-thread-multiple`
-    * Someone was going to remove the `--with-threads` option -- that hasn't happened yet?  We all still agree -- this option is now useless, because we require POSIX threads.  No need for Sun thread support any more.
     * there is a question as to whether the openib BTL is thread safe or not -- no one seems to know.
     * usnic BTL is (probably) not thread safe yet
     * all other MPI objects are (nominally) thread safe -- but really need to be tested.
