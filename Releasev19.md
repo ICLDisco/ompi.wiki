@@ -4,19 +4,23 @@ Notes for the v1.9
 Timeline
 -----
 
-* Late January (1/29/15) master branched to 1.9.0
-* Mid-April (4/20/15) 1.9.0 feature complete
+* March (3/1/15) master branched to 1.9.0
+* Mid-May (5/15/15) 1.9.0 feature complete
 * July (7/13/15) release of 1.9.0 
 
-Must Have Features
+Must Have Features for 1.9.0
 -----
 
-* Thread safety (MPI_THREAD_MULTIPLE) support for important BTLs (TCP, SM, VADER?, OPENIB)
-* Support for thread-based asynchronous progress for BTLs (DONE?)
-* Switch to using OMPI I/O as default (DONE)
-* Switch to vader as default for shared memory BTL (DONE)
-* PMIx features
- - Josh says this may be worse than what's in 1.8 (pmix_native).  May be gating issue for branch?
+* Thread safety (MPI_THREAD_MULTIPLE) support 
+  - need to verify that verbs BTL is thread safe
+  - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
+  - need to document what is not thread safe
+* relevant [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+  - Ticket 349 (MPI_Aint_add) - 1.8.X candidate
+  - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.8.X candidate, maybe
+  - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
+  - Ticket 404 (MPI_Aint_diff) - 1.8.X candidate
+  - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for ompi thread models)
 * relevant [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
   - 437,434,435 - active target sync for shared memory  - need to check that ompi is okay with this one?
@@ -24,13 +28,66 @@ Must Have Features
   - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
   - 424 - check fortran9X/F08 interface for MPI_IMPROBE
   - 415, 345, 388,3 90 more fortran interface stuff
-* relevant [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - Ticket 349 (MPI_Aint_add) - 1.8.4 candidate
-  - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.8.4 candidate, maybe
-  - Ticket 273 (non blocking coll I/O, non trivial).  Edgar says they have this functioning but it requires changes to libnbc.
-  - Ticket 404 (MPI_Aint_diff) - 1.8.4 candidate
-  - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for ompi thread models)
-* ROMIO refresh - talked with Rob Latham about this.  He recommends going to ROMIO in MPICH 3.2.
+* PMIX - need at minimum that there be no slow down in job launch time wrt the 1.8 release
+  - Josh says this may be worse than what's in 1.8 (pmix_native). 
+* ROMIO refresh - need to be using a released ROMIO package
+
+Must Have Features for post 1.9.0
+-----
+
+* Scalable startup work (smarter add_proc in the OB1 PML), needs more work
+   - Sparse groups
+   - additional pmix features
+* Support for thread-based asynchronous progress for BTLs 
+* Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
+  auto-tune type of mechanism.
+
+Desired Have Features for 1.9 (vendor specific)
+----
+
+* Rationalized configuration for Cray XE/XC
+* Scaling features, maintainability work for Cray XC/XE
+* usNIC stuff: libusd, .. etc.
+* simplified verbs BTL for iWarp?
+* ---whatever else others add here...
+
+
+Nice to Have Features
+-----
+
+* cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
+* libfabric support (Intel MTL, Cisco BTL) (DONE)
+* Memkind support both for MPI_Alloc_mem and Open MPI internal
+* one-sided extensions to MTLs
+* better tuning for collectives (coll tuned?)
+* switch to ScoreP 
+* MPI 4 features
+  - endpoints proposal
+  - ULFM
+  - MPI T extensions
+
+Features that are already in master
+-----
+
+* Switch to using OMPI I/O as default (DONE)
+* Switch to vader as default for shared memory BTL (DONE)
+
+Terminating support
+-----
+* Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC)
+* MX BTL (DONE)
+* what other BTLs do delete? Scif?
+* Clean up README (DONE?)
+* coll hierarch component (DONE)
+* coll ML disabled (DONE)
+* VampirTrace interface (DONE)
+
+Testing
+-----
+
+* What do we want to test?
+  - More threadsafety tests - non blocking collecives, etc.
+  - OMPI I/O tests, refresh from HDF group? (DONE)
 
 ABI Compatibility
 -----
@@ -40,42 +97,6 @@ Proposed change to Open MPI's ABI compatibility story for the 1.9/2.0 release st
 - provide the same ABI compatibility guarantees throughout an even series
 
 Motivation for changing the ABI story is the fact that few production sites make use of the odd releases, and its difficult, especially early in the odd release cycle, to maintain ABI compatibility.
-
-Must Have Architecture Specific Features
------
-
-* Rationalized configuration for Cray XE/XC
-* Scaling features, maintainability work for Cray XC/XE
-* usNIC stuff: libusd, .. etc.
-* ---whatever else others add here...
-
-Nice to Have Features
------
-
-* cleanup of command line arguments for ompi commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* libfabric support (Intel MTL, Cisco BTL) (DONE)
-* one-sided extensions to MTLs
-* better tuning for collectives (coll tuned?)
-* MPI 4 features
-  - endpoints proposal
-  - ULFM
-  - MPI T extensions
-
-
-Terminating support
------
-* Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC)
-* MX
-  - what other BTLs do delete?
-* Clean up README (DONE?)
-* Other code cleanup, e.g. coll hierarch component, should coll ML be disabled?
-
-Testing
------
-
-* What do we want to test?
-  - More threadsafety tests
-  - OMPI I/O tests, refresh from HDF group? (DONE)
 
 
 Stale code check - Opal
