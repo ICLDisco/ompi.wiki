@@ -64,6 +64,7 @@ Nice-to-have Features
 * Memkind support both for MPI_Alloc_mem and Open MPI internal
 * Better tuning for collectives (coll tuned?)
 * Switch from VampirTrace to ScoreP 
+* Nathan's BTL 3.0 changes
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
   - ULFM
