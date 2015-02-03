@@ -16,13 +16,13 @@ Must-have Features for 1.9.0
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
   - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements)
-* at least some [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+* At least some [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - Ticket 349 (MPI_Aint_add) - 1.9.X candidate
   - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.9.X candidate, maybe
   - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
   - Ticket 404 (MPI_Aint_diff) - 1.9.X candidate
   - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models)
-* at least some [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+* At least some [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
   - 437,434,435 - active target sync for shared memory  - need to check that OMPI is okay with this one?
   - 428 - non-profile-able mpi routines
