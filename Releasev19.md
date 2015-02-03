@@ -15,7 +15,8 @@ Must Have Features for 1.9.0
   - need to verify that verbs BTL is thread safe
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
-* relevant [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+* relevant [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2) 
+  - Assuming 3.1 passes at the March 2015 MPI-Forum
   - Ticket 349 (MPI_Aint_add) - 1.8.X candidate
   - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.8.X candidate, maybe
   - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
