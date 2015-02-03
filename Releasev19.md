@@ -47,7 +47,8 @@ Desired Have Features for 1.9 (vendor specific)
 
 * Rationalized configuration for Cray XE/XC
 * Scaling features, maintainability work for Cray XC/XE
-* usNIC stuff: libusd, .. etc.
+* usNIC stuff
+  * conversion to libfabric (DONE)
 * simplified verbs BTL for iWarp?
 * ---whatever else others add here...
 
