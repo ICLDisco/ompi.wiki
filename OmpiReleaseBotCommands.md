@@ -13,6 +13,21 @@ As a workaround, we have a bot monitoring the issues and pull requests on the om
 Commands that the bot recognizes
 ================================
 
+## Example
+
+For example, if you file a PR with the following initial text:
+
+```
+This PR fixes problem XYZ.
+
+bot:milestone:v1.8.5
+bot:label:bug
+bot:label:enhancement
+bot:assign: @jsquyres
+```
+
+Then the OMPIBot will set the `v1.8.5` milestone, put the labels `bug` and `enhancement` on it, and assign it to user `jsquyres`.
+
 ## Short version
 
 Here's the tokens that OMPIBot recognizes:
