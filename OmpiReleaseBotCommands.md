@@ -15,7 +15,7 @@ Commands that the bot recognizes
 
 ## Example
 
-For example, if you file a PR with the following initial text:
+For example, if you file a pull request (PR) with the following initial text:
 
 ```
 This PR fixes problem XYZ.
