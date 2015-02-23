@@ -44,7 +44,7 @@ Must-have Features for the 1.9.x Series
 * TCP latency went up.  What happened?
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
-   - Additional PMIx features
+   - Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394))
 * Support for thread-based asynchronous progress for BTLs 
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
   auto-tune type of mechanism.
