@@ -12,6 +12,7 @@ The smoke-testing contains packs of tests:
 * oshmem - run oshmem tests (default: on)
 * vader - run vader tests (default: on)
 * known_issues - run tests for known issues (default: off)
+* cov - run coverity tests and generate html report
 * all - do all of the above (default: off)
 
 In order to select specific test packs for submitted pull request - one should update PR title (check "Edit" button next to the title) with a string in the following format:
@@ -20,7 +21,7 @@ jenkins: check,help_txt,threads
 ```
 and add comment to the PR, in form:
 ```
-retest this please
+bot:retest
 ```
 
 ## How to control Jenkins testing
