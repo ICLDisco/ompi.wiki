@@ -38,6 +38,10 @@ Must-have Features for the 1.9.x Series
 
 * Remaining MPI-3.1 conformance
 * Remaining MPI-3.0 errata
+* pending PRs (Nathan's free list work)
+* ROMIO refresh to known 3.1.4 state
+* Multi-rail performance in OB1?  What happened?
+* TCP latency went up.  What happened?
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - Additional PMIx features
