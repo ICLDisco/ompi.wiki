@@ -30,7 +30,7 @@ Every newly submitted PR will be tested by Jenkins automatically, based on PR ti
 Jenkins will retest PR if it was updated with new code or new comment added with a string:
 
 ``` shell
-retest this please
+bot:retest
 ```
 
 Happy testing!
