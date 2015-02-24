@@ -64,7 +64,6 @@ Nice-to-have Features
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
 * libfabric support (Intel MTL, Cisco BTL, others)
 * Memkind support both for MPI_Alloc_mem and Open MPI internal
-* Better tuning for collectives (coll tuned?)
 * Switch from VampirTrace to ScoreP 
 * <del> Nathan's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
