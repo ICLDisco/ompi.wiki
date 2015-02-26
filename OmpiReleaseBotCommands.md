@@ -45,9 +45,9 @@ Then the OMPIBot will set the `v1.8.5` milestone, put the labels `bug` and `enha
 Here's the tokens that OMPIBot recognizes:
 
 * `bot:label:LABEL` assigns the label "LABEL" to the issue
-   * `:+1:` is a synonym for "label:reviewed"
+   * `:+1:` is a synonym for `bot:label:reviewed`
 * `bot:nolabel:LABEL` unassigns the label "LABEL" from the issue
-   * `:-1:` is a synonym for "nolabel:reviewed"
+   * `:-1:` is a synonym for `bot:nolabel:reviewed`
 * `bot:milestone:MILESTONE` assigns the milestone "MILESTONE" to the issue
 * `bot:nomilestone:` unassigns the currently-assigned milestone from the issue
 * `bot:assign:USER` assigns the user USER to the issue.
