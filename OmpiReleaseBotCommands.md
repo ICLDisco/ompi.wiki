@@ -10,6 +10,18 @@ Specifically, most developers do not have push/write access to the `ompi-release
 
 As a workaround, we have a bot monitoring the issues and pull requests on the ompi-release repo.  Any Github user who is a member of the Open MPI Github organization can issue commands in any issue/pull request that will set/unset labels, milestones, and assignees.
 
+One-time setup
+==============
+
+As a security measure, the bot will only allow commands from users in the Open MPI Github organization.
+
+Github defaults to making your membership in the Open MPI organization private; you must change it to public (so that the bot can query to see if you're a member of the organization).  
+
+1. Go to this page: https://github.com/orgs/open-mpi/people
+2. Find yourself on that page and change your Membership from "Private" to "Public".
+
+Once you do this, the bot will recognize you as a member of the organization, and will allow you to issue any of the commands below.
+
 Commands that the bot recognizes
 ================================
 
