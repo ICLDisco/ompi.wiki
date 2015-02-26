@@ -46,7 +46,7 @@ Here's the tokens that OMPIBot recognizes:
 
 * `bot:label:LABEL` assigns the label "LABEL" to the issue
    * `:+1:` is a synonym for `bot:label:reviewed`
-* `bot:nolabel:LABEL` unassigns the label "LABEL" from the issue
+* `bot:nolabel:LABEL` removes the label "LABEL" from the issue
    * `:-1:` is a synonym for `bot:nolabel:reviewed`
 * `bot:milestone:MILESTONE` assigns the milestone "MILESTONE" to the issue
 * `bot:nomilestone:` unassigns the currently-assigned milestone from the issue
