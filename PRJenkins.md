@@ -1,28 +1,40 @@
 ## Testing pull request with Jenkins
 
-Every Pull Request submitted to the ompi or ompi-release repositories is monitored by Jenkins server which will start smoke-testing for it.
+Every Pull Request submitted to the ompi or ompi-release repositories is monitored by Mellanox Jenkins server which will start smoke-testing for it.
+
+The test script can be found in the following repository: https://github.com/mellanox-hpc/jenkins_scripts with name: https://github.com/mellanox-hpc/jenkins_scripts/blob/master/ompi/ompi_jenkins.sh
 
 The smoke-testing contains packs of tests: 
 * build - run autogen/configure/make sequence (default: on)
 * examples - build and run examples from ompi source tree (default: on)
-* threads - build ompi with threads support and run thread tests (default: off)
-* src_rpm - create ompi.src.rpm (default: off)
-* check - run "make check" after build (default: off)
+* threads - build ompi with threads support and run thread tests (default: on)
+* src_rpm - create ompi.src.rpm (default: on)
+* check - run "make check" after build (default: on)
 * help_txt - run contrib/check-help-strings.pl and test help files (default: off)
 * oshmem - run oshmem tests (default: on)
 * vader - run vader tests (default: on)
 * known_issues - run tests for known issues (default: off)
-* cov - run coverity tests and generate html report
+* cov - run coverity tests and generate html report (default: on)
 * all - do all of the above (default: off)
 
 In order to select specific test packs for submitted pull request - one should update PR title (check "Edit" button next to the title) with a string in the following format:
 ``` shell
-jenkins: check,help_txt,threads
+jenkins: check,help_txt,threads,src_rpm
 ```
 and add comment to the PR, in form:
 ```
 bot:retest
 ```
+
+Also, it is possible to unselect specific test kits and re-run jenkins on PR.
+To unselect specific tests -  please add "no" to the test token name, i.e.
+
+``` shell
+jenkins: nosrc_rpm,nocheck
+bot: retest
+```
+## How to control Jenkins testing
+
 
 ## How to control Jenkins testing
 
