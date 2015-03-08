@@ -2,17 +2,21 @@
 
 Every Pull Request submitted to the ompi or ompi-release repositories is monitored by Mellanox Jenkins server which will start smoke-testing for it.
 
-The test script can be found in the following repository: https://github.com/mellanox-hpc/jenkins_scripts with name: https://github.com/mellanox-hpc/jenkins_scripts/blob/master/ompi/ompi_jenkins.sh
+* The test script repository is here: 
+https://github.com/mellanox-hpc/jenkins_scripts 
+
+* The test script for OMPI is here: 
+https://github.com/mellanox-hpc/jenkins_scripts/blob/master/ompi/ompi_jenkins.sh
 
 The smoke-testing contains packs of tests: 
 * build - run autogen/configure/make sequence (default: on)
 * examples - build and run examples from ompi source tree (default: on)
 * threads - build ompi with threads support and run thread tests (default: on)
-* src_rpm - create ompi.src.rpm (default: on)
-* check - run "make check" after build (default: on)
-* help_txt - run contrib/check-help-strings.pl and test help files (default: off)
-* oshmem - run oshmem tests (default: on)
-* vader - run vader tests (default: on)
+* src_rpm - create ompi.src.rpm (default: on) - (run make distclean, make distcheck, create src.rpm)
+* check - runs "make check" after build (default: on)
+* help_txt - runs contrib/check-help-strings.pl and test help files (default: off)
+* oshmem - runs oshmem tests (default: on)
+* vader - runs vader tests (default: on)
 * known_issues - run tests for known issues (default: off)
 * cov - run coverity tests and generate html report (default: on)
 * all - do all of the above (default: off)
@@ -33,10 +37,27 @@ To unselect specific tests -  please add "no" to the test token name, i.e.
 jenkins: nosrc_rpm,nocheck
 bot: retest
 ```
-## How to control Jenkins testing
+## Viewing Jenkins tests result online
+
+* The Jenkins test results for Pull requests for v1.8 branch can be found here:
+
+http://bgate.mellanox.com/jenkins/job/gh-mellanox-v1.8-PR/
+
+* The Jenkins test results for Pull requests for master branch can be found here:
+
+http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/
 
 
-## How to control Jenkins testing
+* The jenkins test results for Merge commits to the master branch can be found here:
+
+http://bgate.mellanox.com/jenkins/job/gh-ompi-master-merge/
+
+* When viewing results online, you can browse for every job:
+** coverity report
+** check job console for error details
+** access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
+
+## How to restart Jenkins testing
 
 Every newly submitted PR will be tested by Jenkins automatically, based on PR title jenkins directives (if no present - default tests packs will be used).
 
