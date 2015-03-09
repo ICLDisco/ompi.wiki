@@ -1,6 +1,6 @@
 ## Testing OMPI with Jenkins
 
-Every Pull Request submitted to the ompi or ompi-release repositories is monitored by the Mellanox Jenkins server which will start a smoke-test.
+Every **P**ull **R**equest (PR) submitted to the ompi or ompi-release repositories is monitored by the Mellanox Jenkins server which will start a smoke-test.
 
 * The smoke-test script repository is located here: 
 
