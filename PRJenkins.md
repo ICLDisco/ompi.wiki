@@ -44,7 +44,7 @@ jenkins: nosrc_rpm,nocheck
 bot: retest
 ```
 
->> Please note - only last PR comments is consulted by Jenkins script for user-selected action.
+>> Please note - only last comment in PR is consulted by Jenkins script for user-selected action.
 
 
 ## Viewing Jenkins tests result online
@@ -62,9 +62,9 @@ http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/
 
 http://bgate.mellanox.com/jenkins/job/gh-ompi-master-merge/
 
-* When viewing results online, you can browse for every job:
+* When viewing results online, you can access following byproducts for every job:
 
- * Coverity report (code static analysis, also reported in PR comment with number of errors)
+ * Coverity report (code static analysis, reports number of detected error events in PR comment)
  * Check job console for error details
  * Access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
  * Workspace for master PRs - http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/ws/
