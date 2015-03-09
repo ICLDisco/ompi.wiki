@@ -2,10 +2,12 @@
 
 Every Pull Request submitted to the ompi or ompi-release repositories is monitored by the Mellanox Jenkins server which will start a smoke-test.
 
-* The test script repository is located here: 
+* The smoke-test script repository is located here: 
+
 https://github.com/mellanox-hpc/jenkins_scripts 
 
-* The test script for OMPI is located here: 
+* The smoke-test script for OMPI is located here: 
+
 https://github.com/mellanox-hpc/jenkins_scripts/blob/master/ompi/ompi_jenkins.sh
 
 The smoke-test consists of tests organized by topics:
