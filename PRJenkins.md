@@ -8,7 +8,7 @@ https://github.com/mellanox-hpc/jenkins_scripts
 
 * The smoke-test script for OMPI is located here: 
 
-https://github.com/mellanox-hpc/jenkins_scripts/blob/master/ompi/ompi_jenkins.sh
+https://github.com/mellanox-hpc/jenkins_scripts/blob/master/jenkins/ompi/ompi_jenkins.sh
 
 The smoke-test consists of tests organized by topics:
 * build - runs autogen/configure/make sequence (default: on)
