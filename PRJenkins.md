@@ -75,5 +75,12 @@ Also, one can re-trigger Jenkins manually with the following PR comment:
 bot:retest
 ```
 
+## TODO
+
+* Run valgrind with OMPI and track failures
+* Run smoke tests with different compilers (now gcc, add intel, pgi)
+* Add tests for PMI (srun) based execution (now using orte)
+* Add extreme feedback device: http://www.jensjaeger.com/2010/04/extreme-feedback-device-the-batman-lamp/
+
 Happy testing!
  
