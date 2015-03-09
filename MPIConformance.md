@@ -2,11 +2,6 @@
 MPI Conformance
 =====
 
-MPI 2.2
------
-
-Open MPI is MPI-2.2 conformant as of v1.7.3.
-
 MPI 3.0
 -----
 
@@ -72,3 +67,8 @@ Completed:
 | [317](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/317) |  N/A     | correct error related to MPI_REQUEST_FREE                       | N/A     |       |
 | [321](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/321) |  N/A     | MPI_WAIT/TEST language unclear about non-pt2pt requests         | N/A     |       |
 | [322](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/322) |  N/A     | Attribute copy functions: FLAG values in Fortran                | Completed |       |
+
+MPI 2.2
+-----
+
+Open MPI is MPI-2.2 conformant as of v1.7.3.
