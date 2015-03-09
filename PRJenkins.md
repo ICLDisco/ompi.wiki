@@ -86,5 +86,7 @@ bot:retest
 * Add tests for PMI (srun) based execution (now using orte)
 * Add extreme feedback device: http://www.jensjaeger.com/2010/04/extreme-feedback-device-the-batman-lamp/
 
+![batman](http://www.jensjaeger.com/dateien/2010/04/batman_sign.jpg)
+
 Happy testing!
  
