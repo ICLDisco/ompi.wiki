@@ -43,6 +43,10 @@ To unselect specific tests -  please add "no" to the test token name, i.e.
 jenkins: nosrc_rpm,nocheck
 bot: retest
 ```
+
+>> Please note - only last PR comments is consulted by Jenkins script for user-selected action.
+
+
 ## Viewing Jenkins tests result online
 
 * The Jenkins test results for Pull requests for v1.8 branch can be found here:
@@ -63,7 +67,7 @@ http://bgate.mellanox.com/jenkins/job/gh-ompi-master-merge/
 ** check job console for error details
 ** access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
 
-## How to restart Jenkins testing
+## How to re-trigger Jenkins testing
 
 Every newly submitted PR will be tested by Jenkins automatically, based on PR title/comment Jenkins directives (if not present - default tests topics will be used).
 
