@@ -64,11 +64,11 @@ http://bgate.mellanox.com/jenkins/job/gh-ompi-master-merge/
 
 * When viewing results online, you can browse for every job:
 
- * coverity report (code static analysis, also reported in PR comment with number of errors)
- * check job console for error details
- * access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
-   * PR for master - http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/ws/
-   * PR for v1.8 - http://bgate.mellanox.com/jenkins/job/gh-ompi-release-v1.8-pr/ws/
+ * Coverity report (code static analysis, also reported in PR comment with number of errors)
+ * Check job console for error details
+ * Access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
+ * Workspace for master PRs - http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/ws/
+ * Workspace for v1.8 PRs - http://bgate.mellanox.com/jenkins/job/gh-ompi-release-v1.8-pr/ws/
 
 ## How to re-trigger Jenkins testing
 
