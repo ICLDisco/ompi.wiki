@@ -64,7 +64,11 @@ http://bgate.mellanox.com/jenkins/job/gh-ompi-master-merge/
 
 * When viewing results online, you can access following byproducts for every job:
 
- * Coverity report (code static analysis, reports number of detected error events in PR comment)
+ * Coverity report (code static analysis, reports number of detected error events per component in PR comment)
+
+>> Hint: to suppress false positives coverity errors - use code annotations as described here:
+>> https://doclazy.wordpress.com/2011/07/14/coverity-suppressing-false-positives-with-cod/
+
  * Check job console for error details
  * Access job workspace and extract files from the build area (src.rpm, tarball, config.log,...)
  * Workspace for master PRs - http://bgate.mellanox.com/jenkins/job/gh-ompi-master-pr/ws/
