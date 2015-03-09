@@ -11,17 +11,17 @@ https://github.com/mellanox-hpc/jenkins_scripts
 https://github.com/mellanox-hpc/jenkins_scripts/blob/master/jenkins/ompi/ompi_jenkins.sh
 
 The smoke-test consists of tests organized by topics:
-* build - runs autogen/configure/make sequence (default: on)
-* examples - builds and run examples from ompi source tree (default: on)
-* threads - builds ompi with threads support and run thread tests (default: on)
-* src_rpm - create ompi.src.rpm (default: on) - (run make distclean, make distcheck, create src.rpm)
-* check - runs "make check" after build (default: on)
-* help_txt - runs contrib/check-help-strings.pl and test help files (default: off)
-* oshmem - runs oshmem tests (default: on)
-* vader - runs vader tests (default: on)
-* known_issues - run tests for known issues (default: off)
-* cov - runs coverity tests and generate html report (default: on)
-* all - all of the above (default: off)
+* **build** - runs autogen/configure/make sequence (default: on)
+* **examples** - builds and run examples from ompi source tree (default: on)
+* **threads** - builds ompi with threads support and run thread tests (default: on)
+* **src_rpm** - create ompi.src.rpm (default: on) - (run make distclean, make distcheck, create src.rpm)
+* **check** - runs "make check" after build (default: on)
+* **help_txt** - runs contrib/check-help-strings.pl and test help files (default: off)
+* **oshmem** - runs oshmem tests (default: on)
+* **vader** - runs vader tests (default: on)
+* **known_issues** - run tests for known issues (default: off)
+* **cov** - runs coverity tests and generate html report (default: on)
+* **all** - all of the above (default: off)
 
 In order to select specific test topic for submitted pull request - one can:
 
