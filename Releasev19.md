@@ -5,6 +5,7 @@ Estimated timeline
 -----
 
 * gated by pmix work (perhaps May '15) master branched to 1.9.0
+* in a nut shell - end of March '15 for correctness, end of April '15 for performance, end of May '15 for branch.
 
 Must-have Features for 1.9.0
 -----
