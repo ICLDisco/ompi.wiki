@@ -14,6 +14,7 @@ Using Git and Github
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 * [[How to test pull request with Jenkins|PRJenkins]]
+* [[How to use "bot:" commands in issues and pull requests|OmpiReleaseBotCommands]]
 
 Development Documents
 =====================

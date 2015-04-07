@@ -4,9 +4,8 @@ Notes for the v1.9 series
 Estimated timeline
 -----
 
-* March (3/1/15) master branched to 1.9.0
-* Mid-May (5/15/15) 1.9.0 feature complete
-* July (7/13/15) release of 1.9.0 
+* gated by pmix work (perhaps May '15) master branched to 1.9.0
+* in a nut shell - end of March '15 for correctness, end of April '15 for performance, end of May '15 for branch.
 
 Must-have Features for 1.9.0
 -----
@@ -29,8 +28,7 @@ Must-have Features for 1.9.0
   - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
   - 424 - check fortran9X/F08 interface for MPI_IMPROBE
   - 415, 345, 388,3 90 more fortran interface stuff
-* PMIX - need at minimum that there be no slow down in job launch time wrt the 1.8 release
-  - Josh says this may be worse than what's in 1.8 (pmix_native). 
+* Coverity cleanup? 
 * ROMIO refresh - need to be using a released ROMIO package
 
 Must-have Features for the 1.9.x Series
@@ -38,9 +36,13 @@ Must-have Features for the 1.9.x Series
 
 * Remaining MPI-3.1 conformance
 * Remaining MPI-3.0 errata
+* pending PRs (Nathan's free list work)
+* Multi-rail performance in OB1?  What happened?
+* TCP latency went up.  What happened?
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
-   - Additional PMIx features
+   - Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394))
+   - sounds like pmix standalone server work is gating for 1.9.0
 * Support for thread-based asynchronous progress for BTLs 
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
   auto-tune type of mechanism.
@@ -48,10 +50,10 @@ Must-have Features for the 1.9.x Series
 Desirable-to-have Features for 1.9 (vendor specific)
 ----
 
-* Rationalized configuration for Cray XE/XC
+* <del>Rationalized configuration for Cray XE/XC (DONE)</del>
 * Scaling features, maintainability work for Cray XC/XE
 * usNIC stuff
-  * conversion to libfabric (DONE)
+  * <del>conversion to libfabric (DONE)</del>
 * simplified verbs BTL for iWarp?
 * ---whatever else others add here...
 
@@ -60,11 +62,10 @@ Nice-to-have Features
 -----
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* libfabric support (Intel MTL, Cisco BTL) (DONE)
-* Memkind support both for MPI_Alloc_mem and Open MPI internal
-* Better tuning for collectives (coll tuned?)
+* libfabric support (Intel MTL, Cisco BTL, others)
+* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel?)
 * Switch from VampirTrace to ScoreP 
-* Nathan's BTL 3.0 changes
+* <del> Nathan's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
   - ULFM
@@ -73,12 +74,12 @@ Nice-to-have Features
 Features that are already in master
 -----
 
-* Switch to using OMPI I/O as default (DONE)
-* Switch to vader as default for shared memory BTL (DONE)
+* Switch to using OMPI I/O as default
+* Switch to vader as default for shared memory BTL
 
 Terminating support
 -----
-* Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC)
+* <del>Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC) </del>
 * MX BTL (DONE)
 * What other BTLs do delete? SCIF?
 * Clean up README (DONE?)

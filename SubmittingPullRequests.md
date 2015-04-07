@@ -11,6 +11,8 @@ Submitting a Pull Request
 
 Pull Requests for the Open MPI release branches are filed via developer's personal Github repositories, and end up in the [`ompi-release` repository Pull Requests listing](https://github.com/open-mpi/ompi-release/pulls).
 
+**REMEMBER** Open MPI developers do not have write access into the `ompi-release` repo.  Therefore, you can only set labels and milestones [by insertting bot commands in pull requests](OmpiReleaseBotCommands).
+
 Generally, an Open MPI developer writes new code and pushes it to the `master` branch on the main `ompi` repo.  To get that code into a release branch, the developer must submit a Pull Request to get it pulled to the appropriate release branch.
 
 -----
