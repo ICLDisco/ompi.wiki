@@ -87,6 +87,7 @@ Terminating support
 * <del>Delete coll hierarch component</del>
 * <del>coll ML disabled</del>
 * <del>Delete VampirTrace interface</del>
+* mpif77/mpif90 (deprecating, add a warning that these are going away)
 
 Testing
 -----
