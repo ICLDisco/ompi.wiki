@@ -71,6 +71,7 @@ Nice-to-have Features
   - ULFM
   - MPI T extensions
 * Add MPI 3 features to Java bindings
+* Score-P integration (waiting for update from Dresden)
 
 Features that are already in master
 -----
@@ -81,12 +82,12 @@ Features that are already in master
 Terminating support
 -----
 * <del>Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC) </del>
-* MX BTL (DONE)
+* <del>MX BTL </del>
 * What other BTLs do delete? SCIF?
 * Clean up README (DONE?)
-* Delete coll hierarch component (DONE)
-* coll ML disabled (DONE)
-* Delete VampirTrace interface (DONE)
+* <del>Delete coll hierarch component</del>
+* <del>coll ML disabled</del>
+* <del>Delete VampirTrace interface</del>
 
 Testing
 -----
