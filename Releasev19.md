@@ -43,7 +43,7 @@ Must-have Features for the 1.9.x Series
    - Sparse groups
    - Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394))
    - sounds like pmix standalone server work is gating for 1.9.0
-* Support for thread-based asynchronous progress for BTLs 
+* Support for thread-based asynchronous progress for BTLs (anyone working on this now?)
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
   auto-tune type of mechanism.
 
@@ -51,7 +51,7 @@ Desirable-to-have Features for 1.9 (vendor specific)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
-* Scaling features, maintainability work for Cray XC/XE
+* switch to using libfabric MTL on Cray XC
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * simplified verbs BTL for iWarp?
@@ -63,8 +63,7 @@ Nice-to-have Features
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
 * libfabric support (Intel MTL, Cisco BTL, others)
-* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel?)
-* Switch from VampirTrace to ScoreP 
+* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind)
 * <del> Nathan's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
