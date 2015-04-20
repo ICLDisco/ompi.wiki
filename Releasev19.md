@@ -41,11 +41,12 @@ Must-have Features for the 1.9.x Series
 * TCP latency went up.  What happened?
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
-   - Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394))
+   - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
    - sounds like pmix standalone server work is gating for 1.9.0
 * Support for thread-based asynchronous progress for BTLs (anyone working on this now?)
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
   auto-tune type of mechanism.
+* Score-P integration (waiting for update from Dresden, could use in 2 to 4 weeks from 4/20/15)
 
 Desirable-to-have Features for 1.9 (vendor specific)
 ----
@@ -70,7 +71,6 @@ Nice-to-have Features
   - ULFM
   - MPI T extensions
 * Add MPI 3 features to Java bindings
-* Score-P integration (waiting for update from Dresden)
 
 Features that are already in master
 -----
