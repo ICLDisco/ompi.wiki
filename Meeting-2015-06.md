@@ -18,12 +18,15 @@ Attendees
 
 Local attendees:
 * Jeff Squyres - Cisco
+* Ralph Castain - Intel
 * ...please add your name if you plan to attend...
 
 Topics to discuss
 -----
 
-* ...fill in content here
+* PMIx integration and API extension for PMIx v2.0
+* "Instant On" status and planning
+
 
 
 Presentation Material
