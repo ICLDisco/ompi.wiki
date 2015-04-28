@@ -42,6 +42,7 @@ Development Documents
 Engineering / developer meetings
 ================================
 
+* [[June 22-25, 2015, San Jose, CA USA|Meeting-2015-06]]
 * [[January 27-29, 2015, Dallas, TX USA|Meeting-2015-01]]
 * [[June 24-26, 2014, Chicago, IL USA|Meeting-2014-06]]
 * [[December 12-13, 2013, Chicago, IL USA|Meeting-2013-12]]
