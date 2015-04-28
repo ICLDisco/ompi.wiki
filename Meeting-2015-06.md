@@ -26,7 +26,7 @@ Topics to discuss
 
 * PMIx integration and API extension for PMIx v2.0
 * "Instant On" status and planning
-
+* Thread multiple support status
 
 
 Presentation Material
