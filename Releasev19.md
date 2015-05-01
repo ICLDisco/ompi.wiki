@@ -29,7 +29,7 @@ Must-have Features for 1.9.0
   - 424 - check fortran9X/F08 interface for MPI_IMPROBE
   - 415, 345, 388,3 90 more fortran interface stuff
 * Coverity cleanup?
-* ROMIO refresh - need to be using a released ROMIO package
+* <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
 Must-have Features for the 1.9.x Series
 -----
