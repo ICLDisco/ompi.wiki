@@ -38,6 +38,7 @@ Development Documents
 * [[How to add an experimental MPI interface in Open MPI|MPIExtensions]]
 * [[How to test a branch before merging back into trunk of Open MPI|HowtoTesting]]
 * [[Guidelines for MCA / MPI_T parameter levels|MCAParamLevels]]
+* [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
 
 Engineering / developer meetings
 ================================
