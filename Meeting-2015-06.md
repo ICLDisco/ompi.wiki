@@ -19,6 +19,7 @@ Attendees
 Local attendees:
 * Jeff Squyres - Cisco
 * Ralph Castain - Intel
+* Nathan Hjelm - LANL
 * ...please add your name if you plan to attend...
 
 Topics to discuss
