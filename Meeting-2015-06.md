@@ -28,6 +28,7 @@ Topics to discuss
 * PMIx integration and API extension for PMIx v2.0
 * "Instant On" status and planning
 * Thread multiple support status
+* Git / github usage.  How's it going?  What's going well / not well?  What can we improve on?
 
 
 Presentation Material
