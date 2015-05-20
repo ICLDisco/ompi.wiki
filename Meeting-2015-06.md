@@ -20,7 +20,7 @@ Local attendees:
 * Jeff Squyres - Cisco
 * Ralph Castain - Intel
 * Nathan Hjelm - LANL
-* ...please add your name if you plan to attend...
+* Dave Solt - IBM
 
 Topics to discuss
 -----
