@@ -21,6 +21,7 @@ Local attendees:
 * Ralph Castain - Intel
 * Nathan Hjelm - LANL
 * Dave Solt - IBM
+* Dave Goodell - Cisco (may not be there for the whole meeting)
 
 Topics to discuss
 -----
