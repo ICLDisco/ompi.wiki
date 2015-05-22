@@ -8,7 +8,7 @@ Logistics
 
 Doodle for choosing the date: http://doodle.com/4arc4ciiby2ve222
 
- * Date: 9am Tuesday, June 22 through 3pm Thursday, June 25
+ * Date: 9am Tuesday, June 23 through 3pm Thursday, June 25
  * Location: Cisco San Jose facility (specific building TBD)
 
 Link to [January meeting wiki notes](Meeting-2015-01).
