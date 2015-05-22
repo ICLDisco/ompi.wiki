@@ -22,6 +22,7 @@ Local attendees:
 * Nathan Hjelm - LANL
 * Dave Solt - IBM
 * Dave Goodell - Cisco (may not be there for the whole meeting)
+* Howard Pritchard (LANL)
 
 Topics to discuss
 -----
