@@ -9,7 +9,11 @@ Logistics
 Doodle for choosing the date: http://doodle.com/4arc4ciiby2ve222
 
  * Date: 9am Tuesday, June 23 through 3pm Thursday, June 25
- * Location: Cisco San Jose facility (specific building TBD)
+ * Location:
+   * Cisco Building 2, 3800 Zanker Road, San Jose, California 95134
+   * Tuesday: Washington Huskies conference room
+   * Wednesday: Duke Blue Devils conference room
+   * Thursday: Washington Huskies conference rootm
 
 Link to [January meeting wiki notes](Meeting-2015-01).
 
@@ -23,6 +27,7 @@ Local attendees:
 * Dave Solt - IBM
 * Dave Goodell - Cisco (may not be there for the whole meeting)
 * Howard Pritchard (LANL)
+* ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
 -----
