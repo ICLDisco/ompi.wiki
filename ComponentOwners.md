@@ -62,7 +62,6 @@ listed by project.
 | memchecker | valgrind | HLRS? | maintenance |
 | memchecker | base | project | active |
 | dstore | hash | project | active |
-| dstore | sm | INTEL/MELLANOX | active |
 | dstore | base | project | active |
 | sec | basic | INTEL | maintenance |
 | sec | munge | INTEL | active |
