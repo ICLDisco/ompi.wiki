@@ -26,7 +26,9 @@ Local attendees:
 * Nathan Hjelm - LANL
 * Dave Solt - IBM
 * Dave Goodell - Cisco (may not be there for the whole meeting)
-* Howard Pritchard (LANL)
+* Howard Pritchard - LANL
+* Shinji Sumimoto - Fujitsu
+* George Bosilca - UTK
 * ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
