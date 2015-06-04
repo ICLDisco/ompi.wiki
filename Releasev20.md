@@ -41,7 +41,7 @@ Must-have Features for the 2.0.x Series
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
-   - sounds like pmix standalone server work is gating for 1.9.0
+   - sounds like pmix standalone server work is gating for 2.0.0
 * <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
@@ -95,16 +95,6 @@ Testing
   - More thread safety tests - non blocking collectives, etc.
   - <del> OMPI I/O tests, refresh from HDF group? (DONE) </del>
 
-<del>
-ABI Compatibility
------
-
-Open MPI's ABI compatibility story for the 1.9/2.0 release stream:
-- provide no ABI compatibility guarantees in an odd release series
-- provide the same ABI compatibility guarantees throughout an even series
-
-Motivation for changing the ABI story is the fact that few production sites make use of the odd releases, and its difficult, especially early in the odd release cycle, to maintain ABI compatibility.
-</de>
 
 Stale code check - Opal
 -----
