@@ -51,7 +51,6 @@ Desirable-to-have Features for 2.0.x (vendor specific)
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
 * switch to using libfabric MTL on Cray XC
-* Score-P integration (waiting for response from Dresden)
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * simplified verbs BTL for iWarp? 
@@ -62,6 +61,7 @@ Nice-to-have Features
 -----
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
+* Sore-P integration (waiting for response from Dresden)
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind?)
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
