@@ -10,16 +10,16 @@ Estimated timeline
 Must-have Features for 2.0.0
 -----
 
-* Thread safety (MPI_THREAD_MULTIPLE) support 
+* Thread safety (MPI_THREAD_MULTIPLE) support
   - need to verify that verbs BTL is thread safe
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
   - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements)
 * At least some [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - Ticket 349 (MPI_Aint_add) - 1.9.X candidate
-  - Ticket 369 (same_disp_info key for MPI_Win_create) - 1.9.X candidate, maybe
+  - Ticket 349 (MPI_Aint_add) - 2.0.X candidate
+  - Ticket 369 (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe
   - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
-  - Ticket 404 (MPI_Aint_diff) - 1.9.X candidate
+  - Ticket 404 (MPI_Aint_diff) - 2.0.X candidate
   - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models)
 * At least some [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
@@ -27,8 +27,8 @@ Must-have Features for 2.0.0
   - 428 - non-profile-able mpi routines
   - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
   - 424 - check fortran9X/F08 interface for MPI_IMPROBE
-  - 415, 345, 388,3 90 more fortran interface stuff
-* Coverity cleanup?
+  - 415, 345, 388, 390 more fortran interface stuff
+* Coverity cleanup (IN PROGRESS)
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
 Must-have Features for the 2.0.x Series
@@ -36,18 +36,18 @@ Must-have Features for the 2.0.x Series
 
 * Remaining MPI-3.1 conformance
 * Remaining MPI-3.0 errata
-* pending PRs (Nathan's free list work)
-* <del>Multi-rail performance in OB1?  What happened? </del>
-* <del> TCP latency went up.  What happened? </del>
+* <del> pending PRs (Nathan's free list work) (DONE) </del>
+* <del>Multi-rail performance in OB1?  What happened? WONT FIX</del>
+* <del> TCP latency went up.  What happened? WONT FIX</del>
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
    - sounds like pmix standalone server work is gating for 1.9.0
 * <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
-  auto-tune type of mechanism.
+  auto-tune type of mechanism. (otopo project)
 
-Desirable-to-have Features for 1.9 (vendor specific)
+Desirable-to-have Features for 2.0.x (vendor specific)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
@@ -55,7 +55,7 @@ Desirable-to-have Features for 1.9 (vendor specific)
 * Score-P integration (waiting for response from Dresden)
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
-* simplified verbs BTL for iWarp?
+* simplified verbs BTL for iWarp? 
 * ---whatever else others add here...
 
 
@@ -63,7 +63,7 @@ Nice-to-have Features
 -----
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.9) </del>
+* <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind?)
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
@@ -96,6 +96,7 @@ Testing
   - More thread safety tests - non blocking collectives, etc.
   - <del> OMPI I/O tests, refresh from HDF group? (DONE) </del>
 
+<del>
 ABI Compatibility
 -----
 
@@ -104,7 +105,7 @@ Open MPI's ABI compatibility story for the 1.9/2.0 release stream:
 - provide the same ABI compatibility guarantees throughout an even series
 
 Motivation for changing the ABI story is the fact that few production sites make use of the odd releases, and its difficult, especially early in the odd release cycle, to maintain ABI compatibility.
-
+</de>
 
 Stale code check - Opal
 -----
