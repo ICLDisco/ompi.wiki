@@ -5,7 +5,6 @@ Estimated timeline
 -----
 
 * June '15 master branched to 2.0.0
-* June '16 2.0.X branched to 2.1.0
 
 Must-have Features for 2.0.0
 -----
