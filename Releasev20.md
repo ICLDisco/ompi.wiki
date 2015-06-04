@@ -81,7 +81,7 @@ Terminating support
 -----
 * <del>Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC) </del>
 * <del>MX BTL </del>
-* What other BTLs do delete? SCIF?
+* What other BTLs to delete? SCIF?
 * <del> Clean up README (DONE) </del>
 * <del>Delete coll hierarch component</del>
 * <del>coll ML disabled</del>
