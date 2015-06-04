@@ -1,13 +1,13 @@
-Notes for the v1.9 series
+Notes for the v2.0 series
 =====
 
 Estimated timeline
 -----
 
-* May '15 master branched to 1.9.0
-* March '16 1.9.X branched to 2.0
+* June '15 master branched to 2.0.0
+* June '16 2.0.X branched to 2.1.0
 
-Must-have Features for 1.9.0
+Must-have Features for 2.0.0
 -----
 
 * Thread safety (MPI_THREAD_MULTIPLE) support 
@@ -31,28 +31,28 @@ Must-have Features for 1.9.0
 * Coverity cleanup?
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
-Must-have Features for the 1.9.x Series
+Must-have Features for the 2.0.x Series
 -----
 
 * Remaining MPI-3.1 conformance
 * Remaining MPI-3.0 errata
 * pending PRs (Nathan's free list work)
-* Multi-rail performance in OB1?  What happened?
-* TCP latency went up.  What happened?
+* <del>Multi-rail performance in OB1?  What happened? </del>
+* <del> TCP latency went up.  What happened? </del>
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
    - sounds like pmix standalone server work is gating for 1.9.0
-* Support for thread-based asynchronous progress for BTLs (anyone working on this now?)
-* Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of 
+* <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
+* Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism.
-* Score-P integration (waiting for update from Dresden, could use in 2 to 4 weeks from 4/20/15)
 
 Desirable-to-have Features for 1.9 (vendor specific)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
 * switch to using libfabric MTL on Cray XC
+* Score-P integration (waiting for response from Dresden)
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * simplified verbs BTL for iWarp?
@@ -63,9 +63,9 @@ Nice-to-have Features
 -----
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* libfabric support (Intel MTL, Cisco BTL, others)
-* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind)
-* <del> Nathan's BTL 3.0 changes (DONE)</del>
+* <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.9) </del>
+* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind?)
+* <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
   - ULFM
@@ -83,7 +83,7 @@ Terminating support
 * <del>Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC) </del>
 * <del>MX BTL </del>
 * What other BTLs do delete? SCIF?
-* Clean up README (DONE?)
+* <del> Clean up README (DONE) </del>
 * <del>Delete coll hierarch component</del>
 * <del>coll ML disabled</del>
 * <del>Delete VampirTrace interface</del>
@@ -94,12 +94,12 @@ Testing
 
 * What do we want to test?
   - More thread safety tests - non blocking collectives, etc.
-  - OMPI I/O tests, refresh from HDF group? (DONE)
+  - <del> OMPI I/O tests, refresh from HDF group? (DONE) </del>
 
 ABI Compatibility
 -----
 
-Proposed change to Open MPI's ABI compatibility story for the 1.9/2.0 release stream:
+Open MPI's ABI compatibility story for the 1.9/2.0 release stream:
 - provide no ABI compatibility guarantees in an odd release series
 - provide the same ABI compatibility guarantees throughout an even series
 
