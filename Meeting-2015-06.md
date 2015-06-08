@@ -29,6 +29,7 @@ Local attendees:
 * Howard Pritchard - LANL
 * Shinji Sumimoto - Fujitsu
 * George Bosilca - UTK
+* Devendar Bureddy - Mellanox
 * ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
