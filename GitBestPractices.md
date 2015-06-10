@@ -1,4 +1,4 @@
-For a nice, relatively brief overview of Git's basic usage, please see [the Pro Git book by Scott Chacon, available for free online](http://git-scm.com/book).  If you want to understand the nitty-gritty, check out [Git From the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf).
+For a nice, relatively brief overview of Git's basic usage, please see [the Pro Git book by Scott Chacon, available for free online](http://git-scm.com/book).  If you want to understand the nitty-gritty, check out [Git From the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf).  There's also a fantastic blog post at Github entitled [How to undo almost anything in Git](https://github.com/blog/2019-how-to-undo-almost-anything-with-git) -- this is required reading.
 
 Otherwise, here are a list of typical "dos" and "don'ts" for Git, some with a specific eye towards Open MPI:
 
