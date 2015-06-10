@@ -9,6 +9,7 @@ Do
 * (In general) Rebase your local work before pushing up to `ompi/master` instead of creating merge commits that say "`Merge branch 'master' of 'ssh://...'`".  Unfortunately, the default behavior of `git pull` is to merge instead of rebase, [see here for how to change that default](http://viget.com/extend/only-you-can-prevent-git-merge-commits).
 * If you think you screwed up a repository (yours or a shared one), **STOP**.
   * See this [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
+  * See the "[How to undo almost anything in Git](https://github.com/blog/2019-how-to-undo-almost-anything-with-git)" blog post at Github
   * Ask for help on devel@open-mpi.org.  Many Git operations are reversible if you don't take too many steps in the wrong direction.
 * run `git gc` on your repository periodically, it will speed up many operations and shrink the space consumed on disk by your `.git` directory
 
