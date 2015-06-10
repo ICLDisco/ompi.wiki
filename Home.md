@@ -7,6 +7,7 @@ Using Git and Github
 * [[Open MPI's Git repositories on Github|GithubRepos]]
 * [[Open MPI Git best practices|GitBestPractices]]
 * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
+* [Great blog post entitled "How to undo almost anything in Git"](https://github.com/blog/2019-how-to-undo-almost-anything-with-git)
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
 * [[How to submit a bug or enhancement|SubmittingBugs]]
 * [[How to submit a pull request (i.e., move code to a release branch)|SubmittingPullRequests]]
