@@ -32,8 +32,8 @@ listed by project.
 | installdirs | env | SNL | maintenance |
 | installdirs | config | SNL | maintenance |
 | installdirs | base | project | active |
-| hwloc | hwloc191 | INTEL | maintenance |
 | hwloc | external | CISCO | maintenance |
+| hwloc | hwloc1110 | INTEL | maintenance |
 | hwloc | base | project | maintenance |
 | reachable | netlink | INTEL | active |
 | reachable | weighted | INTEL | active |
