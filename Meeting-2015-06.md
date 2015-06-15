@@ -32,6 +32,7 @@ Local attendees:
 * Devendar Bureddy - Mellanox
 * Jithin Jose - Intel
 * Yohann Burette - Intel
+* Rolf vandeVaart - NVIDIA
 * ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
