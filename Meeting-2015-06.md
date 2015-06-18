@@ -50,7 +50,7 @@ Topics to discuss
   * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  No code czar -- anyone can still push the "merge" button.
 * ORTE process name change - replace jobid with namespace
 * MPI 3.1 - are we ready?
-
+* Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 
 Presentation Material
 -----
