@@ -21,20 +21,20 @@ Attendees
 -----
 
 Local attendees:
-1. Jeff Squyres - Cisco
-1. Ralph Castain - Intel
-1. Nathan Hjelm - LANL
-1. Dave Solt - IBM
-1. Dave Goodell - Cisco (may not be there for the whole meeting)
-1. Howard Pritchard - LANL
-1. Shinji Sumimoto - Fujitsu
-1. George Bosilca - UTK
-1. Devendar Bureddy - Mellanox
-1. Jithin Jose - Intel
-1. Yohann Burette - Intel
-1. Rolf vandeVaart - NVIDIA
-1. Andrew Friedley - Intel
-1. ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
+ 1. Jeff Squyres - Cisco
+ 1. Ralph Castain - Intel
+ 1. Nathan Hjelm - LANL
+ 1. Dave Solt - IBM
+ 1. Dave Goodell - Cisco (may not be there for the whole meeting)
+ 1. Howard Pritchard - LANL
+ 1. Shinji Sumimoto - Fujitsu
+ 1. George Bosilca - UTK
+ 1. Devendar Bureddy - Mellanox
+ 1. Jithin Jose - Intel
+ 1. Yohann Burette - Intel
+ 1. Rolf vandeVaart - NVIDIA
+ 1. Andrew Friedley - Intel
+ 1. ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
 -----
