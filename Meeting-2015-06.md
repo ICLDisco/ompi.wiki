@@ -10,10 +10,10 @@ Doodle for choosing the date: http://doodle.com/4arc4ciiby2ve222
 
  * Date: 9am Tuesday, June 23 through 3pm Thursday, June 25
  * Location:
-   * Cisco Building 2, 3800 Zanker Road, San Jose, California 95134
-   * Tuesday: Washington Huskies conference room
-   * Wednesday: Duke Blue Devils conference room
-   * Thursday: Washington Huskies conference rootm
+   * Cisco Building 1, 3850 Zanker Road, San Jose, California 95134
+   * Tuesday: Mt. Everest conference room
+   * Wednesday: Mt. Everest conference room
+   * Thursday: Mt. Aetna conference room
 
 Link to [January meeting wiki notes](Meeting-2015-01).
 
