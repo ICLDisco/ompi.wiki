@@ -56,8 +56,8 @@ Topics to discuss
 * MPI 3.1 - are we ready?
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Version number scheme / roadmap announcement to users
-  * (Jeff's slides as pptx)[Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pptx)
-  * (Jeff's slides as PDF)[Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pdf]
+  * [Jeff's slides as pptx](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pptx)
+  * [Jeff's slides as PDF](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pdf)
 * Coverity update
 * Plan for v1.10.x
 * Plan for v2.x
