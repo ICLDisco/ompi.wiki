@@ -52,7 +52,6 @@ Topics to discuss
 * Plan for v2.x
 * revisit mtl one-sided support
 * Fujitsu Development Status and Some Topics towards Next MPI development
-* Re-introducing Microsoft Windows support (http://herbsutter.com/2012/05/03/reader-qa-what-about-vc-and-c99/)
 
 Results
 -----
@@ -85,6 +84,9 @@ Results
   * We will look at the possibility of pulling all outstanding master PR's into an integrated tarball and running it thru MTT on a nightly basis
 * coll ml discussion - get rid of this completely?  
   * Ralph has contacted ORNL - they are in the process of fixing it and would like it to stay
+* Re-introducing Microsoft Windows support (http://herbsutter.com/2012/05/03/reader-qa-what-about-vc-and-c99/)
+  * IBM to look at what would be required
+  * Requested that IBM provide a Jenkins-like tester so we can know when we break it
 
 Presentation Material
 -----
