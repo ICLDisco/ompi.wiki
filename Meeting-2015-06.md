@@ -55,15 +55,20 @@ Topics to discuss
 * ORTE process name change - replace jobid with namespace
 * MPI 3.1 - are we ready?
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
-* Version number scheme / roadmap announcement to users
-  * [Jeff's slides as pptx](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pptx)
-  * [Jeff's slides as PDF](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pdf)
 * Coverity update
 * Plan for v1.10.x
 * Plan for v2.x
 * Open MPI legacy code: can we chop off support for some older systems?
   * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
 * coll ml discussion - get rid of this completely?  
+
+Results
+-----
+* Version number scheme / roadmap announcement to users
+  * [Jeff's slides as pptx](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pptx)
+  * [Jeff's slides as PDF](Meeting-2015-06-attachments/ompi-new-version-numbers-for-end-users.pdf)
+  * Endless discussion - slides cleaned up. Major decisions were to revise definition of backward compatibility to be "binary compatible + CLI + MCA params"
+  * v1.10.0 will not meet this definition relative to v1.8 series
 
 Presentation Material
 -----
