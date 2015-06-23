@@ -56,8 +56,6 @@ Topics to discuss
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
-* Open MPI legacy code: can we chop off support for some older systems?
-  * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
 * coll ml discussion - get rid of this completely?  
 * revisit mtl one-sided support
 
@@ -76,6 +74,9 @@ Results
   * Jeff is blocker - Fortran changes
   * Edgar - need to know plans for non-blocking IO
   * Nathan - looking at MPICH Generalized request code to see if we can bring it into OMPI to enable ROMIO 3.1 support
+* Open MPI legacy code: can we chop off support for some older systems?
+  * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
+  * C99 requires stdbool.h exist, so this is stale and can be removed
 
 Presentation Material
 -----
