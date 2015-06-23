@@ -84,6 +84,8 @@ Results
   * We will look at the possibility of pulling all outstanding master PR's into an integrated tarball and running it thru MTT on a nightly basis
 * coll ml discussion - get rid of this completely?  
   * Ralph has contacted ORNL - they are in the process of fixing it and would like it to stay
+  * See http://www.open-mpi.org/community/lists/users/2015/06/27170.php
+  * Should be no way the user can get into that code without specifically requesting it, need to understand what the user is doing to enable ml
 * Re-introducing Microsoft Windows support (http://herbsutter.com/2012/05/03/reader-qa-what-about-vc-and-c99/)
   * IBM to look at what would be required
   * Requested that IBM provide a Jenkins-like tester so we can know when we break it
