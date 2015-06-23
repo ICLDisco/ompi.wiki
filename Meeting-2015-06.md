@@ -52,7 +52,7 @@ Topics to discuss
 * Plan for v2.x
 * revisit mtl one-sided support
 * Fujitsu Development Status and Some Topics towards Next MPI development
-* Re-introducing Microsoft Windows support 
+* Re-introducing Microsoft Windows support (http://herbsutter.com/2012/05/03/reader-qa-what-about-vc-and-c99/)
 
 Results
 -----
