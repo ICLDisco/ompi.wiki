@@ -30,6 +30,6 @@ MPI 3.0 errata - fortran specific
 | Description  |  MPI Forum trac #   | Open MPI Issue   |  status  |
 |---|---|---|---|
 | MPI_Improbe | [424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) | n/a | OMPI has this fix (DONE) |
-| MPI_Comm_idup and asynchronous attr. | [168](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/168) | [455](https://github.com/open-mpi/ompi/issues/455) | open |
+| MPI_Comm_idup and asynchronous attr. | [168](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/168) | [455](https://github.com/open-mpi/ompi/issues/455) | assigned |
 | OMPI missing TS 29113 interfaces | [388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388) | [462](https://github.com/open-mpi/ompi/issues/462) | assigned |
 | where's ```MPI_COMM_DUP_FN```, etc. | n/a | [460](https://github.com/open-mpi/ompi/issues/460) | assigned |
