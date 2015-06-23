@@ -53,6 +53,7 @@ Topics to discuss
 * coll ml discussion - get rid of this completely?  
 * revisit mtl one-sided support
 * Fujitsu Development Status and Some Topics towards Next MPI development
+* Re-introducing Microsoft Windows support 
 
 Results
 -----
