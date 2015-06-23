@@ -74,6 +74,7 @@ Results
 * Open MPI legacy code: can we chop off support for some older systems?
   * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
   * C99 requires stdbool.h exist, so this is stale and can be removed
+  * Nathan points out that other headers are in this category, so we need to scrub the entire configure system to remove extraneous header checks
 * Git / github usage.  How's it going?  What's going well / not well?  What can we improve on?
   * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  NOTE: ***NOT*** advocating a code czar -- anyone can still push the merge button.
   * Jenkins usage on PRs.
