@@ -88,6 +88,7 @@ Results
   * IBM to look at what would be required
   * Requested that IBM provide a Jenkins-like tester so we can know when we break it
   * Probably want a handcoded .project file, no-build (either no Cmake file or other way) components that cannot work under Windows
+  * Windows support removed at open-mpi/ompi@a4b6fb241fe0bdf082431e8a380c1a1ab8b25799
 
 Presentation Material
 -----
