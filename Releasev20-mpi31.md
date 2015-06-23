@@ -11,7 +11,7 @@ MPI 3.1
 |---|---|---|---|
 | MPI_Aint_add, etc. | [349](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/349) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/pull/629) |
 | MPI_Aint_diff, etc. | [404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/issues/629) |
-| same_disp,etc info keys | [369](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/369) | n/a |  maybe don't implement? |
+| same_disp,etc info keys | [369](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/369) | [652](https://github.com/open-mpi/ompi/issues/652) |  maybe don't implement? |
 | non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | [646](https://github.com/open-mpi/ompi/issues/646) |  complete? |
 | MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | [493](https://github.com/open-mpi/ompi/issues/493) |  okay? |
 
