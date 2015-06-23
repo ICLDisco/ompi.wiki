@@ -50,7 +50,6 @@ Topics to discuss
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
-* coll ml discussion - get rid of this completely?  
 * revisit mtl one-sided support
 * Fujitsu Development Status and Some Topics towards Next MPI development
 * Re-introducing Microsoft Windows support 
@@ -84,6 +83,8 @@ Results
   * Cisco et al will work on completing the Jenkins aggregator project and improving both throughput and reliability of the service
   * We strongly encourage developers to use PR's to bring changes into the master. Once the testing support has been improved, we may change this policy to a requirement
   * We will look at the possibility of pulling all outstanding master PR's into an integrated tarball and running it thru MTT on a nightly basis
+* coll ml discussion - get rid of this completely?  
+  * Ralph has contacted ORNL - they are in the process of fixing it and would like it to stay
 
 Presentation Material
 -----
