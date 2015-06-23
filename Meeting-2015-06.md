@@ -47,11 +47,18 @@ Topics to discuss
   * Distributed mapping
 * Thread multiple support status
 * Git / github usage.  How's it going?  What's going well / not well?  What can we improve on?
-  * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  No code czar -- anyone can still push the "merge" button.
+  * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  NOTE: ***NOT*** advocating a code czar -- anyone can still push the merge button.
+  * Jenkins usage on PRs.
+  * LANL work on a Jenkins aggregator for Github.
+  * Other Github webhooks that might be useful?
+  * Anything else we want to tweak?
 * ORTE process name change - replace jobid with namespace
 * MPI 3.1 - are we ready?
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Version number scheme / roadmap announcement to users: Jeff's slides
+* Coverity update
+* Plan for v1.10.x
+* Plan for v2.x
 
 Presentation Material
 -----
