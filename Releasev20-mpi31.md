@@ -21,7 +21,7 @@ MPI 3.0 errata
 | Description  |  MPI Forum trac #   | Open MPI Issue   |  status  |
 |---|---|---|---|
 | MPI_WIN_BASE attr for shm windows | [438](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/438) | n/a | waiting on Forum decision |
-| non-symmetric gen graphs | [419](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/419) | n/a | won't fix/check? |
+| non-symmetric gen graphs | [419](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/419) | n/a | maybe, how important? |
 | active target sync for shm windows | [437](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/437), [434](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/434), [435](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/435) | n/a | need to check OMPI compliant |
 
 MPI 3.0 errata - fortran specific
