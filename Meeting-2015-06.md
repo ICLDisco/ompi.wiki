@@ -63,6 +63,7 @@ Topics to discuss
 * Plan for v2.x
 * Open MPI legacy code: can we chop off support for some older systems?
   * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
+* coll ml discussion - get rid of this completely?  
 
 Presentation Material
 -----
