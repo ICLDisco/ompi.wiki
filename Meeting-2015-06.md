@@ -53,7 +53,6 @@ Topics to discuss
   * Other Github webhooks that might be useful?
   * Anything else we want to tweak?
 * ORTE process name change - replace jobid with namespace
-* MPI 3.1 - are we ready?
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
@@ -73,6 +72,10 @@ Results
 * Plan for v1.10.x
   * Feature-complete once PSM2 PR is committed
   * Mellanox may have some PowerPC contributions, more as bug-fixes/optimizations
+* MPI 3.1 - are we ready?
+  * Jeff is blocker - Fortran changes
+  * Edgar - need to know plans for non-blocking IO
+  * Nathan - looking at MPICH Generalized request code to see if we can bring it into OMPI to enable ROMIO 3.1 support
 
 Presentation Material
 -----
