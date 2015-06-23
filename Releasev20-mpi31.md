@@ -2,30 +2,34 @@ MPI 3.1 and Open MPI v2.x
 =====
 
 * [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - Ticket 349 (MPI_Aint_add) - 2.0.X candidate
-  - Ticket 369 (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe
-  - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
-  - Ticket 404 (MPI_Aint_diff) - 2.0.X candidate
-  - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models)
-* At least some [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - 438,  MPI_WIN_BASE attribute for shared memory windows
-  - 437,434,435 - active target sync for shared memory  - need to check that OMPI is okay with this one?
-  - 428 - non-profile-able mpi routines
-  - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
-  - 424 - check fortran9X/F08 interface for MPI_IMPROBE
-  - 415, 345, 388, 390 more fortran interface stuff
-
+* [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
 
 MPI 3.1
 -----
 
 | Description  |  MPI Forum trac #   | Open MPI Issue   |  status  |
 |---|---|---|---|
-| MPI_Aint_add, etc. | [349](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/349) | #464 |  Nathan has PR #629 |
-| MPI_Aint_diff, etc. | [404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) | #464 |  Nathan has PR #629 |
+| MPI_Aint_add, etc. | [349](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/349) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/pull/629) |
+| MPI_Aint_diff, etc. | [404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/issues/629) |
 | same_disp,etc info key | [369](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/369) | n/a |  Nathan has PR #629 |
-| non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | #646 |  complete? |
-| MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | n/a |  ? |
+| non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | [646](https://github.com/open-mpi/ompi/issues/646) |  complete? |
+| MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | [493](https://github.com/open-mpi/ompi/issues/493] |  okay? |
 
 MPI 3.0 errata
 -----
+
+| Description  |  MPI Forum trac #   | Open MPI Issue   |  status  |
+|---|---|---|---|
+| MPI_WIN_BASE attr for shm windows | [438](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/438) | n/a | waiting on Forum decision |
+| non-symmetric gen graphs | [419](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/419) | n/a | won't fix/check? |
+| active target sync for shm windows | [437](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/437), [434](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/434), [435](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/435) | n/a | need to check OMPI compliant |
+
+MPI 3.0 errata - fortran specific
+-----
+
+| Description  |  MPI Forum trac #   | Open MPI Issue   |  status  |
+|---|---|---|---|
+| MPI_Improbe | [424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) | n/a | OMPI has this fix |
+| MPI_Comm_idup and asynchronous attr. | [168](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/168) | [455](https://github.com/open-mpi/ompi/issues/455) | open |
+| OMPI missing TS 29113 interfaces | [388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388) | [462](https://github.com/open-mpi/ompi/issues/462) | open |
+| where's ```MPI_COMM_DUP_FN```, etc. | [460](https://github.com/open-mpi/ompi/issues/460) | open |
