@@ -52,6 +52,7 @@ Topics to discuss
 * Plan for v2.x
 * coll ml discussion - get rid of this completely?  
 * revisit mtl one-sided support
+* Fujitsu Development Status and Some Topics towards Next MPI development
 
 Results
 -----
