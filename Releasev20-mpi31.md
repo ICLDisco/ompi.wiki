@@ -13,7 +13,7 @@ MPI 3.1
 | MPI_Aint_diff, etc. | [404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/issues/629) |
 | same_disp,etc info key | [369](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/369) | n/a |  Nathan has PR #629 |
 | non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | [646](https://github.com/open-mpi/ompi/issues/646) |  complete? |
-| MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | [493](https://github.com/open-mpi/ompi/issues/493] |  okay? |
+| MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | [493](https://github.com/open-mpi/ompi/issues/493) |  okay? |
 
 MPI 3.0 errata
 -----
@@ -32,4 +32,4 @@ MPI 3.0 errata - fortran specific
 | MPI_Improbe | [424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) | n/a | OMPI has this fix |
 | MPI_Comm_idup and asynchronous attr. | [168](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/168) | [455](https://github.com/open-mpi/ompi/issues/455) | open |
 | OMPI missing TS 29113 interfaces | [388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388) | [462](https://github.com/open-mpi/ompi/issues/462) | open |
-| where's ```MPI_COMM_DUP_FN```, etc. | [460](https://github.com/open-mpi/ompi/issues/460) | open |
+| where's ```MPI_COMM_DUP_FN```, etc. | n/a | [460](https://github.com/open-mpi/ompi/issues/460) | open |
