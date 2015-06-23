@@ -74,6 +74,7 @@ Results
   * Jeff is blocker - Fortran changes
   * Edgar - need to know plans for non-blocking IO
   * Nathan - looking at MPICH Generalized request code to see if we can bring it into OMPI to enable ROMIO 3.1 support
+  * Howard has wiki page tracking MPI-3 compliance - reviewed all the 3.0 errata and 3.1 outstanding tickets and assigned them to people
 * Open MPI legacy code: can we chop off support for some older systems?
   * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
   * C99 requires stdbool.h exist, so this is stale and can be removed
