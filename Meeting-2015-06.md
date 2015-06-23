@@ -46,12 +46,6 @@ Topics to discuss
   * Direct modex support
   * Distributed mapping
 * Thread multiple support status
-* Git / github usage.  How's it going?  What's going well / not well?  What can we improve on?
-  * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  NOTE: ***NOT*** advocating a code czar -- anyone can still push the merge button.
-  * Jenkins usage on PRs.
-  * LANL work on a Jenkins aggregator for Github.
-  * Other Github webhooks that might be useful?
-  * Anything else we want to tweak?
 * ORTE process name change - replace jobid with namespace
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
@@ -78,6 +72,15 @@ Results
 * Open MPI legacy code: can we chop off support for some older systems?
   * E.g., can we force users to use compilers with `<stdbool.h>`? (has implications in opal_config/opal_config_bottom.h)
   * C99 requires stdbool.h exist, so this is stale and can be removed
+* Git / github usage.  How's it going?  What's going well / not well?  What can we improve on?
+  * One idea: should everything on master be a pull request (just to get smoke testing on a variety of systems)?  NOTE: ***NOT*** advocating a code czar -- anyone can still push the merge button.
+  * Jenkins usage on PRs.
+  * LANL work on a Jenkins aggregator for Github.
+  * Other Github webhooks that might be useful?
+  * Anything else we want to tweak?
+  * Cisco et al will work on completing the Jenkins aggregator project and improving both throughput and reliability of the service
+  * We strongly encourage developers to use PR's to bring changes into the master. Once the testing support has been improved, we may change this policy to a requirement
+  * We will look at the possibility of pulling all outstanding master PR's into an integrated tarball and running it thru MTT on a nightly basis
 
 Presentation Material
 -----
