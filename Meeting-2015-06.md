@@ -87,6 +87,7 @@ Results
 * Re-introducing Microsoft Windows support (http://herbsutter.com/2012/05/03/reader-qa-what-about-vc-and-c99/)
   * IBM to look at what would be required
   * Requested that IBM provide a Jenkins-like tester so we can know when we break it
+  * Probably want a handcoded .project file, no-build (either no Cmake file or other way) components that cannot work under Windows
 
 Presentation Material
 -----
