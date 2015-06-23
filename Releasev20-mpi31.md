@@ -12,7 +12,7 @@ MPI 3.1
 | MPI_Aint_add, etc. | [349](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/349) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/pull/629) Jeff to review, testing with mpich tests |
 | MPI_Aint_diff, etc. | [404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) | [464](https://github.com/open-mpi/ompi/issues/464) |  Nathan has PR [629](https://github.com/open-mpi/ompi/issues/629) Jeff to review, testing with mpich tests |
 | same_disp,etc info keys | [369](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/369) | [652](https://github.com/open-mpi/ompi/issues/652) |  Nathan doing something with them |
-| non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | [646](https://github.com/open-mpi/ompi/issues/646) |  complete? |
+| non-blocking coll I/O | [273](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/273) | [646](https://github.com/open-mpi/ompi/issues/646) |  Edgar has another commit.  Some discussion of support for ROMIO? |
 | MPI_Initialized, etc. thread safe | [357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) | [493](https://github.com/open-mpi/ompi/issues/493) |  okay? |
 
 MPI 3.0 errata
