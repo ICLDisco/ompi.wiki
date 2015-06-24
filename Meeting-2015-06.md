@@ -49,7 +49,6 @@ Topics to discuss
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
-* revisit mtl one-sided support 
 
 Results
 -----
@@ -93,6 +92,9 @@ Results
   * George will push a commit to improve CID allocation algorithm
   * George is going to look at reviving the hier coll component and compare its performance to coll/ml
 * [Fujitsu Development Status and Some Topics towards Next MPI development](Meeting-2015-06-attachments/Fujitsu-ompi-devel-2015-June.pdf)
+* revisit mtl one-sided support 
+  * Decided that we will extend the MTL interface to add one-sided APIs
+  * Nathan will provide an RFC of the revised APIs
 
 Presentation Material
 -----
