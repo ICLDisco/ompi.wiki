@@ -34,7 +34,6 @@ Local attendees:
  1. Yohann Burette - Intel
  1. Rolf vandeVaart - NVIDIA
  1. Andrew Friedley - Intel
- 1. ... YOU MUST ADD YOUR NAME IF YOU PLAN TO COME! (Jeff has to register you as a Cisco guest) ...
 
 Topics to discuss
 -----
