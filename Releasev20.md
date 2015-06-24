@@ -52,6 +52,7 @@ Desirable-to-have Features for 2.X (vendor specific)
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * simplified verbs BTL for iWarp? 
+* Mellanox features
 * ---whatever else others add here...
 
 
