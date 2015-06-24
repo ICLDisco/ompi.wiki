@@ -43,7 +43,6 @@ Topics to discuss
 * Thread multiple support status
 * ORTE process name change - replace jobid with namespace
 * Coverity update
-* Plan for v2.x
 
 Results
 -----
@@ -107,7 +106,9 @@ Results
   * Nathan proposes another BTL flag (BTL_FLAG_HOMOGENEOUS) to indicate that we can assume that any active BTL can reach all other procs in the job (may need multiple flags to indicate greater atomicity on what can be supported in this mode and what can't) to avoid some code paths that will reduce setup time for comm_world. First step towards a more general use-case for other communicators. Definitely "user-beware" as there is no way to tell them they made a mistake.
   * Direct modex support - in PMIx, integration with ORTE underway
   * Distributed mapping - on Ralph's branch, waiting to stabilize/update once PMIx integration done and then will commit
-
+* Plan for v2.x
+  * Howard and Jeff reviewed the 2.0 release plan to see how we are closing on the release
+  * status is here: https://github.com/open-mpi/ompi/wiki/Releasev20
 
 
 Presentation Material
