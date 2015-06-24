@@ -40,8 +40,6 @@ Topics to discuss
 
 * Review action items from Jan meeting
 * PMIx integration and API extension for PMIx v2.0
-* "Instant On" status and planning
-  * Async add procs
   * Direct modex support
   * Distributed mapping
 * Thread multiple support status
@@ -101,6 +99,11 @@ Results
   * use MPI_T to access the control variable which is read-only
   * add the "macro" as an extension, need to work the configure logic so it gets built whenever --enable-cuda is specified
   * Ralph volunteered to help Rolf out by creating the extension directory and creating the required configure logic
+* "Instant On" status and planning
+  * Async add procs
+    * Nathan reports BTL support is ready, waiting on a couple more BTLs to be updated
+    * Cutoff param dictates whether or not the new path is used - smaller jobs will still do add procs for comm_world
+    * MTL support needs to be further investigated. No showstoppers apparent, but CM may need some work. Mellanox is looking at the MXM/Yalla changes. Nathan will test PSM2 to see how it responds to multiple calls to add_procs.
 
 
 Presentation Material
