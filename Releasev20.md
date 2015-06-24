@@ -34,6 +34,7 @@ Must-have Features for 2.0.0
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 * Fix Java bindings garbage collection issues
 * Hwloc 1.11 final
+* CUDA extension (to add MPIX_CUDA_IS_AWESOME to `mpi.h`) and MPI_T Cvar for run-time query of whether CUDA is supported in this OMPI
 
 Must-have Features for the 2.X Series
 -----
