@@ -50,7 +50,6 @@ Topics to discuss
 * Coverity update
 * Plan for v2.x
 * revisit mtl one-sided support 
-* [Fujitsu Development Status and Some Topics towards Next MPI development](Meeting-2015-06-attachments/Fujitsu-ompi-devel-2015-June.pdf)
 
 Results
 -----
@@ -93,6 +92,7 @@ Results
 * collectives and CID allocation
   * George will push a commit to improve CID allocation algorithm
   * George is going to look at reviving the hier coll component and compare its performance to coll/ml
+* [Fujitsu Development Status and Some Topics towards Next MPI development](Meeting-2015-06-attachments/Fujitsu-ompi-devel-2015-June.pdf)
 
 Presentation Material
 -----
