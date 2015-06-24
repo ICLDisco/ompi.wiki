@@ -14,34 +14,32 @@ Must-have Features for 2.0.0
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
   - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements)
-* At least some [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+* [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - Ticket 349 (MPI_Aint_add) - 2.0.X candidate
   - Ticket 369 (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe
   - Ticket 273 (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component.
   - Ticket 404 (MPI_Aint_diff) - 2.0.X candidate
   - Ticket 357 (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models)
-* At least some [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
+* [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - 438,  MPI_WIN_BASE attribute for shared memory windows
   - 437,434,435 - active target sync for shared memory  - need to check that OMPI is okay with this one?
   - 428 - non-profile-able mpi routines
   - 419 - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
-  - 424 - check fortran9X/F08 interface for MPI_IMPROBE
+  - <del> 424 - check fortran9X/F08 interface for MPI_IMPROBE</del>
   - 415, 345, 388, 390 more fortran interface stuff
-* Coverity cleanup (IN PROGRESS)
+* Coverity cleanup (IN PROGRESS, down to ~260)
+* Scalable startup work (smarter add_proc in the OB1 PML), needs more work
+   - Sparse groups
+   - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
+   - sounds like pmix standalone server work is gating for 2.0.0
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
 Must-have Features for the 2.0.x Series
 -----
 
-* Remaining MPI-3.1 conformance
-* Remaining MPI-3.0 errata
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? WONT FIX</del>
-* <del> TCP latency went up.  What happened? WONT FIX</del>
-* Scalable startup work (smarter add_proc in the OB1 PML), needs more work
-   - Sparse groups
-   - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
-   - sounds like pmix standalone server work is gating for 2.0.0
+* TCP latency went up.  What happened? WONT FIX (maybe IBM fixes?)
 * <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
