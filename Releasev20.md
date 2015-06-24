@@ -79,6 +79,7 @@ Features that are already in master
 
 * Switch to using OMPI I/O as default
 * Switch to vader as default for shared memory BTL
+* PSM2 MTL
 
 Terminating support
 -----
@@ -89,7 +90,7 @@ Terminating support
 * <del>Delete coll hierarch component</del>
 * <del>coll ML disabled</del>
 * <del>Delete VampirTrace interface</del>
-* mpif77/mpif90 (deprecating, add a warning that these are going away)
+* Deprecate mpif77/mpif90: print a stderr warning
 
 Testing
 -----
