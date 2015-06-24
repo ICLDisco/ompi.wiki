@@ -10,7 +10,7 @@ Must-have Features for 2.0.0
 -----
 
 * Thread safety (MPI_THREAD_MULTIPLE) support
-  - need to verify that verbs BTL is thread safe
+  - need to verify which BTLs are thread safe (via testing vs stating)
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
   - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements)
@@ -34,7 +34,7 @@ Must-have Features for 2.0.0
    - sounds like pmix standalone server work is gating for 2.0.0
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
-Must-have Features for the 2.0.x Series
+Must-have Features for the 2.X Series
 -----
 
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
@@ -44,7 +44,7 @@ Must-have Features for the 2.0.x Series
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
 
-Desirable-to-have Features for 2.0.x (vendor specific)
+Desirable-to-have Features for 2.X (vendor specific)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
