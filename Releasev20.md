@@ -59,10 +59,12 @@ Desirable-to-have Features for 2.X (vendor specific)
 Nice-to-have Features
 -----
 
-* cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* Sore-P integration (won't hit 2.0.0, but will get in 2.x)
+* OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
+  * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file`
+* Score-P integration (won't hit 2.0.0, but will get in 2.x)
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
-* Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind?)
+* Memkind support both for MPI_Alloc_mem and Open MPI internal
+  * ***No current owner at Intel for Memkind***
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
