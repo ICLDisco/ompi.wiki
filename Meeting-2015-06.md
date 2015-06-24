@@ -106,6 +106,7 @@ Results
     * MTL support needs to be further investigated. No showstoppers apparent, but CM may need some work. Mellanox is looking at the MXM/Yalla changes. Nathan will test PSM2 to see how it responds to multiple calls to add_procs.
   * Removal of second rte_barrier in MPI_Init should be doable. Ralph to check with Jeff to verify. Fujitsu will check their BTL, but think it would be okay
   * Removal of rte_barrier in MPI_Finalize is doable IF all procs are using same BTLs (create another MCA param to indicate homogeneity) AND all those BTLs don't need it (BTL to indicate in some way, or just use the MCA param and user beware)
+  * Nathan proposes another MCA param to indicate that we can assume that any active BTL can reach all other procs in the job to avoid some code paths that will reduce setup time for comm_world. First step towards a more general use-case for other communicators. Definitely "user-beware" as there is no way to tell them they made a mistake.
 
 
 Presentation Material
