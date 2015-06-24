@@ -100,6 +100,8 @@ Results
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
   * use MPI_T to access the control variable which is read-only
   * add the "macro" as an extension, need to work the configure logic so it gets built whenever --enable-cuda is specified
+  * Ralph volunteered to help Rolf out by creating the extension directory and creating the required configure logic
+
 
 Presentation Material
 -----
