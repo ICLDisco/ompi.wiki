@@ -42,7 +42,6 @@ Topics to discuss
 * PMIx integration and API extension for PMIx v2.0
 * Thread multiple support status
 * ORTE process name change - replace jobid with namespace
-* Coverity update
 
 Results
 -----
@@ -109,6 +108,9 @@ Results
 * Plan for v2.x
   * Howard and Jeff reviewed the 2.0 release plan to see how we are closing on the release
   * status is here: https://github.com/open-mpi/ompi/wiki/Releasev20
+* Coverity update
+    * Nathan has reduced the OPAL defect level to a small number
+    * Ralph will start work on the ORTE level
 
 
 Presentation Material
