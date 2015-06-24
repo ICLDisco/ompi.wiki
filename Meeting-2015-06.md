@@ -95,6 +95,9 @@ Results
 * revisit mtl one-sided support 
   * Decided that we will extend the MTL interface to add one-sided APIs
   * Nathan will provide an RFC of the revised APIs
+* libfabric support
+  * getting used in multiple places within the code
+  * will add opal/mca/common/libfabric to centralize some of the functions
 
 Presentation Material
 -----
