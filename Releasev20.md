@@ -32,6 +32,7 @@ Must-have Features for 2.0.0
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
+* Fix Java bindings garbage collection issues
 
 Must-have Features for the 2.X Series
 -----
@@ -68,9 +69,10 @@ Nice-to-have Features
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - endpoints proposal
-  - ULFM
+  - ULFM (as of June 2015, Ralph/George are coordinating so that ORTE can give ULFM what it needs)
   - MPI T extensions
 * Add MPI 3 features to Java bindings
+  * Some have been done; Howard/LANL is adding the rest
 
 Features that are already in master
 -----
