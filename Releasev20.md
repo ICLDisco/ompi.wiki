@@ -1,4 +1,4 @@
-Notes for the v2.0 series
+Notes for the v2.X series
 =====
 
 Estimated timeline
