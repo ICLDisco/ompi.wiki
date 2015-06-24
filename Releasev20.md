@@ -33,6 +33,7 @@ Must-have Features for 2.0.0
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 * Fix Java bindings garbage collection issues
+* Hwloc 1.11 final
 
 Must-have Features for the 2.X Series
 -----
