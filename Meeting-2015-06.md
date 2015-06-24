@@ -49,9 +49,9 @@ Topics to discuss
 * Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
-* revisit mtl one-sided support
-* 
+* revisit mtl one-sided support 
 * [Fujitsu Development Status and Some Topics towards Next MPI development](Meeting-2015-06-attachments/Fujitsu-ompi-devel-2015-June.pdf)
+
 Results
 -----
 * Version number scheme / roadmap announcement to users
