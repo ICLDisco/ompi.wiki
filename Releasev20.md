@@ -31,7 +31,7 @@ Must-have Features for 2.0.0
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
-   - sounds like pmix standalone server work is gating for 2.0.0
+   - sounds like pmix standalone server work is gating for 2.0.0 (not really)
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
 Must-have Features for the 2.X Series
