@@ -46,7 +46,6 @@ Topics to discuss
   * Distributed mapping
 * Thread multiple support status
 * ORTE process name change - replace jobid with namespace
-* Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
 * Coverity update
 * Plan for v2.x
 
@@ -98,6 +97,9 @@ Results
 * libfabric support
   * getting used in multiple places within the code
   * will add opal/mca/common/libfabric to centralize some of the functions
+* Can we add new environment variable CUDA_AWARE_SUPPORT and also create info key on MPI_COMM_WORLD for runtime detection?
+  * use MPI_T to access the control variable which is read-only
+  * add the "macro" as an extension, need to work the configure logic so it gets built whenever --enable-cuda is specified
 
 Presentation Material
 -----
