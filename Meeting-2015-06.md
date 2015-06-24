@@ -102,11 +102,11 @@ Results
 * "Instant On" status and planning
   * Async add procs
     * Nathan reports BTL support is ready, waiting on a couple more BTLs to be updated
-    * Cutoff param dictates whether or not the new path is used - smaller jobs will still do add procs for comm_world
-    * MTL support needs to be further investigated. No showstoppers apparent, but CM may need some work. Mellanox is looking at the MXM/Yalla changes. Nathan will test PSM2 to see how it responds to multiple calls to add_procs.
-  * Removal of second rte_barrier in MPI_Init should be doable. Ralph to check with Jeff to verify. Fujitsu will check their BTL, but think it would be okay
-  * Removal of rte_barrier in MPI_Finalize is doable IF all procs are using same BTLs (create another MCA param to indicate homogeneity) AND all those BTLs don't need it (BTL to indicate in some way, or just use the MCA param and user beware)
-  * Nathan proposes another MCA param to indicate that we can assume that any active BTL can reach all other procs in the job to avoid some code paths that will reduce setup time for comm_world. First step towards a more general use-case for other communicators. Definitely "user-beware" as there is no way to tell them they made a mistake.
+    * Cutoff param dictates whether or not the new path is used - smaller jobs will still do add procs for comm_world, larger jobs will use the async add_procs mode.
+    * MTL support needs to be further investigated. No showstoppers apparent, but CM may need some work. Mellanox is looking at the MXM/Yalla changes. Nathan will test the PSM and PSM2 components to see how they respond to multiple calls to add_procs.
+  * Removal of the rte_barrier at the end of MPI_Init should be doable. Ralph to check with Jeff to verify - Jeff may require it. If he does, we will use the "disconnect barrier" flag to indicate that this barrier should be run. Fujitsu will check their BTL, but think it would be okay
+  * Removal of rte_barrier in MPI disconnect is doable IF all procs are using same BTLs (create another MCA param to indicate homogeneity) AND all those BTLs don't need it (BTL to indicate in some way, or just use the MCA param and user beware)
+  * Nathan proposes another BTL flag (BTL_FLAG_HOMOGENEOUS) to indicate that we can assume that any active BTL can reach all other procs in the job to avoid some code paths that will reduce setup time for comm_world. First step towards a more general use-case for other communicators. Definitely "user-beware" as there is no way to tell them they made a mistake.
 
 
 Presentation Material
