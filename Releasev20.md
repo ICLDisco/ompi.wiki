@@ -13,7 +13,7 @@ Must-have Features for 2.0.0
   - need to verify which BTLs are thread safe (via testing vs stating)
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
   - need to document what is not thread safe
-  - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements)
+  - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements) - may wait for a publication before committing
 * [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - Ticket 349 (MPI_Aint_add) - 2.0.X candidate
   - Ticket 369 (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe
