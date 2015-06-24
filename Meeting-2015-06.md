@@ -40,7 +40,6 @@ Topics to discuss
 
 * Review action items from Jan meeting
 * PMIx integration and API extension for PMIx v2.0
-* Thread multiple support status
 * ORTE process name change - replace jobid with namespace
 
 Results
@@ -111,6 +110,10 @@ Results
 * Coverity update
     * Nathan has reduced the OPAL defect level to a small number
     * Ralph will start work on the ORTE level
+* Thread multiple support status: waiting for 3 things
+  * [George has some THREAD_MULTIPLE patches](https://github.com/open-mpi/ompi/issues/661)
+  * [Nathan needs to fix vader/XPMEM](https://github.com/open-mpi/ompi/issues/662)
+  * [Jeff needs to fix usnic](https://github.com/open-mpi/ompi/issues/663)
 
 
 Presentation Material
