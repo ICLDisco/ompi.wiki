@@ -31,12 +31,12 @@ Must-have Features for 2.0.0
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
-   - sounds like pmix standalone server work is gating for 2.0.0 (not really)
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 
 Must-have Features for the 2.X Series
 -----
 
+* PMIx integration
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? WONT FIX</del>
 * TCP latency went up.  What happened? WONT FIX (maybe IBM fixes?)
@@ -51,16 +51,16 @@ Desirable-to-have Features for 2.X (vendor specific)
 * switch to using libfabric MTL on Cray XC
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
-* simplified verbs BTL for iWarp? 
+* <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
 * Mellanox features
-* ---whatever else others add here...
+* ...whatever else others add here...
 
 
 Nice-to-have Features
 -----
 
 * cleanup of command line arguments for OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.)
-* Sore-P integration (waiting for response from Dresden)
+* Sore-P integration (won't hit 2.0.0, but will get in 2.x)
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * Memkind support both for MPI_Alloc_mem and Open MPI internal (no current owner at Intel for Memkind?)
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
