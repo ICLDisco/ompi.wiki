@@ -41,6 +41,10 @@ Topics to discuss
 * Review action items from Jan meeting
 * PMIx integration and API extension for PMIx v2.0
 * ORTE process name change - replace jobid with namespace
+* 1.8.6 issues
+  * situation wrt coll/ml vs coll/hcol
+  * ompi_free_list segfaults
+
 
 Results
 -----
