@@ -40,9 +40,6 @@ Topics to discuss
 
 * Review action items from Jan meeting
 * ORTE process name change - replace jobid with namespace
-* 1.8.6 issues
-  * situation wrt coll/ml vs coll/hcol
-  * ompi_free_list segfaults
 * 2.x pruning:
   * Anything people want to delete from 2.x branch for 2.0.0 release?
   * Fault tolerance removal
@@ -124,6 +121,12 @@ Results
 * PMIx integration and API extension for PMIx v2.0
   * v1.0.0 released and being integrated to OMPI
   * request input and participation on 2.0 definition
+* 1.8.6 issues
+  * situation wrt coll/ml vs coll/hcol
+    * Devendar will work within Mellanox to tell us whether their fix to libhcol will adequately address the problem or we need an immediate 1.8.7 release
+  * ompi_free_list segfaults
+    * Ralph will fix the hetero mapping issue first, then we can see if this was causing the problem due to some memory corruption
+
 
 Presentation Material
 -----
