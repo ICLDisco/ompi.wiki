@@ -39,7 +39,6 @@ Topics to discuss
 -----
 
 * Review action items from Jan meeting
-* PMIx integration and API extension for PMIx v2.0
 * ORTE process name change - replace jobid with namespace
 * 1.8.6 issues
   * situation wrt coll/ml vs coll/hcol
@@ -122,7 +121,9 @@ Results
   * [George has some THREAD_MULTIPLE patches](https://github.com/open-mpi/ompi/issues/661)
   * [Nathan needs to fix vader/XPMEM](https://github.com/open-mpi/ompi/issues/662)
   * [Jeff needs to fix usnic](https://github.com/open-mpi/ompi/issues/663)
-
+* PMIx integration and API extension for PMIx v2.0
+  * v1.0.0 released and being integrated to OMPI
+  * request input and participation on 2.0 definition
 
 Presentation Material
 -----
