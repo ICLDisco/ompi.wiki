@@ -44,6 +44,10 @@ Topics to discuss
 * 1.8.6 issues
   * situation wrt coll/ml vs coll/hcol
   * ompi_free_list segfaults
+* 2.x pruning:
+  * Anything people want to delete from 2.x branch for 2.0.0 release?
+  * Fault tolerance removal
+  * ...?
 
 
 Results
