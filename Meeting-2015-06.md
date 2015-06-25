@@ -123,7 +123,7 @@ Results
 * Review action items from Jan meeting
   * Everything looks done, except for that slacker Ralph's AR
     * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
-      *Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
+      * Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
       * Ralph will move the orte_event_base + progress thread down to OPAL
       * Ralph will provide opal_errhandler registration and callback mechanism
       * Ralph will integrate the pmix progress thread to the OPAL one
