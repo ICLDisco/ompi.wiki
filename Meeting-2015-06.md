@@ -38,13 +38,7 @@ Local attendees:
 Topics to discuss
 -----
 
-* Review action items from Jan meeting
 * ORTE process name change - replace jobid with namespace
-* 2.x pruning:
-  * Anything people want to delete from 2.x branch for 2.0.0 release?
-  * Fault tolerance removal
-  * ...?
-
 
 Results
 -----
@@ -126,7 +120,21 @@ Results
     * Devendar will work within Mellanox to tell us whether their fix to libhcol will adequately address the problem or we need an immediate 1.8.7 release
   * ompi_free_list segfaults
     * Ralph will fix the hetero mapping issue first, then we can see if this was causing the problem due to some memory corruption
-
+* Review action items from Jan meeting
+  * Everything looks done, except for that slacker Ralph's AR
+    * Error response propagation (e.g., BTL error propagation up from OPAL into ORTE and OMPI, particularly in the presence of async progress).
+      *Create opal_errhandler registration, call that function with errcode and remote process involved (if applicable) when encountering error that cannot be propagated upward (e.g., async progress thread)
+      * Ralph will move the orte_event_base + progress thread down to OPAL
+      * Ralph will provide opal_errhandler registration and callback mechanism
+      * Ralph will integrate the pmix progress thread to the OPAL one
+        opal_event_base priority reservations:
+        * error handler (top)
+        * next 4 levels for BTLs
+        * lowest 3 levels for ORTE/RTE
+* 2.x pruning:
+  * Anything people want to delete from 2.x branch for 2.0.0 release?
+  * Fault tolerance removal
+  * ...?
 
 Presentation Material
 -----
