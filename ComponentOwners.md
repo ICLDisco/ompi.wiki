@@ -101,7 +101,6 @@ listed by project.
 | oob | base | project | maintenance |
 | rtc | hwloc | INTEL | maintenance |
 | rtc | freq | INTEL | maintenance |
-| rtc | omp | INTEL | active |
 | rtc | base | INTEL | maintenance |
 | schizo | ompi | INTEL | active |
 | schizo | base | INTEL | active |
