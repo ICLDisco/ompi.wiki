@@ -4,7 +4,7 @@ MPI Extensions
 
 At times developers want to expose non-standard, optional interfaces to users. These interfaces may represent MPI interfaces to be presented to the MPI Forum for standardization. This page describes how a developer would go about introducing a new interface to an Open MPI branch.
 
-For non-standard interfaces, it is strongly suggested that functions are prefixed with *OMPI_* instead of *MPI_*
+For non-standard interfaces, it is strongly suggested that functions are prefixed with *OMPI_* or *MPIX_* instead of *MPI_*
 
 Directory Structure
 -----
@@ -39,9 +39,9 @@ $ cd ompi/mpiext/
 $ cp -R example magic
 ```
 
-Edit all of the files as need.
+Edit all of the files as needed.
 
-Building
+Building v1.10 and Earlier
 -----
 
 In order to build your extension you must explicitly enable it at configure time:
@@ -54,6 +54,14 @@ If you have more than one extension that you wish to build you can pass them as 
 
 ```sh
 $ ./configure --enable-mpi-ext=magic,example
+```
+
+Building v2.0 and Later
+-----
+Extensions are built by default so nothing is needed on the configure line.  However, if you want to disable building extensions:
+
+```sh
+$ ./configure --disable-mpi-ext
 ```
 
 Installing
