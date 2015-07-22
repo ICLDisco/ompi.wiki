@@ -3,8 +3,8 @@ Making Git commit messages affect Github issues
 
 It is is fun and useful to have Git commit messages directly affect Github issues.  From within a Git commit message, you can do one of two things:
 
-1. Attach the commit message to one or more Github issue
-1. Attach the commit message to one or more Github issue *and* close the issue
+1. Attach the commit message to one or more Github issue(s)
+1. Attach the commit message to one or more Github issue(s) *and* close the issue(s)
 
 Note that neither of these two things will happen until you push your commit(s) to Github.
 
