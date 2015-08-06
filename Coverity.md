@@ -7,7 +7,7 @@ Coverity is an official partner of the Open MPI project.  They grant us access t
 
 The Coverity Prevent tool does sophisticated static source code analysis.  It points out all kinds of possible problems in the code, most of which you probably didn't even know were there.  More specifically, it can solve problems for you that you didn't even know you had.  Coverity only runs nightly scans on master tarballs.
 
-To use the tool, sign up for an account on [scan.coverity.com](http://scan.coverity.com/), and request "Contributor/Member" access on the [Open MPI Coverity project](https://scan.coverity.com/projects/173?tab=overview).
+To use the tool, sign up for an account on [scan.coverity.com](http://scan.coverity.com/) (either with a standalone Coverity account or login with your Github account), and request "Contributor/Member" access on the [Open MPI Coverity project](https://scan.coverity.com/projects/173?tab=overview).
 
 Here's some guidelines on using the Coverity web Prevent tool:
 
