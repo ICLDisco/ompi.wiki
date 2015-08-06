@@ -1,14 +1,20 @@
-Coverity and Open MPI
-=====
-
-[Link to Open MPI's Coverity results](https://scan.coverity.com/projects/173?tab=overview)
-(NOTE: you can only view these accounts if you have a Coverity account and have requested access to the Open MPI Coverity project -- see below)
+## Coverity and Open MPI
 
 Coverity is an official partner of the Open MPI project.  They grant us access to their web-based tools for the glory of being listed in association with Open MPI.  
 
 The Coverity Prevent tool does sophisticated static source code analysis.  It points out all kinds of possible problems in the code, most of which you probably didn't even know were there.  More specifically, it can solve problems for you that you didn't even know you had.  Coverity only runs nightly scans on master tarballs.
 
+## Link to Open MPI's Coverity results
+
+[Click here to access Open MPI's Coverity results](https://scan.coverity.com/projects/173?tab=overview)
+
+**NOTE:** You can only view the Open MPI Coverity data if you have a Coverity account and have been granted access to the Open MPI Coverity project -- see below.
+
+## How to sign up
+
 To use the tool, sign up for an account on [scan.coverity.com](http://scan.coverity.com/) (either with a standalone Coverity account or login with your Github account), and request "Contributor/Member" access on the [Open MPI Coverity project](https://scan.coverity.com/projects/173?tab=overview).
+
+## Guidelines for using Coverity
 
 Here's some guidelines on using the Coverity web Prevent tool:
 
