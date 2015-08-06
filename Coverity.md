@@ -2,6 +2,7 @@ Coverity and Open MPI
 =====
 
 [Link to Open MPI's Coverity results](https://scan.coverity.com/projects/173?tab=overview)
+(NOTE: you can only view these accounts if you have a Coverity account and have requested access to the Open MPI Coverity project -- see below)
 
 Coverity is an official partner of the Open MPI project.  They grant us access to their web-based tools for the glory of being listed in association with Open MPI.  
 
