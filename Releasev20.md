@@ -46,6 +46,7 @@ Must-have Features for the 2.X Series
 * <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
+* Consolidation of event-based progress threads to `opal_progress_thread`
 
 Desirable-to-have Features for 2.X (vendor specific)
 ----
