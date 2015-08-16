@@ -2,8 +2,8 @@ The Open MPI FAQ is a PHP-based set of scripts that uses a Github-like mini-wiki
 
 There are two ways of contributing FAQ content:
 
- 1. Post content to the devel list at open-mpi.org and request that someone put it on the web site.  Ideally, the content will be in the appropriate PHP format, described below, with new values for $q, $anchor, and $a.
- 1. Check out a Git clone of the web site, edit the relevant files, get permission to write to the FAQ area of the web site, and push your git changes back to Github yourself.
+ 1. Post a pull request against the [open-mpi/ompi-www](https://github.com/open-mpi/ompi-www) Git repo
+ 1. Get push permissions to the open-mpi/ompi-www repo and push them yourself
 
 Web site implementation
 =======================
@@ -14,7 +14,7 @@ The Open MPI web site is maintained in the "ompi-www" Git repository (https://gi
 # This clone won't be able to push back up to Github
 $ git clone https://github.com/open-mpi/ompi-www.git
 
-# This clone will be able ot push back up to Github
+# This clone will be able to push back up to Github
 $ git clone git@github.com:open-mpi/ompi-www.git
 ```
 
@@ -22,7 +22,7 @@ The FAQ is in the `faq/` subdirectory.
 
 The top-level file is `faq/index.php`.  There are multiple `faq/*.inc` files, each one corresponding to a single category.  The `*.inc` files are read in by `index.php` when a category is displayed.  Each `*.inc` file contains all the questions, anchors, and answers for that category.  The `index.php` file contains a small engine to print out all the questions in a category and to the markup -> HTML conversion when displaying them.
 
-**WARNING:**  Test your PHP / FAQ changes often while editting and certainly before pushing back up to Github.  The main Open MPI web site *and all of its mirrors* run "git pull" at unpredictable times.  If you commit something broken, it may become live on a mirror web site for 24 hours before they run "git pull" again to get your fixes.  To test, direct your browser to the top index.php file.
+**WARNING:**  Test your PHP / FAQ changes often while editing and certainly before pushing back up to Github.  The main Open MPI web site *and all of its mirrors* run "git pull" at unpredictable times.  If you commit something broken, it may become live on a mirror web site for 24 hours before they run "git pull" again to get your fixes.  To test, direct your browser to the top `faq/` URL.
 
 Once you have pushed your changes back up to Github, your changes will become live on the main Open MPI web site within an hour or so (i.e., there's a cron job that runs "git pull" at least every hour).  The mirrors update at their own schedule, but will update at least once a day.
 
@@ -36,7 +36,7 @@ These important guidelines should be remembered when writing a FAQ entry:
  1. Avoid slang and colloquialisms.  We live in a global software environment; not everyone is a native-English speaker.
  1. Remember that your audience is seeking information.  The answer to the question may be obvious to *you*, but it isn't to *them*.  So be clear.  Be explicit.  Assume as little as possible.
  1. Remember that your text will shortly become Google-able, and likely be cached in many places around the globe.  When writing your FAQ question, think about what a common user would want to search/google for in order to find the answer.
- 1. If Open MPI displays specific error or warning messages, include that text in the FAQ entry somewhere (e.g., in a faqcode section in the answer).  Many users will cut-n-paste OMPI output into a google text box when looking for solutions to their problems.  Putting the exact text on the FAQ page makes the answer Google-able/findable.
+ 1. If Open MPI displays specific error or warning messages, include that text in the FAQ entry somewhere (e.g., in a geshi section in the answer).  Many users will cut-n-paste OMPI output into a google text box when looking for solutions to their problems.  Putting the exact text on the FAQ page makes the answer Google-able/findable.
 
 Adding a new category
 =====================
@@ -123,7 +123,18 @@ will result in output like this: The `quick brown fox` jumped over the lazy dog.
 Long sections of fixed-width text
 ---------------------------------
 
-To display some code or perhaps an example text file, use the `<faqcode>` and `</faqcode>` delimiters.  The FAQ engine will convert this to a `<code>`-based environment, but also set the background and an enclosing text box (similar to what Github does for multi-line 3-single-quote sections).  So don't use `<code>` and `</code>` directly -- use `<faqcode>` and `</faqcode>`.
+To display some code or perhaps an example text file, use the `<geshi LANGUAGE>` and `</geshi>` delimiters.  The `LANGUAGE` token tells the [Geshi](http://qbnz.com/highlighter/) syntax highlighting engine what conventions to use to make the rendered text look pretty.  Common values for `LANGUAGE` are:
+
+  * `bash`: shell scripting
+  * `c`: C source code
+  * `text`: plain text -- no highlighting (but still add line numbers)
+  * `make`: Makefiles
+  * `python`: Python
+  * `ini`: INI-style files
+
+The FAQ engine will convert this to a `<code>`-based environment, but also set the background and an enclosing text box (similar to what Github does for multi-line 3-single-quote sections), add line numbers, and add syntax highlighting.
+
+Meaning: avoid `<code>` and `</code>` directly -- use `<geshi LANGUAGE>` and `</geshi>`.
 
 Linking to on-site URLs
 -----------------------
