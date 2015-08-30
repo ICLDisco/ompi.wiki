@@ -62,8 +62,6 @@ listed by project.
 | common | libfabric | Intel | active |
 | memchecker | valgrind | HLRS? | unmaintained |
 | memchecker | base | project | unmaintained |
-| dstore | hash | project | active |
-| dstore | base | project | active |
 | sec | basic | INTEL | maintenance |
 | sec | munge | INTEL | active |
 | sec | keystone | INTEL | maintenance |
@@ -192,9 +190,6 @@ listed by project.
 | fbtl | posix | UH | active |
 | fbtl | plfs | UH | active |
 | fbtl | base | UH | active |
-| pubsub | orte | INTEL | maintenance |
-| pubsub | pmi | INTEL | maintenance |
-| pubsub | base | INTEL | maintenance |
 | osc | sm | LANL | maintenance |
 | osc | rdma | LANL | active? |
 | osc | portals4 | SNL | active |
@@ -212,8 +207,6 @@ listed by project.
 | pml | cm | SNL | maintenance |
 | pml | crcpw | nobody | unmaintained |
 | pml | base | project | active |
-| dpm | orte | INTEL | maintenance |
-| dpm | base | INTEL | maintenance |
 | topo | basic | UTK | maintenance |
 | topo | example | UTK | maintenance |
 | topo | base | UTK | maintenance |
