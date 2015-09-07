@@ -8,7 +8,7 @@ Open MPI now requires a C99 compiler, in which `<stdint.h>` is required.  As suc
 
 [If the format is in quotes (for example, `"%d"`) it can be included directly in the format string, but if it is not (`PRId32`, it should be concatenated by the preprocessor, with a leading `"%"`.  For example:
 ```C
-#include <stdint.h>
+#include <inttypes.h>
 
 uint32_t foo = 1;
 long bar = 1;
