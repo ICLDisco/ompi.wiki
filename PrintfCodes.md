@@ -4,7 +4,7 @@ Using the proper escape codes for printf()-like functions
 
 Here is a list of the format types you should use for various types common in Open MPI.  
 
-Open MPI now requires a C99 compiler, in which `<stdint.h>` is required.  As such, all the escape sequences below are guaranteed to be available.
+Open MPI now requires a C99 compiler, in which `<inttypes.h>` is required.  As such, all the escape sequences below are guaranteed to be available.
 
 [If the format is in quotes (for example, `"%d"`) it can be included directly in the format string, but if it is not (`PRId32`, it should be concatenated by the preprocessor, with a leading `"%"`.  For example:
 ```C
