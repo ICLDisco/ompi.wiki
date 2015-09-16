@@ -94,7 +94,6 @@ listed by project.
 | --- | --- | --- | --- |
 | oob | tcp | INTEL | maintenance |
 | oob | alps | LANL | active |
-| oob | usock | INTEL | maintenance |
 | oob | ud | MELLANOX | maintenance |
 | oob | base | project | maintenance |
 | rtc | hwloc | INTEL | maintenance |
