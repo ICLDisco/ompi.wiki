@@ -190,7 +190,7 @@ listed by project.
 | fbtl | plfs | UH | active |
 | fbtl | base | UH | active |
 | osc | sm | LANL | maintenance |
-| osc | rdma | LANL | active? |
+| osc | rdma | LANL | active |
 | osc | portals4 | SNL | active |
 | osc | pt2pt | LANL | active |
 | osc | base | LANL | active |
