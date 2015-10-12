@@ -15,3 +15,7 @@ The location will be in Dallas, TX, USA at the IBM facilities.  More details to 
 Coppell, Texas 75019
 
   We've been told there are a number of hotels that will shuttle both to/from DFW and the IBM Innovation Center.  Geoff Paulsen is working on a list now, and will update once he has a list of hotels.
+
+## Suggested topics:
+
+* Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
