@@ -1,8 +1,6 @@
 Jan/Feb 2015 OMPI Developer's Meeting
 =====
 
-Developers:
-
 [Per the Doodle poll](http://doodle.com/poll/fzr9vebqpsh37ii6), we're looking at **February 23-25 (Tue-Thu)**.  IBM is trying to reserve space at their facility.  If they can do that, we'll be locked in to that week.
 
 The goal would be to start first thing Tuesday morning (9am), and go until early afternoon Thursday.  Some people will be able to fly out Thursday afternoon; others can fly out Friday morning.
