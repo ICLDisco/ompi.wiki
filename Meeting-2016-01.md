@@ -5,6 +5,10 @@ Developers:
 
 [Per the Doodle poll](http://doodle.com/poll/fzr9vebqpsh37ii6), we're looking at **February 23-25 (Tue-Thu)**.  IBM is trying to reserve space at their facility.  If they can do that, we'll be locked in to that week.
 
+The goal would be to start first thing Tuesday morning (9am), and go until early afternoon Thursday.  Some people will be able to fly out Thursday afternoon; others can fly out Friday morning.
+
+Location:
+
 * [IBM Dallas Innovation Center web site](https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview)
 * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
 * Street address: 1177 South Beltline Road, Coppell, Texas 75019 USA
