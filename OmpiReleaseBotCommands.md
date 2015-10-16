@@ -73,4 +73,4 @@ Here's the tokens that OMPIBot recognizes:
   * Or if you specify a user that cannot be assigned to the issue
 * Label, milestone, and username matching is all case-insensitive
   * E.g., `bot:label:Reviewed` is equivalent to `bot:label:reviewed` (regardless of whether the actual Github label is actually `reviewed`, `Reviewed`, or even `REVIEWED`).
-* The OMPIBot typically reacts to each submission within a few seconds.  If more than 5 minutes goes by and the OMPIBot doesn't act, let @jsquyres and @ggouaillardet know.
+* The OMPIBot typically reacts to each submission within a few seconds.  If more than 5 minutes goes by and the OMPIBot doesn't act, let [@jsquyres](https://github.com/jsquyres) and [@ggouaillardet](https://github.com/ggouaillardet) know.
