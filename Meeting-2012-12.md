@@ -68,20 +68,16 @@ Notes:
   * Non-blocking collectives / communicator creation
     * Discussion about how to implement the non-blocking communicator creation.  We ran into some fairly serious problems in design, because we allow communication during collective creation
     * **Jeff** is going to update this piece later.
-
- * long discussion about MPIT
+  * long discussion about MPIT
     * **Nathan** will keep working on this
-
- * long discussion about ORCA
+  * long discussion about ORCA
    * Remove this as a layer, and move to a framework in OMPI
    * static framework a la libevent
    * **Geoffray** is going to work on this in his bitbucket
-
- * linking
+  * linking
    * **Jeff** will make the wrapper compilers recognize static
    * **Brian** will do --with-orte, .... (i have this in a picture)
-
- * moving the BTL's down to OPAL
+  * moving the BTL's down to OPAL
     * Issues:
        1. naming (ompi_proc_t)
        1. initialization
