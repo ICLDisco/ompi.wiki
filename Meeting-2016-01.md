@@ -13,8 +13,12 @@ Location:
 
 We've been told there are a number of hotels that will shuttle both to/from DFW and the IBM Innovation Center.  Geoff Paulsen (@gpaulsen) is working on a list now, and will update once he has a list of hotels.
 
-## Planned attendees
-  * Ralph Castain
+Attendees
+-----
+
+Local attendees:
+ 1. Jeff Squyres - Cisco
+ 1. Ralph Castain - Intel
 
 ## Suggested topics:
 
