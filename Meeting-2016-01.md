@@ -1,4 +1,4 @@
-Jan/Feb 2015 OMPI Developer's Meeting
+Jan/Feb 2016 OMPI Developer's Meeting
 =====
 
 [Per the Doodle poll](http://doodle.com/poll/fzr9vebqpsh37ii6), we're looking at **February 23-25 (Tue-Thu)**.  IBM is trying to reserve space at their facility.  If they can do that, we'll be locked in to that week.
