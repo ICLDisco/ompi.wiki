@@ -14,6 +14,10 @@
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
+* Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
+   *
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
+   *
 
 ### Review Master?
 
