@@ -55,10 +55,22 @@
       * Not really a blocker then, the blocker would be, ensure that we got rid of non-srq mode.
          * Nathan will review old email and code.
          * Anywhere we have free_list_wait, we get into infinite loops.
-   * Debugger attachment issue
+   * Debugger attachment issue broken on master and 2.x branch
+      * Processes don't progress until debugger progresses, which can't attach until proctable has been created.
+      * Some debuggers provide a flag that they turn on when they're attached.
+      * So we added code that rank0 won't progress until it gets an RML message from mpirun saying that debuger has attached to mpirun.
+         * So with PMI-x we removed that RML message, which we only need for this.
+      * Ralph is proposing we use PMI-x error handling to get this message.
+         * Problem is that PMI-x error hanlding code is in PMI-x 1.2.0, but Master / 2.0 is currently at 1.1.2.
+      * This is an issue tagged somewhere else.  Might be on the Totalview side.
+      * QUESTION: SHOULD we update PMI-x on master / 2.0 branch to be PMI-x 1.2.0?
+      * Jeff's been using DDT, but we missed that we broke totalview.
+         * Totalview still uses MPIR_Being_deubugged.
+         * two different ways to tell MPI implementation that we're being debugged.
+      * Ralph will try to setup a time on Doodle to further discuss.
+
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    * 
-* QUESTION: PMIx 1.1.2 vs 1.2.0 for OMPI 2.0 release
 
 ### RFCs
 * RFC: remove embedded libevent and hwloc
