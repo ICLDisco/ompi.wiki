@@ -45,15 +45,31 @@
       * He thinks he can come up with a solution in the January time frame.
       * If we start to use PMI-x for the debugger, then the proc could tell a resource manager that they want to be debugged.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-
-
-### Review Master?
+   * One of us will go through ALL Issues for 2.0.0 to ask if they can be moved out to future release, or apply blocker status.
+   * RFC on embedded PMIx version handling
+   * RFC process wiki page?
 
 ### MTT status:
-*
-
+* should add MPICH tests to nightly tests to improve 
+   * still a lot of failures on nvidia test cluster... still in transition.
+   * Couple of errors on Jeff's cluster, not worth worrying about yet in Comm Dup stuff. KNOWN
+   * Geoffrey Vallee has a cluster that is almost ready to add.  Right now it's just -in trial.
+      * Geoffrey found 
+      * next year will add new clusters in lab.
+   * Ralph has a new cluster that he's working to get added to Jenkins.
+ 
 ### Status Updates:
-*
+* LANL - Not Present
+* Houston 
+   * Edgar ran a number of performance numbers.
+   * Also ran into Issue #1191.  Since Mid November.  Issue #1191
+* HLRS - Not Present
+* IBM -
+   * working on: supporting multiple versions of LSF at runtime (rather than build time)
+   * setting up internal git mirror.
+   * running internal code scans on master branch.
+   * Dave's ompi_comm_info work
+   * like to use new RTC process for init / finialize vendor components (licensing)
 
 ---
 ### Status Update Rotation
