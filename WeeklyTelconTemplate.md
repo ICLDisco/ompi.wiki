@@ -9,18 +9,18 @@
 
 ---
 ## Agenda
-1. Review 1.10
+### Review 1.10
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.2>
+
+### Review 2.0.x
+* Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
+
+### Review Master?
+
+### MTT status:
 *
 
-1. Review 2.0.x
-*
-
-1. Review Master?
-
-1. MTT status:
-*
-
-1. Status Updates:
+### Status Updates:
 *
 
 ---
