@@ -2,13 +2,12 @@
 ---
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
-
 ## Attendees
----
 * 
 * 
 * 
 
+---
 ## Agenda
 1. Review 1.10
 *
@@ -29,3 +28,6 @@
 1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, HLRS, IBM
+
+---
+### Back to 2015 [[WeeklyTelcon-2015]]
