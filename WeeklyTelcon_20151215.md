@@ -85,7 +85,7 @@
    * Ralph did you try Group changes to see if it fixes your MTTs?  PR #829 on release.
 
 ### RFCs
-* RFC: remove embedded libevent and hwloc
+* RFC: remove embedded libevent and hwloc (see above under 2.0.x section)
 
 ### Development Tips
 * Protip - You can add "Fixes: ISSUE#" to PR, then when PR is merged, it will close the issue.
