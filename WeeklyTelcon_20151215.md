@@ -68,9 +68,21 @@
          * Totalview still uses MPIR_Being_deubugged.
          * two different ways to tell MPI implementation that we're being debugged.
       * Ralph will try to setup a time on Doodle to further discuss.
+* RFC: remove embedded libevent and hwloc
+   * PMI-x also linking against libevent, so when it's internal to OMPI, some symbols come from internal and some come from external linkage.
+   * When we build OMPI AND PMI-x both against external libevent and hwloc, then everything works.
+      * Nathan, Do we rename EVERY name in INTERNAL?  Ralph YES, renamed EVERYTHING and still doesn't work.
+   * Packagers keep asking to take out embedded versions.
+      * If we do that, we need to tighten up our libevent and hwloc version testing.
+      * Can we test if libevent has treading on?  We do that NOW with external libevent usage.
+   * Howard likes this in general, but sees how sysadmins or MAC users won't like having to download other packages.
+   * PROPOSAL - in configure if you say with-external-pmix then you have to have the other two external.
+      * Ralph will add this to 2.0 branch with configure logic
 
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-   * 
+   * Ryan and Todd fixing some portals disconnect between 2.0 and master.
+   * some I collectives for Nathan. - DONE
+   * Ralph did you try Group changes to see if it fixes your MTTs?  PR #829 on release.
 
 ### RFCs
 * RFC: remove embedded libevent and hwloc
@@ -83,10 +95,35 @@
 ### Review Master?
 
 ### MTT status:
-* Travs testing
+* Jenkins runs being done at Nersk.  So, that means we're down to one slave node on LANL, so turning Jenkins test off tomorrow.
+* Used to always have 2 systems, so it was balancing between dhopper and edison.  Edison down for 4 weeks.
+* Ralph now has a static IP port on firewall.
+   * Howard is specifically using Cray software stack.
+* Travis testing <https://docs.travis-ci.com/user/pull-requests>
+   * Jeff checked it out, created a PR.
+   * Travis seems easier then Jenkins.  Upgrading Jenkins is harder.  And GITHUB plugin for Jenkins not great.
+      * Ralph concerned that it came out of nowhere.
+   * Very simple, just Make tests.
+      * Intel played with it, but walked away from it, because it would kick back and say that something's wrong, but since we don't have access to the system, then just play wack-a-mole.  Eat up time trying to get a commit out.
+   * Howard - The travis that jeff setup, is very open can look at logs.
+      * Want to look at entire log file.  Need to go to right side to open it up.
+   * Travis is taking a long time today, because of server maintenance.
+   * Ryan has a VM identical to Travis machine, so he can rapidly compile it and send it up to Travis.
+      * So if we do this, then Travis doesn't do anything useful.
+   * wack-a-mole problem is just the nature of the way we do testing, and we don't all have access to machine.
+   * The drawback to Travis is that we don't have an owner.
+   * Howard - Travis is MUCH faster if we use containers.  We need to look into that.
+      * Ryan didn't see much time different.
+   * MAC-OS X - Still need some coverage here.
+   * We'll try using Travis for a while, and see "how bad is it".
+      * Bad failures aren't useful.
+      * if it continue to take over an hour, just to play wack-a-mole, very frustrating.
+      * We're using legacy mode, and over time this might be an issue.
 
 ### Status Updates:
-*
+* Didn't get to these this week.
+
+### NO MEETING NEXT WEEK (12/22/2015)
 
 ---
 ### Status Update Rotation
