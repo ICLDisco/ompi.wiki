@@ -8,4 +8,6 @@ Weekly Telcon Upcoming Agenda
 
 Weekly Telcon Meeting Minutes (2015)
 ====================================
+* [[WeeklyTelcon_20151208]]
+* [[WeeklyTelcon_20151215]]
 
