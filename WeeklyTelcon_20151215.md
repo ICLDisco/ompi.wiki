@@ -31,26 +31,47 @@
       * Oneline change, and will bring it over soon.
    * Subarray 1191 on master.  Jeff hasn't been following.
       * Need to fork off to George.
+   * Edgar - Email about ROMIO / Luster issue
+      * Issue is fixed in OMPIO Master, but not on 1.10.  1.10 OMPIO is vastly out of sync with Master.
+      * QUESTION: should we update OMPIO on 1.10?
+         * Some changes in the Framework stuff, but if we pull it over it will drag a lot of other items.
+         * DECISION: Lets NOT update OMPIO on 1.10.x for now, encourage people to 
 * After these are done will roll an RC later this week.
 
 ### Review 2.0.x 
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   *
+   * PMIx is Howards #1 blocker right now.  We need to decide what we want to do.
+      * Putting off supporting external PMIx in Release Canidate.
+          * Distros won't pick it up if we don't support it in 2.0.0
+      * What can we do with PMI-x for 2.0 RC?
+         * Ralph - It's relatively clean.  Ralph will pull Master 1.1.2 over to OMPI 2.0 branch later today.
+   * News and shlib version stuff.
+      * Howard will do News, and share with others to review.
+   * Addprocs == 0 discovery.
+      * Running out of resources in a different way.
+      * Only happens with perpair Queues in openib.
+         * Thought we'd gotten rid of those years ago, no performance advantage.
+      * Not really a blocker then, the blocker would be, ensure that we got rid of non-srq mode.
+         * Nathan will review old email and code.
+         * Anywhere we have free_list_wait, we get into infinite loops.
+   * Debugger attachment issue
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-   *
+   * 
 * QUESTION: PMIx 1.1.2 vs 1.2.0 for OMPI 2.0 release
 
 ### RFCs
 * RFC: remove embedded libevent and hwloc
-> o  PMIx 1.1.2 vs 1.2.0 for OMPI 2.0 release
-> o Debugger attachment issue
-> o Travs testing
+
+### Development Tips
+* Protip - You can add "Fixes: ISSUE#" to PR, then when PR is merged, it will close the issue.
+   * Yes it works across github repos.
+* Howard, When creating a downstream PR, they add a 
 
 ### Review Master?
 
 ### MTT status:
-*
+* Travs testing
 
 ### Status Updates:
 *
