@@ -12,9 +12,15 @@ Location:
 * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
 * Street address: 1177 South Beltline Road, Coppell, Texas 75019 USA
 
-Map of possible Hotels:
+
+Map of Hotels:
+* These 3 Blue hotels offer shuttles both to/from IBM site AND the DFW International Airport:
+   * Sheraton Grand Hotel (972-929-8400) - 4440 West John W Carpenter Freeway, Irving, TX 75063, USA
+   * Holiday Inn Express (972-929-4499) - 4550 West John W Carpenter Freeway, Irving, TX 75063, USA
+   * Hampton Inn (972-471-5000) - 1750 TX-121, Grapevine, TX 76051, USA
 * <https://www.mapcustomizer.com/map/IBM%20IIC%20and%20Hotels%20-%20Map2?utm_source=share&utm_medium=email>
-* 
+* NOTE: We stopped calling after we found 3 hotels that offered shuttles BOTH to the IBM site, and to the airport.
+
 
 Attendees
 -----
