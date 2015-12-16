@@ -46,3 +46,6 @@ Local attendees:
    * What would be better is if the frameworks themselves could declare what their dependencies are.  E.g., if the application initializes the ABC framework, the ABS framework should be able to realize that it requires the DEF framework to be initialized first.  This could possibly be done with a registration-based system.  E.g., in the first few lines of framework open and/or init, it can call something like `opal_register_framework_dependency("ABC", "DEF")`.  Components could even do the same thing; for example, the ob1 PML needs the BTL framework, so it could call `opal_register_component_dependency("pml", "ob1", "btl")`... or something like this).
    * At this meeting, we'd like to discuss the possibilities for such a system, and sketch out what the API should be.
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`.
+1. Ralph: Further cleanup of the code base for project separation
+   * Split autogen.pl and configure.ac by project?
+   * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
