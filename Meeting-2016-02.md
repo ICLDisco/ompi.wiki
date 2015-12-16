@@ -12,7 +12,9 @@ Location:
 * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
 * Street address: 1177 South Beltline Road, Coppell, Texas 75019 USA
 
-We've been told there are a number of hotels that will shuttle both to/from DFW and the IBM Innovation Center.  Geoff Paulsen (@gpaulsen) is working on a list now, and will update once he has a list of hotels.
+Map of possible Hotels:
+* <https://www.mapcustomizer.com/map/IBM%20IIC%20and%20Hotels%20-%20Map2?utm_source=share&utm_medium=email>
+* 
 
 Attendees
 -----
