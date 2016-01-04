@@ -31,6 +31,7 @@ Attendees:
  1. Edgar Gabriel - UHouston
  1. Stan Graves - IBM
  1. Geoff Paulsen - IBM
+ 1. Perry Schmidt (in and out) - IBM
 
 ## Suggested topics:
 
