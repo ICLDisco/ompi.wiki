@@ -3,8 +3,8 @@ Feb 2016 OMPI Developer's Meeting
 
 Dates:
 
-* Start: 9am Tuesday, February 23, 2015
-* Finish: 1pm Thursday, February 25, 2015
+* Start: 9am Tuesday, February 23, 2016
+* Finish: 1pm Thursday, February 25, 2016
 
 Location:
 
