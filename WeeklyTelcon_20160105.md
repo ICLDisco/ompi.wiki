@@ -22,6 +22,10 @@
 ### Review Master
 * [Discuss OpenIB Progression - Issue 1252](https://github.com/open-mpi/ompi/issues/1252)
 
+### General Discussion
+* Debian/Ubuntu package support
+* NAG Fortran support
+
 ### MTT status:
 *
 
