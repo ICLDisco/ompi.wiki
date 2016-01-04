@@ -29,6 +29,7 @@ Local attendees:
  1. Jeff Squyres - Cisco
  1. Ralph Castain - Intel
  1. Edgar Gabriel - UHouston
+ 1. Stan Graves - IBM
 
 ## Suggested topics:
 
