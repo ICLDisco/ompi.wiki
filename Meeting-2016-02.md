@@ -25,11 +25,12 @@ Map of Hotels:
 Attendees
 -----
 
-Local attendees:
+Attendees:
  1. Jeff Squyres - Cisco
  1. Ralph Castain - Intel
  1. Edgar Gabriel - UHouston
  1. Stan Graves - IBM
+ 1. Geoff Paulsen - IBM
 
 ## Suggested topics:
 
