@@ -11,12 +11,18 @@
 * Nathan Hjelm
 * Sylvain Jeaugey
 * Todd Kordenbrock
-
+* Ralph C.
 
 ---
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.2>
+* Looks good in MTT world.
+   * Jeff's cluster had some timeouts on 10.10 network (no route to house), maybe cluster config.  Ignore for now.  Weird that no route should FAIL, not timeout.  TCP BTL.  Maybe multirail issue.  inf. loop rather than fail. 
+   * Don't block 1.10 release since probably not common use case.
+* Paul found some issues.
+* NAG fortran support configuree isn't right.
+   * NOT a regression (in 1.8).  Do we care if this is a blocker?
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
