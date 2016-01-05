@@ -3,9 +3,15 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Jeff Squyres
+* Brad Benton
+* Edgar Gabriel
+* Geoffrey Vallee
+* Geoff Paulsen
+* Nathan Hjelm
+* Sylvain Jeaugey
+* Todd Kordenbrock
+
 
 ---
 ## Agenda
