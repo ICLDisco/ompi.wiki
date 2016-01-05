@@ -38,20 +38,42 @@
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
    *
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-   *
+   * Howard is out, but talked to Jeff.
+   * Would like to close the door on new features, and focus on bugfixes.
+   * Mellanox has finished UCX to take advantage of Modex Stuff.  Will be adding to 2.0 branch soon.
+   * Nathan has a bugfix.  Can't run at powers of two ORTEDs now.
+   * Debugger Attach - DDT works, because it uses a different mechanism.
+      * Options are to restore RML, and bringing back usock component soley for the one time a single message is sent to rank 0.
+      * Or use PMI-x notification system.
+      * Consensus was to move forward to PMI-x.   Ralph is moving forward integrating this.
+   * PMI-x 1.1.2 in 2.0 branch now.  Would need PMI-x 1.2 in OMPI.
+      * Geoff Paulsen will see if we can get some of Dave Solt's time to help expidite this.
+   * Discuss OpenIB Progression - Issue 1252](https://github.com/open-mpi/ompi/issues/1252)
+      * Network attomics are not neccisarily visible / interchangable with CPU atomics.
+      * progress issue.  Nathan proposed to add a decay function to progress function dispatch to naturally let components that are not progressing anything, lower in priority.
 
 ### Review Master
-* [Discuss OpenIB Progression - Issue 1252](https://github.com/open-mpi/ompi/issues/1252)
+* 
 
 ### General Discussion
 * Debian/Ubuntu package support
-* NAG Fortran support
+   * Ubuntu doesn't have a maintainer anymore for Open MPI.  Packaged not officially "orphaned"
+   * Then when it gets adopted, we could adopt it.  Nathan has been
+   * Old maintainer has a repo, and a bunch of patches, which no one in community has ever looked at.
+   * Sent directions to Ralph on his directions, but quite complex.
+   * Send request that the package get correctly orphaned. 
+   * Geoffrey Vallee willing to pickup official maintainer.  
 
 ### MTT status:
 *
 
 ### Status Updates:
-*
+* Cisco - nothing OMPI specific to report.  Please go sign up for face to face on wiki.
+* ORNL - MTT - running.  Announced today that they'd be picking up Debian Package maintance of Open MPI.
+* NVIDIA - got MTT back to normal or close to that.
+ Couple of things failing when enabling GPU Direct RDMA.  Has something to do with Atomic operations. 
+   * Can turn off atomic operations via MCA parameter.  Look at bit flags in OMPI_INFO BTL openib 
+   * Turn off the Fetching ops and atomic ops (find bit values, calculate new flags without bits and reset)
 
 ---
 ### Status Update Rotation
