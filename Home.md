@@ -42,7 +42,7 @@ Development Documents
 
 Weekly Telcon Agendas / Meetings
 ================================
-* [[Weekly Telcon - 2016|WeeklyTelcon-2016]]   [[OLD|WeeklyTelcon-2015]]
+* [[Weekly Telcon - 2016|WeeklyTelcon-2016]]
 
 Engineering / developer meetings
 ================================
@@ -141,3 +141,8 @@ Runtime environment
   * [[List of current frameworks and what they do, and diagram of how they interact|OrteFrameworks]]
   * [[Sample use cases showing how frameworks are used|OrteUseCases]]
 * [[ORTE Scalability Plan and Measurements|ORTEScalabilityTesting]]
+
+Archive Weekly Documents
+========================
+
+* [[Weekly Telcon 2015|WeeklyTelcon-2015]]
