@@ -32,6 +32,7 @@ Attendees:
  1. Stan Graves - IBM
  1. Geoff Paulsen - IBM
  1. Perry Schmidt (in and out) - IBM
+ 1. Dave Solt - IBM
 
 ## Suggested topics:
 
