@@ -34,6 +34,7 @@ Attendees:
  1. Perry Schmidt (in and out) - IBM
  1. Dave Solt - IBM
  1. Brice Goglin - Inria
+ 1. Howard Pritchard - LANL
 
 ## Suggested topics:
 
