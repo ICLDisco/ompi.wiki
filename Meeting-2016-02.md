@@ -64,3 +64,4 @@ Attendees:
 1. Howard: features for 2.1.  
    * OpenMP/OpenMPI interop
 1. Timeframe for forking 3.0?
+1. Git etiquette
