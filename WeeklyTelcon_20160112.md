@@ -74,16 +74,27 @@
 * PR 1118 - mpull rewrite should be ready to go, but want George to look at make comments.  Probably one of first 2.1 requests after into master.
 * PR 1296 - PMI-x - spreading changes from PMI-x across non-PMI-x infrastructure.  Is that OKay?
    * This is just making changes in GLUE that is OMPI specific.
+   * Should this go into 2.0.0?  Yeah, plugs leaks, but minor.. still good.
+* 1290 - OPAL HOTEL problem.  Do we need to get this into 2.0 as well?
+   * Definately needs to go into 2.0.0.  Jeff is using it in 1.10.  Definately needs to make 2.0.0
+* PR 1278 - Nathan might want to look at.  Giles fixing derived datatypes in one-sided.
+   * Nathan says it looks okay.  Perfectly reasonable to use two different sets of tags.
+   * Absolutely a 2.0.0 bug as well.
+   * Nathan will merge it, and open the PR.
+* 
 
 ### Status Updates:
-* Mellanox
-* Sandia
-* Intel
+* Mellanox -
+* Sandia - Ryan, working on getting some bug fixes for 2.0.  No major issues 
+* Intel - Working on MTT re-write.  Trying to track down error notification thing.  not much cycles.
+   * re-writing client in python, and make it more pluggable.  and extending feature set, to handle broader range of stages.
+   * Josh has been working on reporter side (last 6 months) with some students.  Thinking about more flexible architecture.
+      * rest interface around database, to support Python, and more flexible javascript reporter.  Hopefully get that to a stage where people can play with.
 
 ---
 ### Status Update Rotation
 1. Mellanox, Sandia, Intel
-1. LANL, Houston, HLRS, IBM
+1. LANL, Houston, IBM
 1. Cisco, ORNL, UTK, NVIDIA
 
 ---
