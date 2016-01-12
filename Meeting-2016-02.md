@@ -35,6 +35,7 @@ Attendees:
  1. Dave Solt - IBM
  1. Brice Goglin - Inria
  1. Howard Pritchard - LANL
+ 1. George Bosilca - UTK
 
 ## Suggested topics:
 
