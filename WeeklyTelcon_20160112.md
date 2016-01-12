@@ -76,8 +76,9 @@
    * Nathan will merge it, and open the PR.
 
 ### Status Updates:
-* Mellanox - (via email update after the meeting) 
+* Mellanox - (via email update after the meeting)  
 > We are just now preparing the patch to open a PR. We’ve just finished testing this morning and got the ‘OK’ from UCX folks to open a PR. Sorry for the delay, we just wanted to be sure all the ‘t’s were crossed and ‘I’s dotted before submission.
+   * https://github.com/open-mpi/ompi-release/pull/891
 * Sandia - Ryan, working on getting some bug fixes for 2.0.  No major issues 
 * Intel - Working on MTT re-write.  Trying to track down error notification thing.  not much cycles.
    * re-writing client in python, and make it more pluggable.  and extending feature set, to handle broader range of stages.
