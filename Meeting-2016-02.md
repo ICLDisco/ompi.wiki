@@ -69,3 +69,10 @@ Attendees:
    * ...add your own favorite features here...
 1. What should be our timeframe for forking for v3.0.0?
 1. Git etiquette: should we start doing "git standard" first-lines in commit messages?
+1. PMIx
+   * Fault response APIs - definition, requests
+   * Information request APIs - definition, requests
+   * If/how we integrate the above into OMPI
+1. Routing framework
+   * What does this morph into as we move to OFI/BTLs under RML?
+   * What happens to RML resilience, which currently flows through the routed framework?
