@@ -64,7 +64,8 @@ Attendees:
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
-1. Howard: features for 2.1.  
-   * OpenMP/OpenMPI interop
-1. Timeframe for forking 3.0?
-1. Git etiquette
+1. Howard: let's start discussing the features we want for v2.1.0.
+   * OpenMP/Open MPI interop
+   * ...add your own favorite features here...
+1. What should be our timeframe for forking for v3.0.0?
+1. Git etiquette: should we start doing "git standard" first-lines in commit messages?
