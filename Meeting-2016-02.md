@@ -37,6 +37,7 @@ Attendees:
  1. Howard Pritchard - LANL
  1. George Bosilca - UTK
  1. Takahiro Kawashima - Fujitsu
+ 1. Shinji Sumimoto - Fujitsu
 
 ## Suggested topics:
 
