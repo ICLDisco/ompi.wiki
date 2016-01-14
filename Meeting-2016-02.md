@@ -38,7 +38,7 @@ Attendees:
  1. George Bosilca - UTK
  1. Takahiro Kawashima - Fujitsu
  1. Shinji Sumimoto - Fujitsu
-
+ 1. Annu Dasari - Intel
 ## Suggested topics:
 
 1. Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
