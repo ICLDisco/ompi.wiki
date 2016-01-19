@@ -45,7 +45,13 @@
       * Edgar Tested on Cray.
    * 894, 890, 900, 901 - Jeff and Howard are good with.  Jeff will merge in.
    * Travis is now being run on 2.0 branch.
-
+   * Issue 1299 - hang - want to get that into 2.0.0 - Nathan can you look at?
+   * Issue 1301 - check max CQ size before creating CQ.  Joshua Ladd will assign it to someone. 
+   * Should start marking these as 2.0.0 blockers.
+   * Issue 1252 - Performance - Nathan going to write a decay function for progression.  Will create a Pull Request and Geoff Paulsen will test.  Last big one, and kind of important.
+   * HWThreads - Ralph has no interest in going backwards to support physical CPUs.  A real mess of switching if it's physical or virtual.
+      * What is the desire?  Recent OS and BIOS seem to get it right.  AMD and Intel seem to be different, and seems to come up.  Generated a TON of confusion among users.
+      * Perhaps Mike has a use case that really demands it.  Ralph will talk with him.
 
 ### Review Master?
 * Edgar's PR into master PR (Try to work around Luster, by switching over to use ROMIO).
