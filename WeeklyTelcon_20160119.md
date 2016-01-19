@@ -64,14 +64,18 @@
    * Issues only show up with 96 procs to hit, which makes debugging more difficult.
 
 ### MTT status:
-*
+* Cisco some timeouts having 
 
 ### Status Updates:
-* LANL 
-* Houston
-* HLRS
-* IBM
-
+* LANL - Nathan - Not much, just trying to see if can find issue for Progress slowdown.  Continue to iterate on RDMA stuff to look for any remaining bugs.
+   * Howard - reviewing PR on 2.0.0.  Backlog of things for Edgar.
+* Houston - New Component he's developed over last few weeks.  Now competative on Cray, but too late for 2.0.0, s
+   dynamic gen 2 - a number of new features unimplemented, but room to grow.
+* HLRS - no update. 
+* IBM - Hired Joshua Hersey.
+   * Working on deciding internally to use GITHUB Enterprise, or GITLAB based approach.
+   * Working with David Solt on first PR, getting process setup for other developers.
+   * Working on writing up RFC proposals.
 ---
 ### Status Update Rotation
 1. LANL, Houston, HLRS, IBM
