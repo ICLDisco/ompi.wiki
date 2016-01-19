@@ -40,8 +40,22 @@
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    * Last week discussed OMPI-IO + Luster slow on 2.0.0 (and master) branches. Discussed making ROMIO default for OMPI on Luster (only).
    * Last week discussed Group Comms weren't working for Comms of powers of 2. Nathan found massive memory issue.
+   * Pull Requests - Several that Jeff, Ralph, or Howard need to review.
+   * PR 896 - not going to help us avoid Luster issue.  Reduce priority of Luster below ROMIO.
+      * Edgar Tested on Cray.
+   * 894, 890, 900, 901 - Jeff and Howard are good with.  Jeff will merge in.
+   * Travis is now being run on 2.0 branch.
+
 
 ### Review Master?
+* Edgar's PR into master PR (Try to work around Luster, by switching over to use ROMIO).
+   * Not sure if issues he's seeing on Cray or on his cluster.  Could be related, but need to get cluster running again.
+   * Wanted to see if any warnings from jenkins.
+   * But running that portion of code on Edgar's cluster, hits many issues.
+   * BTL flags = 305 perf got horrible (used to get better).
+   * did something else change in configure ?  Hitting one issue after another independant of OMPIO.
+   * OMPIO is not finding PFS2 correctly during configure.  Jeff can use screen share with Edgar.
+   * Issues only show up with 96 procs to hit, which makes debugging more difficult.
 
 ### MTT status:
 *
