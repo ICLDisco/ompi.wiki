@@ -39,6 +39,7 @@ Attendees:
  1. Takahiro Kawashima - Fujitsu
  1. Shinji Sumimoto - Fujitsu
  1. Annu Dasari - Intel
+ 1. Nysal Jan K A - IBM
 
 ## Suggested topics:
 
