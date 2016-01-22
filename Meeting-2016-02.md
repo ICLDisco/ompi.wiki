@@ -40,6 +40,7 @@ Attendees:
  1. Shinji Sumimoto - Fujitsu
  1. Annu Dasari - Intel
  1. Nysal Jan K A - IBM
+ 1. Sylvain Jeaugey - NVIDIA
 
 ## Suggested topics:
 
