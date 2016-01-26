@@ -79,3 +79,10 @@ Attendees:
 1. Routing framework
    * What does this morph into as we move to OFI/BTLs under RML?
    * What happens to RML resilience, which currently flows through the routed framework?
+1. TCP OOB component currently takes all IP addresses from all peers and tries to connect to them in order.  If it fails to connect, it will timeout and move on and try the next IP address to the peer -- but it can stall the job for 30-60 seconds (during MPI_INIT) with no real output/feedback to the user, unless `oob_base_verbose` is high.
+   * Can we make this better?
+   * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
+   * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
+   * Or ...?
+1. Discussion that came up on the user list about how to help users ensure that they build Open MPI the way that they think they have built it (e.g., did they really build TM support?): http://www.open-mpi.org/community/lists/devel/2016/01/18497.php
+   * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
