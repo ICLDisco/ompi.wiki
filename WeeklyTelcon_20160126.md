@@ -32,9 +32,13 @@
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   * Nathan's progression decay function progress?
+   1. Issue 1252 - Nathan's progression decay function progress?  Looking at files today.
+      * udcm, openib_error_handler - opal_outputs would be sufficent.
+   1. Issue 1215 - Group Comm Errors thing (Ralph) - Deal with race condition in ORTE collectives.
+      * Launch goes down the tree.  Mutex goes across the tree.  
+      * So possible to receive a modex message before you receive launch message. 
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-* Group Comms weren't working for Comms of powers of 2. (Nathan)? 
+* Group Comms weren't working for Comms of powers of 2. (Nathan)? Fixed.
 * ROMIO default for OMPI on Luster (only) PR 896?
 * 894, 890, 900, 901 - Jeff and Howard are good with. Jeff?
 * Travis Status on 2.0?
