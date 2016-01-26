@@ -60,25 +60,27 @@
 * Nathan is good with 2.0 for 1sided 
 * PR918 - Ralph reviewed on master.  Giles PRed it to 2.0.
 * PR919 - hwloc - Ralph will review
- 
+* PR911 - use correct endpoint.  Just got word from nVidia that this is good.
+* PR917 - Ryan will look at today.  LANL hardware that hits this is going away.  Doesn't affect Aries.  Aries doesn't have get_alignment().  Want this in.
 
 ### Review Master?
 * BTL flags = 305 perf got horrible? Edgar?  Worked around by removing this on his cluster.  Don't understand why. He always used to set it, but now doesn't.
-* OMPIO not finding PDFS2 - configure work Edgar 
-* PR911 - use correct endpoint.  Just got word from nVidia that this is good.
-* PR917 - Ryan will look at today.  LANL hardware that hits this is going away.  Doesn't affect Aries.  Aries doesn't have get_alignment().  Want this in.
+* OMPIO not finding PDFS2 - configure work Edgar is 
+
 
 
 
 
 ### MTT status:
-* Cisco was showing timeouts.
+* Cisco was showing timeouts.  Jeff found 2 things on cluster.  Specific problem couldn't replicate.
+   * not handling OOB on Master or 1.10.  Cisco cluster 4 or 5 IP addresses on each node.  eth0 was down on one node.  Timeout on eth0 was taking quite a while.  Jeff removed those two nodes.  Unusual for real world.  OOB verbosity exposes.
+   * Long running problem, need a good solution.
 
 ### Status Updates:
-* Cisco
-* ORNL
-* UTK
-* NVIDIA
+* Cisco - Been working on Cluster, Release issues with Howard.  have a couple of small scalability improvements for usNIC.
+* ORNL - Not much to report.  Any progress with UBUNTU package ownership?  Geoffroy will look on Saturday.
+* UTK - Not much to report.
+* NVIDIA - Sylvain not much, A user issue not finding CUDA.  User got an error message in log, but job ran fine.
 
 ---
 ### Status Update Rotation
