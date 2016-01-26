@@ -48,13 +48,13 @@
    * Someone can write code to handle OS X / BSD.
 * Issue 1299 - hang (Nathan)?
 * 2.0.0 does not compile on Solaris due to statfs().  Now that we moved to OMPIO, we're now hitting the problem.
+   * Edgar is working on it.  solaris has different number of args and return code.
 * Issue 1301 - check max CQ size before creating CQ. (Josh)?
 * HWThreads - Ralph?  Talk to Mike about use case?
 * Travis Status on 2.0?
 
 ### Review Master?
 * BTL flags = 305 perf got horrible? Edgar?
-* did something else change in configure ? Hitting one issue after another independant of OMPIO.?
 * OMPIO not finding PFS2
 
 ### MTT status:
