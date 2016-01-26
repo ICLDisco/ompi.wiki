@@ -51,18 +51,23 @@
 * Issue 1299 - hang (Nathan)?  Need to go ahead an fix this today.  Giles has patch, Nathan just needs to verify.
 * 2.0.0 does not compile on Solaris due to statfs().  Now that we moved to OMPIO, we're now hitting the problem.
    * Edgar is working on it.  Solaris has different number of args and return code.
-* Issue 1301 - check max CQ size before creating CQ. (Josh)?
+* Issue 1301 - check max CQ size before creating CQ. (Josh)
+   * If it passes Jenkins, happy.  UD OOB (Mellanox runs).  Approved, Pending Jenkins.
 * HWThreads - Ralph?  Talk to Mike about use case?  A commit has been done, and moved to 1.10.
    * Pinged Giles that it should go to 2.0 also.
 * Travis Status on 2.0?
    * Going well.
-
+* Nathan is good with 2.0 for 1sided 
+* PR918 - Ralph reviewed on master.  Giles PRed it to 2.0.
+* PR919 - hwloc - Ralph will review
+ 
 
 ### Review Master?
 * BTL flags = 305 perf got horrible? Edgar?  Worked around by removing this on his cluster.  Don't understand why. He always used to set it, but now doesn't.
 * OMPIO not finding PDFS2 - configure work Edgar 
 * PR911 - use correct endpoint.  Just got word from nVidia that this is good.
-* PR917 - Ryan will look at today.  LANL hardware that hits this is going away.  Doesn't affect Aries.  Aries doesn't have get_alignment().
+* PR917 - Ryan will look at today.  LANL hardware that hits this is going away.  Doesn't affect Aries.  Aries doesn't have get_alignment().  Want this in.
+
 
 
 
