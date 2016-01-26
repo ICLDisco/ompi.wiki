@@ -3,19 +3,30 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Brad Benton
+* Edgar Gabriel
+* Geoffroy Vallee
+* Joshua Ladd
+* Nathan Hjelm
+* Ralph Castain
+* Ryan Grant
+* Sylvain Jeaugey
+* Todd Kordenbrock
 
 ---
 ## Agenda
 ### Review 1.10
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.2>
-* Need to verify that library versions are still correct?
-* MTT tests?
-* MPI_Abort investigation (Ralph)?
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* 1.10.2 went out the Door.
+* Already have a bug (Giles) Ralph fixed.
+* Another bug Fortran - broken F08 bindings (Jeff) saw late last night.
+   * If it's broken, how did it pass testing?  Jeff needs a day or two to dig into.
+* Need to verify that library versions are still correct? -Jeff took care of.
+* MPI_Abort investigation (Ralph)? - Periodically have this issue where MPI_Abort + MTT has some issue.  Perl is suspect, Ralph will look into ruby or another language.
 * 1.10 C Strided mutex lock issue. (Nathan)?
-* High CPU utilization on Async progress thread (Ralph)?
+* High CPU utilization on Async progress thread (Ralph)?  Ralph Fixed... One off 1.10, not in master.  In 1.10.2
 
 
 ### Review 2.0.x
