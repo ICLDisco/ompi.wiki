@@ -41,11 +41,16 @@
 * Group Comms weren't working for Comms of powers of 2. (Nathan)? Fixed.
 * ROMIO default for OMPI on Luster (only) PR 896?
 * 894, 890, 900, 901 - Jeff and Howard are good with. Jeff?
-* Travis Status on 2.0?
+* Issue 1292 - Asked Ralph if this is right way to fix this. (Ralph)
+* Issue 1177 - large message writev, fixed but not merged to master - Test working everywhere but OS X / BSD (George).
+   * OS X / BSD limits large message total size to 32K?
+   * Not going to fix for 2.0.0
+   * Someone can write code to handle OS X / BSD.
 * Issue 1299 - hang (Nathan)?
+* 2.0.0 does not compile on Solaris due to statfs().  Now that we moved to OMPIO, we're now hitting the problem.
 * Issue 1301 - check max CQ size before creating CQ. (Josh)?
 * HWThreads - Ralph?  Talk to Mike about use case?
-
+* Travis Status on 2.0?
 
 ### Review Master?
 * BTL flags = 305 perf got horrible? Edgar?
