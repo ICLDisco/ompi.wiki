@@ -67,10 +67,6 @@
 * BTL flags = 305 perf got horrible? Edgar?  Worked around by removing this on his cluster.  Don't understand why. He always used to set it, but now doesn't.
 * OMPIO not finding PDFS2 - configure work Edgar is 
 
-
-
-
-
 ### MTT status:
 * Cisco was showing timeouts.  Jeff found 2 things on cluster.  Specific problem couldn't replicate.
    * not handling OOB on Master or 1.10.  Cisco cluster 4 or 5 IP addresses on each node.  eth0 was down on one node.  Timeout on eth0 was taking quite a while.  Jeff removed those two nodes.  Unusual for real world.  OOB verbosity exposes.
@@ -81,7 +77,17 @@
 * ORNL - Not much to report.  Any progress with UBUNTU package ownership?  Geoffroy will look on Saturday.
 * UTK - Not much to report.
 * NVIDIA - Sylvain not much, A user issue not finding CUDA.  User got an error message in log, but job ran fine.
+   * Looking at some error
 
+### New items (dev list discussions, RFCs, etc)
+* Discussion about configure summary at end of configure?
+   * 67 Frameworks and over 200 components.
+   * 6 Major Frameworks: RAZ, PLM, PML, MTL, BTL, OOB.
+      * Could someone moch up what they'd like to see.
+   * Leary of runtime environment.  Moab on top of SLURM, then there are env vars that are not job related.
+   * ompi_info to lookup how it was built.
+   * --with behavior to help also.
+   * Decided to add to Feb Face2Face.
 ---
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
