@@ -31,7 +31,11 @@
    * This feels like an enhancement, and is likely to be deferred to v2.1.0 (we're feature complete for v2.0.0)
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
 * Need a 2.0 PR filed for [[F08 bindings commit|https://github.com/open-mpi/ompi/commit/704f14f91e881e40e898a737e6049928a59ab994]]
-
+* Do we need a PR against 2.0 for Orte OOB fix [[Issue 1301|https://github.com/open-mpi/ompi/issues/1301]]
+   * Master commit: https://github.com/artpol84/ompi/commit/39bbfdda9cf257cb90fb2265471e2a4d2851dea8
+* OMPIO default issues (Edgar)
+   * Solaris wasn't building?
+   * 
 ### Review Master?
 
 
