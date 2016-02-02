@@ -22,8 +22,7 @@
    * Unless someone needs someone faster, next cycle will probably be April.
    * [[Issue 1323|https://github.com/open-mpi/ompi/issues/1323]] - F08 bindings
       * Fixed by master [[F08 bindings commit|https://github.com/open-mpi/ompi/commit/704f14f91e881e40e898a737e6049928a59ab994]] - [[PR 937|https://github.com/open-mpi/ompi-release/pull/937]]
-   * 1.10 C Strided mutex lock issue. (Nathan)?
-   * MPI_Abort MTT - possibly perl, Ralph investigate other languages?
+   * 1.10 C Strided mutex lock issue. (Nathan) - ask again next week.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
@@ -45,6 +44,7 @@
 * Jeff filed a [[PR 936|https://github.com/open-mpi/ompi-release/pull/936]] for [[F08 bindings commit|https://github.com/open-mpi/ompi/commit/704f14f91e881e40e898a737e6049928a59ab994]]
 * Do we need a PR against 2.0 for Orte OOB fix [[Issue 1301|https://github.com/open-mpi/ompi/issues/1301]]
    * Master commit: https://github.com/artpol84/ompi/commit/39bbfdda9cf257cb90fb2265471e2a4d2851dea8
+   * No, already Fixed on 2.0.
 * OMPIO default issues (Edgar)
    * Solaris wasn't building?  Should be fixed.  Went into 2.x branch.
    * Still working on component, but not coming into 2.0.  Maybe 2.0.1
