@@ -3,9 +3,14 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Edgar Gabriel
+* Geoffroy Vallee
+* Howard
+* Joshua Hursey
+* Joshua Ladd
+* Brad Benton
+* Ralph Castain
+* Todd Kordenbrock
 
 ---
 ## Agenda
