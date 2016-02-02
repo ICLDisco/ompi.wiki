@@ -47,9 +47,9 @@
 
 ---
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, HLRS, IBM
+1. Cisco, ORNL, UTK, NVIDIA
 
 ---
 ### Back to 2016 [[WeeklyTelcon-2016]]
