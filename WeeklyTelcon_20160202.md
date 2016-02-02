@@ -25,6 +25,7 @@
       * I'm about to submit an update; I think we're just in the Ralph-and-Jeff-are-iterating phase
    * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
       * Nathan and Geoff WebX today?
+* [[Issue 1299|https://github.com/open-mpi/ompi/issues/1299]] - Nathan Hang osc pt2pt.
 * [[PR 932|https://github.com/open-mpi/ompi-release/pull/932]] - need a Ralph review.
 * [[PR 922|https://github.com/open-mpi/ompi-release/pull/922]] 
    * This feels like an enhancement, and is likely to be deferred to v2.1.0 (we're feature complete for v2.0.0)
