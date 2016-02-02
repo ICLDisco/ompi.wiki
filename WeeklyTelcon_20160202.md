@@ -21,6 +21,10 @@
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
    * [[PR 927|https://github.com/open-mpi/ompi-release/pull/927]] - need a Ralph review
       * (the X / test fail was due to github being down -- it's a false failure)
+   * https://github.com/open-mpi/ompi/pull/1335: grpcomm errors
+      * I'm about to submit an update; I think we're just in the Ralph-and-Jeff-are-iterating phase
+   * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
+      * Nathan and Geoff WebX today?
 * [[PR 932|https://github.com/open-mpi/ompi-release/pull/932]] - need a Ralph review.
 * [[PR 922|https://github.com/open-mpi/ompi-release/pull/922]] 
    * This feels like an enhancement, and is likely to be deferred to v2.1.0 (we're feature complete for v2.0.0)
@@ -28,10 +32,7 @@
 * Need a 2.0 PR filed for [[F08 bindings commit|https://github.com/open-mpi/ompi/commit/704f14f91e881e40e898a737e6049928a59ab994]]
 
 ### Review Master?
-- https://github.com/open-mpi/ompi/pull/1335: grpcomm errors
-  I'm about to submit an update; I think we're just in the Ralph-and-Jeff-are-iterating phase
-- https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
-  Please (strongly?) encourage Nathan to get on a webex or whatever with Geoff so that they can figure out WTF is going on.
+
 
 ### MTT status:
 *
