@@ -27,9 +27,8 @@
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   * https://github.com/open-mpi/ompi/issues/1215 - Ralph is unable to replicate.  Didn't see on Trinity and elsewhere at scale.  Found where the problem is, but trying to figure out why solution isn't working.
-   * https://github.com/open-mpi/ompi/pull/1335: grpcomm errors
-      * I'm about to submit an update; I think we're just in the Ralph-and-Jeff-are-iterating phase
+   * [[Issue 1215|https://github.com/open-mpi/ompi/issues/1215]] https://github.com/open-mpi/ompi/pull/1335: grpcomm errors
+      * Ralph is unable to replicate.  Didn't see on Trinity and elsewhere at scale.  Found where the problem is, but trying to figure out why solution isn't working.  Ralph-and-Jeff-are-iterating phase.
    * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
       * Nathan and Geoff WebX today?
 * [[PR 927|https://github.com/open-mpi/ompi-release/pull/927]] - need a Ralph review
