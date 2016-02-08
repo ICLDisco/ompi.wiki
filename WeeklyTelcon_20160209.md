@@ -10,7 +10,8 @@
 ---
 ## Agenda
 ### Review 1.10
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3> - Targeting April, unless there is a need.
+   * 1.10 C Strided mutex lock issue. (Nathan) - ask again next week.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
