@@ -36,6 +36,7 @@
    * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
       * Only fails if openib finds valid procs.  As soon as you ibv_cq_poll on 2nd socket.  Still like 3ms openib intra-node.
       * Specific Mellanox MOFED 3.0 Verbs.
+      * Mellanox has seen far socket on 100ish ns, not 7ms!
 * [[PR 927|https://github.com/open-mpi/ompi-release/pull/927]] - need a Ralph review
    * (the X / test fail was due to github being down -- it's a false failure)
 * [[Issue 1299|https://github.com/open-mpi/ompi/issues/1299]] - Nathan Hang osc pt2pt.
