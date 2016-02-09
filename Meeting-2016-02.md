@@ -8,10 +8,15 @@ Dates:
 
 Location:
 
-* [IBM Dallas Innovation Center web site](https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview)
+
 * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
 * Street address: 1177 South Beltline Road, Coppell, Texas 75019 USA
-
+* Enter on the East entrance (closest to Beltline Road)
+   * Tuesday - Wednesday - [[IBM Dallas Innovation Center web site|https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview]] - **Hollerith Room**, On left after you walk in.
+   * Thursday - Global Solutions Center - **Wimbledon room,** On Right after you walk in.
+   * Receptionist should have nametags for everyone.
+   * Foreign Nationals welcome.
+   * No need to escort visitors in this area.
 
 Map of Hotels:
 * These 3 Blue hotels offer shuttles both to/from IBM site AND the DFW International Airport:
