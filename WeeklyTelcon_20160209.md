@@ -3,9 +3,19 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Jeff Squyres
+* Geoff Paulsen
+* Brad Benton
+* Edgar Gabriel
+* Howard Pritchard
+* Joshua Ladd
+* Nathan Hjelm
+* Nysal Jan
+* ralph
+* Ryan Grant
+* Sylvain Jeaugey
+* Todd Kordenbrock
+* Yohann Burette
 
 ---
 ## Agenda
@@ -24,7 +34,8 @@
    * [[Issue 1215|https://github.com/open-mpi/ompi/issues/1215]] https://github.com/open-mpi/ompi/pull/1335: grpcomm errors
       * Ralph is unable to replicate.  Didn't see on Trinity and elsewhere at scale.  Found where the problem is, but trying to figure out why solution isn't working.  Ralph-and-Jeff-are-iterating phase.
    * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
-      * Nathan and Geoff WebX today?
+      * Only fails if openib finds valid procs.  As soon as you ibv_cq_poll on 2nd socket.  Still like 3ms openib intra-node.
+      * Specific Mellanox MOFED 3.0 Verbs.
 * [[PR 927|https://github.com/open-mpi/ompi-release/pull/927]] - need a Ralph review
    * (the X / test fail was due to github being down -- it's a false failure)
 * [[Issue 1299|https://github.com/open-mpi/ompi/issues/1299]] - Nathan Hang osc pt2pt.
@@ -35,7 +46,11 @@
 * RFC to set the add_procs_cutoff to 32. [[PR1340|https://github.com/open-mpi/ompi/pull/1340]]
    *
 * --host vs. --hostfile behavior [[PR1344|https://github.com/open-mpi/ompi/issues/1344]]
-   *
+   * how many procs to run 
+   * Jeff would like consistent with how over subscription works, but no -np runs 1 proc.
+   * two issues... how many slots, and how many processes.
+   * change behavior so that if user doesn't specify -np but DOES specify --host we'll get 1 slot (and one process).
+   * keep hostfile behavior same as today.
 
 ### MTT status:
 *
