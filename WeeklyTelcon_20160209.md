@@ -37,17 +37,20 @@
       * Only fails if openib finds valid procs.  As soon as you ibv_cq_poll on 2nd socket.  Still like 3ms openib intra-node.
       * Specific Mellanox MOFED 3.0 Verbs.
       * Mellanox has seen far socket on 100ish ns, not 7ms!
-* [[PR 927|https://github.com/open-mpi/ompi-release/pull/927]] - need a Ralph review
-   * (the X / test fail was due to github being down -- it's a false failure)
-* [[Issue 1299|https://github.com/open-mpi/ompi/issues/1299]] - Nathan Hang osc pt2pt.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
 * Mellanox would like new entrypoints in hcoll into 2.0
+
 * Issue with Addprocs on big-endian machines.  Now want minimum change to get 2.0 out.
    * Easiest solution - for 32bit and BIG-ENDIAN - don't turn on dynamic add-procs.
 
 ### Review Master / new RFCs:
 * RFC to set the add_procs_cutoff to 32. [[PR1340|https://github.com/open-mpi/ompi/pull/1340]]
-   *
+   * Just drop it down to 0!
+* Async Modex - at scale helps for sparce connectivity, hurts for full connectivity.
+   * Which direction for default?  Right now Full-modex (longer launch time for people who may not need it).
+   * Ralph thinks for 2.0 leave it where it is (optional).  Figure out when to turn it on.
+   * Concern if people don't know if it's available.  Put in NEWS?
+
 * --host vs. --hostfile behavior [[PR1344|https://github.com/open-mpi/ompi/issues/1344]]
    * how many procs to run 
    * Jeff would like consistent with how over subscription works, but no -np runs 1 proc.
@@ -55,10 +58,13 @@
    * change behavior so that if user doesn't specify -np but DOES specify --host we'll get 1 slot (and one process).
    * keep hostfile behavior same as today.
 
-### MTT status:
-*
+### MTT master's not doing well at the moment.
+* Alot of issues are usNIC related.  Jeff will look at.
+* nVidia look like dynamics related.  Slyvian fixing something about way it launches.
+* Nathan will look at all one-sided failures.
+* tcp btl might have an issue, getting tried to lock resource but already locked warning.
 
-### Status Updates:
+### Status Updates: <out of time>
 * LANL
 * Houston
 * HLRS
