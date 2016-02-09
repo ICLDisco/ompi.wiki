@@ -145,4 +145,5 @@ Runtime environment
 Archive Weekly Documents
 ========================
 
-* [[Weekly Telcon 2015|WeeklyTelcon-2015]]
+* [[Weekly Telecons 2015|WeeklyTelcon-2015]]
+* [[Weekly Telecons 2016|WeeklyTelcon-2016]] 
