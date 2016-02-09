@@ -42,6 +42,8 @@
 * [[Issue 1299|https://github.com/open-mpi/ompi/issues/1299]] - Nathan Hang osc pt2pt.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
 * Mellanox would like new entrypoints in hcoll into 2.0
+* Issue with Addprocs on big-endian machines.  Now want minimum change to get 2.0 out.
+   * Easiest solution - for 32bit and BIG-ENDIAN - don't turn on dynamic add-procs.
 
 ### Review Master / new RFCs:
 * RFC to set the add_procs_cutoff to 32. [[PR1340|https://github.com/open-mpi/ompi/pull/1340]]
