@@ -11,7 +11,12 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3> - Targeting April, unless there is a need.
-   * 1.10 C Strided mutex lock issue. (Nathan) - ask again next week.
+   * Nathan will look at 0 byte send issue.
+   * dev list of SLURM issues already fixed in 1.10.2
+   * verbs usNIC not build by default - wait for review by Howard.
+   * Fortran 08 - Jeff will take a look at today.
+   * SLES 12 - was a race condition fork/exec before SIGCHILD detection.  Fixed.
+      * Long running jobs (Linpack) still having SIGCHILD issues.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
