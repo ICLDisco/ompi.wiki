@@ -40,9 +40,10 @@ Development Documents
 * [[Guidelines for MCA / MPI_T parameter levels|MCAParamLevels]]
 * [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
 
-Weekly Telcon Agendas / Meetings
-================================
-* [[Weekly Telcon - 2016|WeeklyTelcon-2016]]
+Weekly Telecon Agendas / Meetings
+=================================
+* [[Weekly Telecons - 2016|WeeklyTelcon-2016]]
+* [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 Engineering / developer meetings
 ================================
@@ -141,9 +142,3 @@ Runtime environment
   * [[List of current frameworks and what they do, and diagram of how they interact|OrteFrameworks]]
   * [[Sample use cases showing how frameworks are used|OrteUseCases]]
 * [[ORTE Scalability Plan and Measurements|ORTEScalabilityTesting]]
-
-Archive Weekly Documents
-========================
-
-* [[Weekly Telecons 2015|WeeklyTelcon-2015]]
-* [[Weekly Telecons 2016|WeeklyTelcon-2016]] 
