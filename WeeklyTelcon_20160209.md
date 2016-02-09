@@ -35,13 +35,12 @@
       * Ralph is unable to replicate.  Didn't see on Trinity and elsewhere at scale.  Found where the problem is, but trying to figure out why solution isn't working.  Ralph-and-Jeff-are-iterating phase.
    * https://github.com/open-mpi/ompi/issues/1252: bad perf caused by openib
       * Only fails if openib finds valid procs.  As soon as you ibv_cq_poll on 2nd socket.  Still like 3ms openib intra-node.
-      * Specific Mellanox MOFED 3.0 Verbs.
-      * Mellanox has seen far socket on 100ish ns, not 7ms!
+      * Specific Mellanox MOFED 3.0 Verbs?
+      * Mellanox has seen far socket on sandybridbe, but latency hit should be 100ish ns, not 7ms!
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-* Mellanox would like new entrypoints in hcoll into 2.0
-
+* Mellanox would like new entrypoints in hcoll into 2.0 - Merged.
 * Issue with Addprocs on big-endian machines.  Now want minimum change to get 2.0 out.
-   * Easiest solution - for 32bit and BIG-ENDIAN - don't turn on dynamic add-procs.
+   * Easiest solution - for 32bit and BIG-ENDIAN - don't turn on dynamic add-procs - who?
 
 ### Review Master / new RFCs:
 * RFC to set the add_procs_cutoff to 32. [[PR1340|https://github.com/open-mpi/ompi/pull/1340]]
@@ -52,7 +51,6 @@
    * Concern if people don't know if it's available.  Put in NEWS?
 
 * --host vs. --hostfile behavior [[PR1344|https://github.com/open-mpi/ompi/issues/1344]]
-   * how many procs to run 
    * Jeff would like consistent with how over subscription works, but no -np runs 1 proc.
    * two issues... how many slots, and how many processes.
    * change behavior so that if user doesn't specify -np but DOES specify --host we'll get 1 slot (and one process).
