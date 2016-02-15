@@ -97,3 +97,9 @@ Attendees:
    * This may have been solved already...?
 1. Per #1308, there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
+1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
+   * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
+   * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
+1. `--host` and `--hostfile` behavior (Ralph's favorite topic!).
+   * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
+   * Can we avoid a flip-flip between 1.10.x and 2.x?
