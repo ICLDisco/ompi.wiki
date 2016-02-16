@@ -24,7 +24,7 @@
    * [[Issue 1346|https://github.com/open-mpi/ompi/issues/1346]] - grpcomm fixes.
    * [[Issue 1252|https://github.com/open-mpi/ompi/issues/1252]] - openib causes horrible same node perf.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-   *
+* --host discussion [[Issue 1344|https://github.com/open-mpi/ompi/issues/1344]]
 
 ### Review Master?
 
