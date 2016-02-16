@@ -11,6 +11,11 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* Targeting April for 1.10.3
+* Nathan - 0 byte send issue?
+* Howard - verbs usNIC build default issue?
+* Jeff - Fortran08?
+* Longrunning jobs mpirun SIGCHLD at end of Job?
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
@@ -25,7 +30,10 @@
 *
 
 ### Status Updates:
-*
+* LANL
+* Houston
+* HLRS
+* IBM
 
 ---
 ### Status Update Rotation
