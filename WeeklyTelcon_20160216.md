@@ -69,15 +69,28 @@
    * tcp btl might have an issue, getting tried to lock resource but already locked warning.
 
 ### Status Updates:
-* LANL
-* Houston
-* HLRS
-* IBM
+* LANL - Release stuff, Some investigations for meeting next week.
+   * Now that we have KNL boxes, been working some with Open MPI and MPICH KNL, vast improvement over KNC.
+   * Binaries will work on KNL or Haswells.
+   * Want to get back to OMPI_PLACES setting.  Not sure where to put it.  Discuss at face2face.
+      * will need to use NESTED OMP parallelism.  Want to make that easy.
+   * Want to make sure everything is clean for 1-sided for 2.0
+   * Trying to find last error with MPOOL re-write. Asking for feedback, and asking how people like the new organization.
+      * Really want George's comment here.
+      * will give us ability to use MEMKIND, and will take some work of getting everything to use same allocators.
+      * Can expose performance variables to tweak settings.
+* Houston - Mostly using release branch, done a little more code development for glass
+* IBM - 
+   * Getting MTT and builds setup internally.
+   * Defining support matrix for new open MPI product.
+   * Will be using RFC process for some bigger features.
+   * Problem with MTT reporter.  Josh put patch for it.  Still running off svn repo, but we'll need to do a swap.
+   * During the swap MTT will be down.
 
 ---
 ### Status Update Rotation
 
-1. LANL, Houston, HLRS, IBM
+1. LANL, Houston, IBM
 1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 
