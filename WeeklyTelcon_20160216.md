@@ -29,7 +29,11 @@
 ### Review Master?
 
 ### MTT status:
-*
+* From Last week:
+   * lot of issues are usNIC related. Jeff will look at.
+   * nVidia look like dynamics related. Slyvian fixing something about way it launches.
+   * Nathan will look at all one-sided failures.
+   * tcp btl might have an issue, getting tried to lock resource but already locked warning.
 
 ### Status Updates:
 * LANL
