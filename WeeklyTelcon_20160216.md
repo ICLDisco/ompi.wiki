@@ -20,7 +20,9 @@
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   *
+   * [[Issue 1348|https://github.com/open-mpi/ompi/issues/1348]] -disable addprocs 32bit & bigendian.
+   * [[Issue 1346|https://github.com/open-mpi/ompi/issues/1346]] - grpcomm fixes.
+   * [[Issue 1252|https://github.com/open-mpi/ompi/issues/1252]] - openib causes horrible same node perf.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
