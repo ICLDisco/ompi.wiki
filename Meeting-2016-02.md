@@ -103,3 +103,7 @@ Attendees:
 1. `--host` and `--hostfile` behavior (Ralph's favorite topic!).
    * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
    * Can we avoid a flip-flip between 1.10.x and 2.x?
+1. Fujitsu: Collaboration of Fujitsu and Open MPI Community
+   * Source Code Contribution
+   * Collaborative Development
+   * Contribution for Quality
