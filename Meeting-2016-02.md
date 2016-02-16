@@ -107,3 +107,6 @@ Attendees:
    * Source Code Contribution
    * Collaborative Development
    * Contribution for Quality
+1. Discuss some additional tests
+   * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
+   * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
