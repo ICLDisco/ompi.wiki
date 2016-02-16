@@ -3,9 +3,18 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Brad Benton
+* Edgar Gabriel
+* Howard
+* Josh Hursey
+* Ryan Grant
+* Todd Kordenbrock
+* Joshua Ladd
+* Ralph
+* Sylvain Jeaugey
+
 
 ---
 ## Agenda
