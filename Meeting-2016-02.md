@@ -112,3 +112,7 @@ Attendees:
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
 1. Do we want to create some templates for Github issues / pull requests?
    * Per https://github.com/blog/2111-issue-and-pull-request-templates
+1. Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
+   * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
+   * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
+   * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
