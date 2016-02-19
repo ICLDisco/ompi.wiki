@@ -47,11 +47,14 @@ Attendees:
  1. Sylvain Jeaugey - NVIDIA
  1. Artem Polyakov - Mellanox
 
+Attending Remotely:
+ 1. Josh Hursey - IBM (Added a :phone: icon next to the items I'd like to call in for, if possible)
+
 ## Suggested topics:
 
 1. Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
    1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
-1. Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
+1. :phone: Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
    1. How can a customer have a single OMPI installation, but still have vendor/distribution-specific enhancements?
    1. Or is that the wrong question -- should we really be working to enable individual component distribution?  This would disallow vendors from distributing patches to core.
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
@@ -60,8 +63,8 @@ Attendees:
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
    * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library would resolve the problem - but we cannot recall if there are undesirable side-effects.
 1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
-1. Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
-1. Ralph/George/Jeff: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
+1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
+1. :phone: Ralph/George/Jeff: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
    * In December, Ralph/George/Jeff talked about Intel's desire to use some of OPAL/ORTE/OMPI's frameworks in its own projects.  Ralph had previously been copying source code around between repositories, and it was pretty much a mess.
    * After much discussion, we realized that Ralph can just link projects like SCON against `libopen-rte.so` and just access the frameworks that he wants.  I.e., do a full install of ORTE (or probably OMPI?) using `--with-devel-headers`, and then literally treat OMPI/ORTE/OPAL frameworks just like any other shared library.  Yay!
    * Sidenote: just for cleanliness, Ralph will "tighten up" each ORTE framework to require as few dependencies as possible
@@ -76,8 +79,8 @@ Attendees:
    * OpenMP/Open MPI interop
    * ...add your own favorite features here...
 1. What should be our timeframe for forking for v3.0.0?
-1. Git etiquette: should we start doing "git standard" first-lines in commit messages?
-1. PMIx
+1. :phone: Git etiquette: should we start doing "git standard" first-lines in commit messages?
+1. :phone: PMIx
    * Fault response APIs - definition, requests
    * Information request APIs - definition, requests
    * If/how we integrate the above into OMPI
@@ -103,7 +106,7 @@ Attendees:
 1. `--host` and `--hostfile` behavior (Ralph's favorite topic!).
    * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
    * Can we avoid a flip-flip between 1.10.x and 2.x?
-1. Fujitsu: Collaboration of Fujitsu and Open MPI Community
+1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
    * Source Code Contribution
    * Collaborative Development
    * Contribution for Quality
@@ -116,9 +119,9 @@ Attendees:
    * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
    * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
-1. Review MTT database schema
+1. :phone: Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
-1. Thread multiple support - where are we on this?
+1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
 1. Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
