@@ -118,3 +118,5 @@ Attendees:
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
 1. Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
+1. Thread multiple support - where are we on this?
+1. Async progress - status? What still needs to be done?
