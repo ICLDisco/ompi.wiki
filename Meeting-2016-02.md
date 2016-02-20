@@ -76,7 +76,7 @@ Attending Remotely:
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
 1. Howard: let's start discussing the features we want for v2.1.0.
-   * OpenMP/Open MPI interop
+   * OpenMP/Open MPI interop - might be able to help support this via schizo framework
    * ...add your own favorite features here...
 1. What should be our timeframe for forking for v3.0.0?
 1. :phone: Git etiquette: should we start doing "git standard" first-lines in commit messages?
@@ -125,3 +125,4 @@ Attending Remotely:
 1. Async progress - status? What still needs to be done?
 1. Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
+   * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
