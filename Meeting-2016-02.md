@@ -128,5 +128,7 @@ Attending Remotely:
 1. Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
    * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
+   * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
 1. Singularity container support
    * when to release?
+   * supported shared memory models (currently: vader)?
