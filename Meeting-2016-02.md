@@ -47,6 +47,7 @@ Attendees:
  1. Sylvain Jeaugey - NVIDIA
  1. Artem Polyakov - Mellanox
  1. Sameh Sharkawi - IBM
+ 1. Nathan Hjelm - LANL
 
 Attending Remotely:
  1. Josh Hursey - IBM (Added a :phone: icon next to the items I'd like to call in for, if possible)
@@ -73,6 +74,7 @@ Attending Remotely:
    * What would be better is if the frameworks themselves could declare what their dependencies are.  E.g., if the application initializes the ABC framework, the ABC framework should be able to realize that it requires the DEF framework to be initialized first.  This could possibly be done with a registration-based system.  E.g., in the first few lines of framework open and/or init, it can call something like `opal_register_framework_dependency("ABC", "DEF")`.  Components could even do the same thing; for example, the ob1 PML needs the BTL framework, so it could call `opal_register_component_dependency("pml", "ob1", "btl")`... or something like this).
    * At this meeting, we'd like to discuss the possibilities for such a system, and sketch out what the API should be.
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
+   * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
@@ -102,6 +104,8 @@ Attending Remotely:
    * This may have been solved already...?
 1. Per #1308, there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
+   * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
+   * Jeff is going to propose to the Forum that hints should be input / read-only.
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
