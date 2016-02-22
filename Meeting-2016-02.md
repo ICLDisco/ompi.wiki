@@ -85,6 +85,7 @@ Attending Remotely:
    * Fault response APIs - definition, requests
    * Information request APIs - definition, requests
    * If/how we integrate the above into OMPI
+   * Memory and file descriptor leaks in the server
 1. Routing framework
    * What does this morph into as we move to OFI/BTLs under RML?
    * What happens to RML resilience, which currently flows through the routed framework?
@@ -127,3 +128,5 @@ Attending Remotely:
 1. Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
    * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
+1. Singularity container support
+   * when to release?
