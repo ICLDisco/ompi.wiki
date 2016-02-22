@@ -54,13 +54,13 @@ Attending Remotely:
 
 ## Suggested topics:
 
-1. Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
+1. Jeff: Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
    1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
-1. :phone: Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
+1. :phone: Artem: Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
    1. How can a customer have a single OMPI installation, but still have vendor/distribution-specific enhancements?
    1. Or is that the wrong question -- should we really be working to enable individual component distribution?  This would disallow vendors from distributing patches to core.
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
-1. Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
+1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
    * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
    * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
@@ -81,17 +81,17 @@ Attending Remotely:
 1. Howard: let's start discussing the features we want for v2.1.0.
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
    * ...add your own favorite features here...
-1. What should be our timeframe for forking for v3.0.0?
-1. :phone: Git etiquette: should we start doing "git standard" first-lines in commit messages?
-1. :phone: PMIx
+1. Jeff: What should be our timeframe for forking for v3.0.0?
+1. :phone: Jeff: Git etiquette: should we start doing "git standard" first-lines in commit messages?
+1. :phone: Ralph: PMIx
    * Fault response APIs - definition, requests
    * Information request APIs - definition, requests
    * If/how we integrate the above into OMPI
    * Memory and file descriptor leaks in the server
-1. Routing framework
+1. Ralph+George: Routing framework
    * What does this morph into as we move to OFI/BTLs under RML?
    * What happens to RML resilience, which currently flows through the routed framework?
-1. TCP OOB component currently takes all IP addresses from all peers and tries to connect to them in order.  If it fails to connect, it will timeout and move on and try the next IP address to the peer -- but it can stall the job for 30-60 seconds (during MPI_INIT) with no real output/feedback to the user, unless `oob_base_verbose` is high.
+1. Jeff+Ralph: TCP OOB component currently takes all IP addresses from all peers and tries to connect to them in order.  If it fails to connect, it will timeout and move on and try the next IP address to the peer -- but it can stall the job for 30-60 seconds (during MPI_INIT) with no real output/feedback to the user, unless `oob_base_verbose` is high.
    * Can we make this better?
    * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
    * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
@@ -100,17 +100,17 @@ Attending Remotely:
    * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
    * Would be *sooooo* nice if we could do something other than Bourne shell programming! :frown:  (i.e., for each framework / component to save itself in a data structure/hash, and then prettyprint that data structure at the end)
 1. Renaming the component DLL's using the project-level name - i.e., change mca_ess_tm.la to orte_ess_tm.la. This would remove the current restriction against having the same framework name in two different projects, which is becoming more of an issue as ORTE and OPAL are reused.
-1. Remove the barrier at the end of MPI_Init?
-1. Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
+1. Ralph: Remove the barrier at the end of MPI_Init?
+1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
    * This may have been solved already...?
-1. Per #1308, there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
+1. George: [Per #1308]((https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
    * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
    * George / Dave: what are you going to propose to the Forum next week?
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
-1. `--host` and `--hostfile` behavior (Ralph's favorite topic!).
+1. Jeff+Ralph: `--host` and `--hostfile` behavior (Ralph's favorite topic!).
    * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
    * Can we avoid a flip-flip between 1.10.x and 2.x?
 1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
@@ -120,20 +120,21 @@ Attending Remotely:
 1. Discuss some additional tests
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
-1. Do we want to create some templates for Github issues / pull requests?
+1. Jeff: Do we want to create some templates for Github issues / pull requests?
    * Per https://github.com/blog/2111-issue-and-pull-request-templates
-1. Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
+   * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
+1. Jeff: Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
    * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
    * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
-1. :phone: Review MTT database schema
+1. :phone: Josh: Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
-1. Don't try to bind tasks when direct launched by an external launcher that did no binding?
+1. Ralph: Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
    * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
    * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
-1. Singularity container support
+1. Ralph: Singularity container support
    * when to release?
    * supported shared memory models (currently: vader)?
