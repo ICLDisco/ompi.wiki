@@ -113,6 +113,8 @@ Attending Remotely:
 1. Jeff+Ralph: `--host` and `--hostfile` behavior (Ralph's favorite topic!).
    * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
    * Can we avoid a flip-flip between 1.10.x and 2.x?
+   * Geoff - Interest in --hostlist behavior from Platform-MPI?  looks something like: --hostlist "mpi0[1-4,6]:2"
+   * Another much more complex example:  --hostlist "mpi[01-10:2,13-11:4,16]:2,clustA[01-04]:4"
 1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
    * Source Code Contribution
    * Collaborative Development
