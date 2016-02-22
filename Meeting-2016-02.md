@@ -46,6 +46,7 @@ Attendees:
  1. Nysal Jan K A - IBM
  1. Sylvain Jeaugey - NVIDIA
  1. Artem Polyakov - Mellanox
+ 1. Sameh Sharkawi - IBM
 
 Attending Remotely:
  1. Josh Hursey - IBM (Added a :phone: icon next to the items I'd like to call in for, if possible)
