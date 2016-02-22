@@ -74,6 +74,7 @@ Attending Remotely:
    * What would be better is if the frameworks themselves could declare what their dependencies are.  E.g., if the application initializes the ABC framework, the ABC framework should be able to realize that it requires the DEF framework to be initialized first.  This could possibly be done with a registration-based system.  E.g., in the first few lines of framework open and/or init, it can call something like `opal_register_framework_dependency("ABC", "DEF")`.  Components could even do the same thing; for example, the ob1 PML needs the BTL framework, so it could call `opal_register_component_dependency("pml", "ob1", "btl")`... or something like this).
    * At this meeting, we'd like to discuss the possibilities for such a system, and sketch out what the API should be.
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
+   * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
@@ -122,6 +123,7 @@ Attending Remotely:
 1. Discuss some additional tests
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
+   * 'nm' test for each framework?
 1. Jeff: Do we want to create some templates for Github issues / pull requests?
    * Per https://github.com/blog/2111-issue-and-pull-request-templates
    * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
@@ -129,6 +131,7 @@ Attending Remotely:
    * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
    * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
+   * How does is this affected when run under CGROUPs?
 1. :phone: Josh: Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
@@ -140,3 +143,7 @@ Attending Remotely:
 1. Ralph: Singularity container support
    * when to release?
    * supported shared memory models (currently: vader)?
+1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in MPI_Init, MPI_Finalize, all of the local calls allowed before MPI_Init.
+1. Geoff: --entry method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
+1. Geoff: --aff yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via mpirun -aff ____.
+1. Geoff: -prot - print pt2pt connection methods used for rank to rank communication.
