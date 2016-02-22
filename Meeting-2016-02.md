@@ -103,7 +103,7 @@ Attending Remotely:
 1. Ralph: Remove the barrier at the end of MPI_Init?
 1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
    * This may have been solved already...?
-1. George: [Per #1308]((https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
+1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
    * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
    * George / Dave: what are you going to propose to the Forum next week?
