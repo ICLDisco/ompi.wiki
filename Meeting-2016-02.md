@@ -106,11 +106,6 @@ Attending Remotely:
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
-1. Jeff+Ralph: `--host` and `--hostfile` behavior (Ralph's favorite topic!).
-   * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
-   * Can we avoid a flip-flip between 1.10.x and 2.x?
-   * Geoff - Interest in --hostlist behavior from Platform-MPI?  looks something like: --hostlist "mpi0[1-4,6]:2"
-   * Another much more complex example:  --hostlist "mpi[01-10:2,13-11:4,16]:2,clustA[01-04]:4"
 1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
    * Source Code Contribution
    * Collaborative Development
@@ -182,3 +177,11 @@ Attending Remotely:
    * Issue filed: Modify ompi_info --all to include output of the framework/component table
    * Maybe someday when someone has time: some kind of "make menu" that emits a platform file?
    * Geoff Paulsen will generate an example platform file that contains all the options, manually edited to break it into sections (e.g., RTE's, networks)
+1. Jeff+Ralph: `--host` and `--hostfile` behavior (Ralph's favorite topic!).
+   * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
+   * Can we avoid a flip-flip between 1.10.x and 2.x?
+   * Geoff - Interest in --hostlist behavior from Platform-MPI?  looks something like: --hostlist "mpi0[1-4,6]:2"
+   * Another much more complex example:  --hostlist "mpi[01-10:2,13-11:4,16]:2,clustA[01-04]:4"
+   * If num procs is not specified, we will exit with error
+   * Add a new option for "fill-me-up", one per "slot"
+   * If the user cmd line requires topological detail, then we will look to the hostfile and resource manager (via PMIx) first. If we can't get it otherwise, then launch the DVM to get it. Otherwise, we will not launch the DVM as we don't need the topological detail.
