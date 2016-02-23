@@ -95,9 +95,6 @@ Attending Remotely:
    * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
    * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
    * Or ...?
-1. Discussion that came up on the user list about how to help users ensure that they build Open MPI the way that they think they have built it (e.g., did they really build TM support?): http://www.open-mpi.org/community/lists/devel/2016/01/18497.php
-   * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
-   * Would be *sooooo* nice if we could do something other than Bourne shell programming! :frown:  (i.e., for each framework / component to save itself in a data structure/hash, and then prettyprint that data structure at the end)
 1. Renaming the component DLL's using the project-level name - i.e., change mca_ess_tm.la to orte_ess_tm.la. This would remove the current restriction against having the same framework name in two different projects, which is becoming more of an issue as ORTE and OPAL are reused.
 1. Ralph: Remove the barrier at the end of MPI_Init?
 1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
@@ -177,3 +174,9 @@ Attending Remotely:
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
    * Go ahead, gradual series of PR's to split the projects
    * General request that people cleanup use of OMPI names in OPAL
+1. Discussion that came up on the user list about how to help users ensure that they build Open MPI the way that they think they have built it (e.g., did they really build TM support?): http://www.open-mpi.org/community/lists/devel/2016/01/18497.php
+   * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
+   * Would be *sooooo* nice if we could do something other than Bourne shell programming! :frown:  (i.e., for each framework / component to save itself in a data structure/hash, and then prettyprint that data structure at the end)
+   * What if we put only "critical" things in a summarized list at the end of configure? Problem is: how do we decide which is and isn't included?
+   * Add a .m4 macro to add your functionality to the list for those that aren't included in a framework (e.g., CUDA)
+   * Add a line per framework, followed by comma-delimited list of components that built
