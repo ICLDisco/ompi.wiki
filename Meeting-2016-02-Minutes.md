@@ -75,3 +75,7 @@
    - Howard presented some info about KNL 4 Hypertread per core with MANY cores.
    - Easy way for app writer to specify placement in Open MP:  OMP_PLACES = {0,1,2,3} <- spec is very wishy washy.
 
+* PR 1308 - MPI_Comm_info_set/get - This is a mess, and if we implement according to the standard, the GET is fairly useless.  George and Dave will write up the issues, and what Open MPI suggestes that the MPI Forum discuss and give clarity to.  THEN "we" will implement THAT.
+
+* Features for 2.1.0 -
+   * OpenMP/Open MPI interop -
