@@ -78,9 +78,6 @@ Attending Remotely:
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
-1. Ralph: Further cleanup of the code base for project separation
-   * Split autogen.pl and configure.ac by project?
-   * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
 1. Howard: let's start discussing the features we want for v2.1.0.
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
    * ...add your own favorite features here...
@@ -175,3 +172,8 @@ Attending Remotely:
       * First line: area affected by the commit followed by a colon, followed by short one-line description
       * Blank line
       * Longer description
+1. Ralph: Further cleanup of the code base for project separation
+   * Split autogen.pl and configure.ac by project?
+   * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
+   * Go ahead, gradual series of PR's to split the projects
+   * General request that people cleanup use of OMPI names in OPAL
