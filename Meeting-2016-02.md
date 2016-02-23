@@ -156,10 +156,11 @@ Attending Remotely:
 1. Memory Pool/Registration Cache rewrite
 
 
-==== RESULTS ====
+## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
    * IBM - working on it
    * Fujitsu - modifies code to include Fujitsu-specific text
    * Mellanox - working
    * Bull - Sylvain will ping someone to check
    * Intel - not sure if they distribute, but Ralph will check
+   * We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to "Open MPI Community Distribution"
