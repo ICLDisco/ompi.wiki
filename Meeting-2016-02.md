@@ -85,7 +85,6 @@ Attending Remotely:
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
    * ...add your own favorite features here...
 1. Jeff: What should be our timeframe for forking for v3.0.0?
-1. :phone: Jeff: Git etiquette: should we start doing "git standard" first-lines in commit messages?
 1. :phone: Ralph: PMIx
    * Fault response APIs - definition, requests
    * Information request APIs - definition, requests
@@ -170,3 +169,9 @@ Attending Remotely:
    * Some performance hit on shared memory (~40 nanoseconds) due to checking if opal_using_threads()
    * Perhaps enable by default, but retain the ability to disable for those not wanting to accept the hit?
    * Nathan to create PR with the change, modify opal_using_threads to add OPAL_UNLIKELY to help reduce the penalty, will flag Brian to ask if/why this is a bad idea
+1. :phone: Jeff: Git etiquette: should we start doing "git standard" first-lines in commit messages?
+   * There are some markdown techniques that make searches easier (git shortlog and git graph)
+   * Request that people follow the proper format
+      * First line: area affected by the commit followed by a colon, followed by short one-line description
+      * Blank line
+      * Longer description
