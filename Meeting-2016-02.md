@@ -162,3 +162,4 @@ Attending Remotely:
    * Fujitsu - modifies code to include Fujitsu-specific text
    * Mellanox - working
    * Bull - Sylvain will ping someone to check
+   * Intel - not sure if they distribute, but Ralph will check
