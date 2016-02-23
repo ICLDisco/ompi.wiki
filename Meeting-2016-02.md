@@ -96,10 +96,6 @@ Attending Remotely:
 1. Ralph: Remove the barrier at the end of MPI_Init?
 1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
    * This may have been solved already...?
-1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
-   * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
-   * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
-   * George / Dave: what are you going to propose to the Forum next week?
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
@@ -194,3 +190,9 @@ Attending Remotely:
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
       * Howard is experimenting with this now - sounds like schizo should provide the necessary hooks
    * ...add your own favorite features here...
+      * PLEASE ADD FEATURES HERE
+1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
+   * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
+   * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
+   * George / Dave: what are you going to propose to the Forum next week?
+   * General agreement between George, Dave, and Jeff about what shall be proposed next week (rest of us don't care!)
