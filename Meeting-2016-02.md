@@ -181,4 +181,4 @@ Attending Remotely:
    * Nathan will add a .m4 macro to add your functionality to the summary to be printed at the end of configure. We will self-police to keep this from becoming overwhelming
    * Issue filed: Modify ompi_info --all to include output of the framework/component table
    * Maybe someday when someone has time: some kind of "make menu" that emits a platform file?
-
+   * Geoff Paulsen will generate an example platform file that contains all the options, manually edited to break it into sections (e.g., RTE's, networks)
