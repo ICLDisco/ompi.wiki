@@ -15,6 +15,16 @@
 * Git etiquette: GIT-ism  Please have first line of GIT commit messages be:
 ` <area>: <= 50 characters of commit.`
 
+* ACTION: Howard - Git have a template of "DON't submit issue here, instead use ompi/issues" in the ompi-release repo.
+
+* Discuss ways to help with creating pull requests for cherry picking master changes to other release branches?
+   * Either use labels like Howard does with fork of libfabric for cray, or have it auto create an issue.
+
+* SLURM binding issue - srun myapp - if it sees there's no constraint on how it can be run, then if np <= 2 bind to core, np > 2 bind to socket.
+   * If this app is a hybrid Open MP + MPI, this can mess them up.
+   * If direct launching, SHOULD Open MPI be doing ANY binding?
+ 
+
 * Ralph - Suggests splitting up OPAL and ORTE and OMPI configure.ac stuff.
    - whenever someone touches these, Still some places refering to ompi in the opal layer.
    - Do we want to split these up, so that this is cleaner?  Or continue where it's all mushed?
