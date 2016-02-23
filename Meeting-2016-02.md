@@ -150,3 +150,4 @@ Attending Remotely:
 1. Geoff: `mpirun --aff` yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via `mpirun -aff ____`.
 1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
 1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
+1. Memory Pool/Registration Cache rewrite
