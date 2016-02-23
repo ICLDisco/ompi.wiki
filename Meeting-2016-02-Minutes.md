@@ -39,7 +39,15 @@
    - PR 1353 seems to have gone too far.
    - Can we avoid a flip-flop between 1.10.x and 2.x?
    - NEW BEHAVIOR: --host when running under a resource manager and user didn't say -np X
-      * No longer auto-compute number of procs, it's an error.
+      * No longer auto-compute number of procs, it's an ERROR.
       * add an option "filme up" that says to run as many procs as to fill up all slots on each node.
       * one way or another, you must specify number of processes.
       * If you don't specify the number of processes using any of these flags, then number of processes per node will be error.
+      * -novm - implys Homogoneous cluster, and so mpirun can infer based on it's node.
+      * SLURM has a regular expression to communicate whats on each node, so can compute.
+      * otherwise, need to start up daemons to each detect and communicate back just to compute.
+   - Some use cases (Fault Tollerant MPI) where users want to specify MORE hosts, but run on less hosts to start.
+   - Check to see if command line request REQUIRES deeper node topogy info, then ask PMIx for the info, if PMIx can't give us info, then we'll launch DVM daemons to query that info.
+   - OKAY with IBM just adding Platform MPI --hostlist syntax to specify both number of procs and hostfile.  And document.
+      - ACTION: Geoff will make this happen and file PR.
+   
