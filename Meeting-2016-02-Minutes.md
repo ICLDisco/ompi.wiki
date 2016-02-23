@@ -72,4 +72,6 @@
    - Already works when users specify srun binding, or mpi bindings.
 
 * MPI / OpenMP hybrid, especially Nested OMP  (#parallel do loops).
-  
+   - Howard presented some info about KNL 4 Hypertread per core with MANY cores.
+   - Easy way for app writer to specify placement in Open MP:  OMP_PLACES = {0,1,2,3} <- spec is very wishy washy.
+
