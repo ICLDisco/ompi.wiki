@@ -189,3 +189,4 @@ Attending Remotely:
    * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
    * Howard will create a template for ompi-release that tells the user not to file issues there
    * Add bot to create issues to move PRs against master to identified branches when PR is merged into master, auto-assign issues to PR author
+   * Perhaps use labels in place of or in addition to issues? Implementer can decide!
