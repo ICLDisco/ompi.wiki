@@ -119,9 +119,6 @@ Attending Remotely:
 1. Async progress - status? What still needs to be done?
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
-1. Geoff: `mpirun --entry` method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
-1. Geoff: `mpirun --aff` yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via `mpirun -aff ____`.
-1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
 1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
 1. Memory Pool/Registration Cache rewrite
 1. George: request overhaul?
@@ -194,3 +191,8 @@ Attending Remotely:
    * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
    * George / Dave: what are you going to propose to the Forum next week?
    * General agreement between George, Dave, and Jeff about what shall be proposed next week (rest of us don't care!)
+1. Geoff: `mpirun --entry` method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
+1. Geoff: `mpirun --aff` yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via `mpirun -aff ____`.
+1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
+   * Ralph pointed out that some mapping of Platform-to-OMPI options could be accommodated via schizo framework. Will work with Geoff to see what makes sense and/or needs to be changed to make that feasible
+   * New options will be added by IBM via PR
