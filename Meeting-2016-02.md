@@ -178,5 +178,5 @@ Attending Remotely:
    * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
    * Would be *sooooo* nice if we could do something other than Bourne shell programming! :frown:  (i.e., for each framework / component to save itself in a data structure/hash, and then prettyprint that data structure at the end)
    * What if we put only "critical" things in a summarized list at the end of configure? Problem is: how do we decide which is and isn't included?
-   * Add a .m4 macro to add your functionality to the list for those that aren't included in a framework (e.g., CUDA)
-   * Add a line per framework, followed by comma-delimited list of components that built
+   * Nathan will add a .m4 macro to add your functionality to the list for those that aren't included in a framework (e.g., CUDA)
+   * Issue filed: Modify ompi_info --all to include output of the framework/component table
