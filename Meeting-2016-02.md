@@ -124,10 +124,6 @@ Attending Remotely:
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
-1. Ralph: Don't try to bind tasks when direct launched by an external launcher that did no binding?
-   * See https://github.com/open-mpi/ompi/pull/1386
-   * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
-   * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
 1. Ralph: Singularity container support
    * when to release?
    * supported shared memory models (currently: vader)?
@@ -190,3 +186,10 @@ Attending Remotely:
    * Howard will create a template for ompi-release that tells the user not to file issues there
    * Add bot to create issues to move PRs against master to identified branches when PR is merged into master, auto-assign issues to PR author
    * Perhaps use labels in place of or in addition to issues? Implementer can decide!
+1. Ralph: Don't try to bind tasks when direct launched by an external launcher that did no binding?
+   * See https://github.com/open-mpi/ompi/pull/1386
+   * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
+   * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
+   * Leave the case where nothing is specified on direct launch alone - we will still bind by default in that case. Users can use the MCA param to request "do-not-bind", and admins can set that in the default MCA param file if they want
+   * Look for envars to indicate "bind-to-none" was given to the RM on direct launch, and don't bind if so
+   * Leave rest alone
