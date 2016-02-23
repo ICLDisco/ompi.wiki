@@ -115,9 +115,6 @@ Attending Remotely:
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
    * 'nm' test for each framework?
    * Singularity test(s)
-1. Jeff: Do we want to create some templates for Github issues / pull requests?
-   * Per https://github.com/blog/2111-issue-and-pull-request-templates
-   * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
 1. Jeff: Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
    * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
    * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
@@ -187,3 +184,8 @@ Attending Remotely:
    * If the user cmd line requires topological detail, then we will look to the hostfile and resource manager (via PMIx) first. If we can't get it otherwise, then launch the DVM to get it. Otherwise, we will not launch the DVM as we don't need the topological detail.
    * Geoff will create a new host parsing framework with these three new components. It will be multi-select, with each component looking at the orte_job_t to decide if an option was provided that they should parse. Output will be the list of node objects
    * hostlist will require use of "sequential" mapper. Sequential mapper will not require -np to be provided.
+1. Jeff: Do we want to create some templates for Github issues / pull requests?
+   * Per https://github.com/blog/2111-issue-and-pull-request-templates
+   * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
+   * Howard will create a template for ompi-release that tells the user not to file issues there
+   * Add bot to create issues to move PRs against master to identified branches when PR is merged into master, auto-assign issues to PR author
