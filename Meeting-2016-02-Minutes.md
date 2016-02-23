@@ -79,3 +79,16 @@
 
 * Features for 2.1.0 -
    * OpenMP/Open MPI interop -
+   * Discussed --entry feature from Platform-MPI for loading and running mulitple PMPI_ profiling libraries.
+      * Jeff thinks Giles changes Fortran to call PMPI_ for Open MPI 2.0 - because there are a small number of places that you have to know if you were called from C or Fortran.
+      * Open MPI uses -runpath (LD_LIBRARY_PATH overwrites -rpath in some/most cases).
+      * ACTION - Mark will create a RFC with his write up and some example code to discuss further.
+   * Discussed --aff from Platform-MPI.  Mostly just syntactic sugar on top of existing Open MPI commands.
+      * Displayed some -aff and -prot output.
+   * Discussed --prot.  Platform-MPI prints in MPI_Init, but we don't know much until after the connections are demanded.
+      * Had some old discussion about 3 levels of printing:  modex(?), what we WANT to use, establish connections & print.
+      * Nathan - could do some setting up of BTLs to ask "Is this peer reachable", with some new BTL functionality.
+         * BTL send array in endpoint.  OB1 rotates messages over endpoints.
+      * Specifying the network interface using.  Multi-rail would be REALLY useful to see which and how many are in use.
+      * Nathan suggested adding this as downcall into PMLs, and have them report back up.
+      * Jeff - Would like to see number of rails, and number of ports, and list of network interfaces, maybe addressing.
