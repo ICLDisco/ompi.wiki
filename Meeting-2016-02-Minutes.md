@@ -12,7 +12,7 @@
    - ACTION: Nathan will create Pull Request so we can investigate - this will make this config option useless.
    - How many checks on lock?  Request, Comm, free list, ____, probably a dozen times?
 
-* GIT-ism  Please have first line of GIT commit messages be:
+Git etiquette: GIT-ism  Please have first line of GIT commit messages be:
 ` <area>: <= 50 characters of commit.`
 
 7) Ralph - Suggests splitting up OPAL and ORTE and OMPI configure.ac stuff.
