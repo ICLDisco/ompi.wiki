@@ -124,6 +124,7 @@ Attending Remotely:
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
    * 'nm' test for each framework?
+   * Singularity test(s)
 1. Jeff: Do we want to create some templates for Github issues / pull requests?
    * Per https://github.com/blog/2111-issue-and-pull-request-templates
    * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
