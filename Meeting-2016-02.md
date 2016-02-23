@@ -67,7 +67,6 @@ Attending Remotely:
    * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
    * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
-1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
 1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
 1. :phone: Ralph/George/Jeff/Edgar: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
    * In December, Ralph/George/Jeff talked about Intel's desire to use some of OPAL/ORTE/OMPI's frameworks in its own projects.  Ralph had previously been copying source code around between repositories, and it was pretty much a mess.
@@ -159,8 +158,15 @@ Attending Remotely:
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
    * IBM - working on it
+   * Cisco - verified has ident-string
    * Fujitsu - modifies code to include Fujitsu-specific text
    * Mellanox - working
    * Bull - Sylvain will ping someone to check
    * Intel - not sure if they distribute, but Ralph will check
    * We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to "Open MPI Community Distribution"
+1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
+   * None of the BTLs can set threads on if we configure it off
+   * Becoming of greater interest due to increased cores/die
+   * Some performance hit on shared memory (~40 nanoseconds) due to checking if opal_using_threads()
+   * Perhaps enable by default, but retain the ability to disable for those not wanting to accept the hit?
+   * Nathan to create PR with the change, modify opal_using_threads to add OPAL_UNLIKELY to help reduce the penalty, will flag Brian to ask if/why this is a bad idea
