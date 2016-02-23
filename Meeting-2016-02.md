@@ -78,9 +78,6 @@ Attending Remotely:
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
-1. Howard: let's start discussing the features we want for v2.1.0.
-   * OpenMP/Open MPI interop - might be able to help support this via schizo framework
-   * ...add your own favorite features here...
 1. Jeff: What should be our timeframe for forking for v3.0.0?
 1. :phone: Ralph: PMIx
    * Fault response APIs - definition, requests
@@ -193,3 +190,7 @@ Attending Remotely:
    * Leave the case where nothing is specified on direct launch alone - we will still bind by default in that case. Users can use the MCA param to request "do-not-bind", and admins can set that in the default MCA param file if they want
    * Look for envars to indicate "bind-to-none" was given to the RM on direct launch, and don't bind if so
    * Leave rest alone
+1. Howard: let's start discussing the features we want for v2.1.0.
+   * OpenMP/Open MPI interop - might be able to help support this via schizo framework
+      * Howard is experimenting with this now - sounds like schizo should provide the necessary hooks
+   * ...add your own favorite features here...
