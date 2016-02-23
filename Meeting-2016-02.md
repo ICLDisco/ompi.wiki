@@ -153,7 +153,7 @@ Attending Remotely:
 1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
 1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
 1. Memory Pool/Registration Cache rewrite
-
+1. George: request overhaul?
 
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
