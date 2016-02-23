@@ -92,3 +92,7 @@
       * Specifying the network interface using.  Multi-rail would be REALLY useful to see which and how many are in use.
       * Nathan suggested adding this as downcall into PMLs, and have them report back up.
       * Jeff - Would like to see number of rails, and number of ports, and list of network interfaces, maybe addressing.
+      * Suggestion: TCP2 - 2 TCP rails.
+      * Suggestion: has to be optional, because launching / teardown.  George points out much of info in Modex.
+      * Suggestion: gather some info about what was actually used in Finalize.
+      * Suggestion: Name, compare all names for BTLs - if there is an EXCEPTION - 
