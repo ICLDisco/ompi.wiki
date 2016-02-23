@@ -65,4 +65,11 @@
 * 1.10.3 -host -np 2 will error saying OVERSUBSCRIBED.
    - Went in, reviewed, went through the cycle.
    - We hate this, but no one is going to fix.
-   
+
+* SLURM direct launch auto-binding.
+   - Resolved to leave srun myapp binding.
+   - Resolved to fix srun --cpu_bind=none (can detect, and not bind)
+   - Already works when users specify srun binding, or mpi bindings.
+
+* MPI / OpenMP hybrid, especially Nested OMP  (#parallel do loops).
+  
