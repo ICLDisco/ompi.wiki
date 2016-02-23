@@ -60,9 +60,6 @@ Attending Remotely:
       1. Network interface(s) being used
       1. Some kind of descriptive name of the network interface(s) being using for each interface
       1. Transport protocol being used on each interface
-1. :phone: Artem: Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
-   1. How can a customer have a single OMPI installation, but still have vendor/distribution-specific enhancements?
-   1. Or is that the wrong question -- should we really be working to enable individual component distribution?  This would disallow vendors from distributing patches to core.
 1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
    * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
@@ -197,3 +194,8 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
 1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
    * **Ralph pointed out that some mapping of Platform-to-OMPI options could be accommodated via schizo framework. Will work with Geoff to see what makes sense and/or needs to be changed to make that feasible**
    * **New options will be added by IBM via PR**
+1. :phone: Artem: Mellanox/LANL have raised a good point that customers do not want to have multiple different Open MPI installations in their environments (e.g., Vendor A OMPI and Vendor B OMPI and community OMPI).
+   1. How can a customer have a single OMPI installation, but still have vendor/distribution-specific enhancements?
+   1. Or is that the wrong question -- should we really be working to enable individual component distribution?  This would disallow vendors from distributing patches to core.
+   * **We don't take the patches in our tarball, but we did add the infrastructure so user's can download patches and then use this option to apply them on-site**
+   * **Mellanox is satisfied with this approach, so nothing needs to be done.**
