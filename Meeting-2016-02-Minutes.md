@@ -95,4 +95,12 @@
       * Suggestion: TCP2 - 2 TCP rails.
       * Suggestion: has to be optional, because launching / teardown.  George points out much of info in Modex.
       * Suggestion: gather some info about what was actually used in Finalize.
-      * Suggestion: Name, compare all names for BTLs - if there is an EXCEPTION - 
+      * Suggestion: Name, compare all names for BTLs - if there is an EXCEPTION print that out LOUDLY.
+      * could print just * for each "node" in NxN graph.
+
+* Mellanox/LANL - customer don't want different multiple Open MPI installations in their environment.
+   * Intent - Vendor would supply platform.path, and the customer would put it into a special directory.  Got the mechanism, but didn't take the specific patches.
+   * --with-platform=FILE - Mellanox can publish these patches, and customers can build with it.
+   * Something shows up in ompi_info when they do --with-platform=FILE.
+   * 
+
