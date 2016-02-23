@@ -34,3 +34,12 @@
       - Like a Platform File.  Have a tool that exports a complete Platform File for ALL options.
       - Can't use Linux system because it's all GPL, but perhaps other systems out there.
    - configure --help is build from M4 system.
+
+* --host and --hostfile behavior (Ralph+Jeff)
+   - PR 1353 seems to have gone too far.
+   - Can we avoid a flip-flop between 1.10.x and 2.x?
+   - NEW BEHAVIOR: --host when running under a resource manager and user didn't say -np X
+      * No longer auto-compute number of procs, it's an error.
+      * add an option "filme up" that says to run as many procs as to fill up all slots on each node.
+      * one way or another, you must specify number of processes.
+      * If you don't specify the number of processes using any of these flags, then number of processes per node will be error.
