@@ -193,6 +193,7 @@ Attending Remotely:
    * **General agreement between George, Dave, and Jeff about what shall be proposed next week (rest of us don't care!)**
 1. Geoff: `mpirun --entry` method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
 1. Geoff: `mpirun --aff` yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via `mpirun -aff ____`.
+Notes : https://gist.github.com/markalle/52fb42c701267c49b450
 1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
    * **Ralph pointed out that some mapping of Platform-to-OMPI options could be accommodated via schizo framework. Will work with Geoff to see what makes sense and/or needs to be changed to make that feasible**
    * **New options will be added by IBM via PR**
