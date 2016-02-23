@@ -117,9 +117,6 @@ Attending Remotely:
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
-1. Ralph: Singularity container support
-   * when to release?
-   * supported shared memory models (currently: vader)?
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
 1. Geoff: `mpirun --entry` method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
@@ -190,6 +187,7 @@ Attending Remotely:
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
       * Howard is experimenting with this now - sounds like schizo should provide the necessary hooks
    * ...add your own favorite features here...
+      * Singularity container support
       * PLEASE ADD FEATURES HERE
 1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
