@@ -48,6 +48,7 @@
       * otherwise, need to start up daemons to each detect and communicate back just to compute.
    - Some use cases (Fault Tollerant MPI) where users want to specify MORE hosts, but run on less hosts to start.
    - Check to see if command line request REQUIRES deeper node topogy info, then ask PMIx for the info, if PMIx can't give us info, then we'll launch DVM daemons to query that info.
+   - Jeff document in PR 1353.
    - OKAY with IBM just adding Platform MPI --hostlist syntax to specify both number of procs and hostfile.  And document.
       - ACTION: Geoff will make this happen and file PR.
    
