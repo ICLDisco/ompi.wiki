@@ -126,73 +126,73 @@ Attending Remotely:
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
    * **IBM - working on it**
-   * Cisco - verified has ident-string
-   * Fujitsu - modifies code to include Fujitsu-specific text
-   * Mellanox - working**
-   * Bull - Sylvain will ping someone to check
-   * Intel - not sure if they distribute, but Ralph will check
-   * We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to "Open MPI Community Distribution"
+   * **Cisco - verified has ident-string**
+   * **Fujitsu - modifies code to include Fujitsu-specific text**
+   * **Mellanox - working**
+   * **Bull - Sylvain will ping someone to check**
+   * **Intel - not sure if they distribute, but Ralph will check**
+   * **We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to "Open MPI Community Distribution"**
 1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
    * None of the BTLs can set threads on if we configure it off
    * Becoming of greater interest due to increased cores/die
    * Some performance hit on shared memory (~40 nanoseconds) due to checking if opal_using_threads()
    * Perhaps enable by default, but retain the ability to disable for those not wanting to accept the hit?
-   * Nathan to create PR with the change, modify opal_using_threads to add OPAL_UNLIKELY to help reduce the penalty, will flag Brian to ask if/why this is a bad idea
+   * **Nathan to create PR with the change, modify opal_using_threads to add OPAL_UNLIKELY to help reduce the penalty, will flag Brian to ask if/why this is a bad idea**
 1. :phone: Jeff: Git etiquette: should we start doing "git standard" first-lines in commit messages?
    * There are some markdown techniques that make searches easier (git shortlog and git graph)
-   * Request that people follow the proper format
+   * **Request that people follow the proper format**
       * First line: area affected by the commit followed by a colon, followed by short one-line description
       * Blank line
       * Longer description
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
-   * Go ahead, gradual series of PR's to split the projects
-   * General request that people cleanup use of OMPI names in OPAL
+   *** Go ahead, gradual series of PR's to split the projects**
+   * **General request that people cleanup use of OMPI names in OPAL**
 1. Discussion that came up on the user list about how to help users ensure that they build Open MPI the way that they think they have built it (e.g., did they really build TM support?): http://www.open-mpi.org/community/lists/devel/2016/01/18497.php
    * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
    * Would be *sooooo* nice if we could do something other than Bourne shell programming! :frown:  (i.e., for each framework / component to save itself in a data structure/hash, and then prettyprint that data structure at the end)
    * What if we put only "critical" things in a summarized list at the end of configure? Problem is: how do we decide which is and isn't included?
-   * Nathan will add a .m4 macro to add your functionality to the summary to be printed at the end of configure. We will self-police to keep this from becoming overwhelming
-   * Issue filed: Modify ompi_info --all to include output of the framework/component table
-   * Maybe someday when someone has time: some kind of "make menu" that emits a platform file?
-   * Geoff Paulsen will generate an example platform file that contains all the options, manually edited to break it into sections (e.g., RTE's, networks)
+   * **Nathan will add a .m4 macro to add your functionality to the summary to be printed at the end of configure. We will self-police to keep this from becoming overwhelming**
+   * **Issue filed: Modify ompi_info --all to include output of the framework/component table**
+   * **Maybe someday when someone has time: some kind of "make menu" that emits a platform file?**
+   * **Geoff Paulsen will generate an example platform file that contains all the options, manually edited to break it into sections (e.g., RTE's, networks)**
 1. Jeff+Ralph: `--host` and `--hostfile` behavior (Ralph's favorite topic!).
    * The PR https://github.com/open-mpi/ompi/pull/1353 seems to have gone too far
    * Can we avoid a flip-flip between 1.10.x and 2.x?
    * Geoff - Interest in --hostlist behavior from Platform-MPI?  looks something like: --hostlist "mpi0[1-4,6]:2"
    * Another much more complex example:  --hostlist "mpi[01-10:2,13-11:4,16]:2,clustA[01-04]:4"
-   * If num procs is not specified, we will exit with error
-   * Add a new option for "fill-me-up", one per "slot"
-   * If the user cmd line requires topological detail, then we will look to the hostfile and resource manager (via PMIx) first. If we can't get it otherwise, then launch the DVM to get it. Otherwise, we will not launch the DVM as we don't need the topological detail.
-   * Geoff will create a new host parsing framework with these three new components. It will be multi-select, with each component looking at the orte_job_t to decide if an option was provided that they should parse. Output will be the list of node objects
-   * hostlist will require use of "sequential" mapper. Sequential mapper will not require -np to be provided.
+   * **If num procs is not specified, we will exit with error**
+   * **Add a new option for "fill-me-up", one per "slot"**
+   * **If the user cmd line requires topological detail, then we will look to the hostfile and resource manager (via PMIx) first. If we can't get it otherwise, then launch the DVM to get it. Otherwise, we will not launch the DVM as we don't need the topological detail.**
+   * **Geoff will create a new host parsing framework with these three new components. It will be multi-select, with each component looking at the orte_job_t to decide if an option was provided that they should parse. Output will be the list of node objects**
+   * **hostlist will require use of "sequential" mapper. Sequential mapper will not require -np to be provided.**
 1. Jeff: Do we want to create some templates for Github issues / pull requests?
    * Per https://github.com/blog/2111-issue-and-pull-request-templates
    * If nothing else, perhaps an issue template for ompi-release that says "DON'T FILE ISSUES AGAINST THIS REPO"
-   * Howard will create a template for ompi-release that tells the user not to file issues there
-   * Add bot to create issues to move PRs against master to identified branches when PR is merged into master, auto-assign issues to PR author
-   * Perhaps use labels in place of or in addition to issues? Implementer can decide!
+   * **Howard will create a template for ompi-release that tells the user not to file issues there**
+   * **Add bot to create issues to move PRs against master to identified branches when PR is merged into master, auto-assign issues to PR author**
+   * **Perhaps use labels in place of or in addition to issues? Implementer can decide!**
 1. Ralph: Don't try to bind tasks when direct launched by an external launcher that did no binding?
    * See https://github.com/open-mpi/ompi/pull/1386
    * use-case of concern in cited ticket was OpenMP. We have hit this issue of binding on OpenMP applications before. With the schizo framework, and the ability to specify multiple personalities, should we add a personality option for OpenMP that turns off binding?
    * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
-   * Leave the case where nothing is specified on direct launch alone - we will still bind by default in that case. Users can use the MCA param to request "do-not-bind", and admins can set that in the default MCA param file if they want
-   * Look for envars to indicate "bind-to-none" was given to the RM on direct launch, and don't bind if so
-   * Leave rest alone
+   * **Leave the case where nothing is specified on direct launch alone - we will still bind by default in that case. Users can use the MCA param to request "do-not-bind", and admins can set that in the default MCA param file if they want**
+   * **Look for envars to indicate "bind-to-none" was given to the RM on direct launch, and don't bind if so**
+   * **Leave rest alone**
 1. Howard: let's start discussing the features we want for v2.1.0.
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
-      * Howard is experimenting with this now - sounds like schizo should provide the necessary hooks
+      * **Howard is experimenting with this now - sounds like schizo should provide the necessary hooks**
    * ...add your own favorite features here...
-      * Singularity container support
-      * PLEASE ADD FEATURES HERE
+      * **Singularity container support**
+      * _**PLEASE ADD FEATURES HERE**_
 1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
    * [This issue is coming up in front of the MPI Forum as a whole](http://lists.mpi-forum.org/mpi-forum/2016/02/3173.php)
    * George / Dave: what are you going to propose to the Forum next week?
-   * General agreement between George, Dave, and Jeff about what shall be proposed next week (rest of us don't care!)
+   * **General agreement between George, Dave, and Jeff about what shall be proposed next week (rest of us don't care!)**
 1. Geoff: `mpirun --entry` method for wrapping multiple PMPI profiling libraries at runtime via fancy function pointer code.
 1. Geoff: `mpirun --aff` yet another way to specify bindings.  From Platform MPI, very similar to existing method at backend (parsing the strings obtained from hwload), but exposes different syntax via `mpirun -aff ____`.
 1. Geoff: `mpirun --prot` - print pt2pt connection methods used for process to process communication.
-   * Ralph pointed out that some mapping of Platform-to-OMPI options could be accommodated via schizo framework. Will work with Geoff to see what makes sense and/or needs to be changed to make that feasible
-   * New options will be added by IBM via PR
+   * **Ralph pointed out that some mapping of Platform-to-OMPI options could be accommodated via schizo framework. Will work with Geoff to see what makes sense and/or needs to be changed to make that feasible**
+   * **New options will be added by IBM via PR**
