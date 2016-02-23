@@ -125,13 +125,13 @@ Attending Remotely:
 
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
-**   * IBM - working on it**
-   *** Cisco - verified has ident-string**
-   *** Fujitsu - modifies code to include Fujitsu-specific text**
-   *** Mellanox - working**
-   *** Bull - Sylvain will ping someone to check**
-   *** Intel - not sure if they distribute, but Ralph will check**
-   *** We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to **"Open MPI Community Distribution"
+   * **IBM - working on it**
+   * Cisco - verified has ident-string
+   * Fujitsu - modifies code to include Fujitsu-specific text
+   * Mellanox - working**
+   * Bull - Sylvain will ping someone to check
+   * Intel - not sure if they distribute, but Ralph will check
+   * We will change the master repo to say "Unknown distribution" and modify the nightly/release scripts to set it to "Open MPI Community Distribution"
 1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
    * None of the BTLs can set threads on if we configure it off
    * Becoming of greater interest due to increased cores/die
