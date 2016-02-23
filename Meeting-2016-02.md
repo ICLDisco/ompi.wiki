@@ -147,7 +147,7 @@ Attending Remotely:
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
-   *** Go ahead, gradual series of PR's to split the projects**
+   * **Go ahead, gradual series of PR's to split the projects**
    * **General request that people cleanup use of OMPI names in OPAL**
 1. Discussion that came up on the user list about how to help users ensure that they build Open MPI the way that they think they have built it (e.g., did they really build TM support?): http://www.open-mpi.org/community/lists/devel/2016/01/18497.php
    * How to have a solution that is "easy enough" for average users, but powerful enough to catch common cases (e.g., where feature X's headers/libs are in a non-default location, and user *assumes* that OMPI found them anyway/included support).
