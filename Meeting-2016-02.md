@@ -69,7 +69,7 @@ Attending Remotely:
    * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
 1. Nathan: Do we really need `--enable-mpi-thread-multiple` any more?
 1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
-1. :phone: Ralph/George/Jeff: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
+1. :phone: Ralph/George/Jeff/Edgar: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
    * In December, Ralph/George/Jeff talked about Intel's desire to use some of OPAL/ORTE/OMPI's frameworks in its own projects.  Ralph had previously been copying source code around between repositories, and it was pretty much a mess.
    * After much discussion, we realized that Ralph can just link projects like SCON against `libopen-rte.so` and just access the frameworks that he wants.  I.e., do a full install of ORTE (or probably OMPI?) using `--with-devel-headers`, and then literally treat OMPI/ORTE/OPAL frameworks just like any other shared library.  Yay!
    * Sidenote: just for cleanliness, Ralph will "tighten up" each ORTE framework to require as few dependencies as possible
