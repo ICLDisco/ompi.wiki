@@ -54,10 +54,6 @@ Attending Remotely:
 
 ## Suggested topics:
 
-Wednesday morning suggestions (requested by Perry and Rayaz):
- * PMIx
- * MTT
-
 1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
    * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
