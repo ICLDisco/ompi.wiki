@@ -136,4 +136,13 @@
       * On command line can take lowercase (hint) or Uppercase (Demand) - -xxx, -XXX.
       * When doing "hybrid" approaches, like ROCE or IPoIB, command line looks like protocol, and some additional parameters to supply additional information when needed.
       * Seperate -intra=nic option to specify don't use shared memory for ranks on same node.
-
+   * Open MPI is similar, but inclusive rather than exclusive.
+* https://www.open-mpi.org/community/lists/devel/2015/10/18154.php
+   * Have the delema of choice.
+   * Do Providers have preferences of paths?  Ex: MxM BTL, MxM MTL, UCX, openib
+      * Not a convient way to disable multiple paths to same thing.
+   * Probably going to get into multiple conflicting use-cases.
+   * Each component *COULD* register multiple short names.  and disabling one short name would disable everything that registered that short name.
+   * If you ask to include something that's not possible, it's an abort error.
+   * If you exclude something that isn't possible continue running.
+   * If user specifies "MxM" autodetection will determine if it uses PML or MTL based on priorities.
