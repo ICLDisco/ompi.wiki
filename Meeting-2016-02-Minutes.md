@@ -222,3 +222,7 @@ Collaboration:
       * Procedures are implemented as components of MFH framework.
       * can wrap ALL functions at MPI layer via CPP magic by defining 
       * OMPI_MFH_FOO_DEFINE()  in ompi/mca/mfh/foo/mfh_foo_call.h
+      * which functions to hook are configured by #if.
+      * can hook C or Fortran or both.
+      * Originally designed for exclusion control between an application thread and a progress thread.
+      * Fujitsu MPI is NOT thread safe, so needs exclusion control.
