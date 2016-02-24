@@ -58,12 +58,6 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
  * PMIx
  * MTT
 
-1. :phone: Ralph: PMIx
-   * Fault response APIs - definition, requests
-   * Information request APIs - definition, requests
-   * If/how we integrate the above into OMPI
-   * Memory and file descriptor leaks in the server
-   * Remove the barrier at the end of MPI_Init?
 1. Jeff: Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
    1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
    1. Related question for MPI_T: we have tool developers asking if we can report the following:
@@ -117,7 +111,6 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
 1. Memory Pool/Registration Cache rewrite
 1. George: request overhaul?
-1. Artem: Shipping of UCX with OMPI sources.
 
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
@@ -209,3 +202,15 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * IBM suggests reuse of Platform approach: have orted hit itself with SIGTSTP and trap it, signal will propagate to all children since they remain in orted's process group, orted ignores signal to remain awake
 1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
    * **Resolved: George to move the code to `ompi/contrib` and file a PR to move it to v2.1.0.**
+1. :phone: Ralph: PMIx
+   * Fault response APIs - definition, requests
+   * Information request APIs - definition, requests
+   * If/how we integrate the above into OMPI
+      * **Expose desired APIs via MPI extension, support multiple fault response modes (e.g., ULFM, run thru, etc)**
+   * Memory and file descriptor leaks in the server
+   * Remove the barrier at the end of MPI_Init?
+      * **Will make this an option, default to barrier, controlled by MCA parameter**
+1. MTT status
+   * **Ralph and Josh described current status**
+1. Artem: Shipping of UCX with OMPI sources.
+   * **No issue so long as the build system is setup to allow internal and external library support as upstream distros will not allow the embedded library**
