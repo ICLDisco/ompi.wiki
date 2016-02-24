@@ -135,6 +135,7 @@ Attending Remotely:
       * First line: area affected by the commit followed by a colon, followed by short one-line description
       * Blank line
       * Longer description
+   * [Here's a good description of good git commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 1. Ralph: Further cleanup of the code base for project separation
    * Split autogen.pl and configure.ac by project?
    * Cleanup naming conventions - still have "ompi" in the "opal" layer, "ompi" named configure variables in the opal layer, etc.
