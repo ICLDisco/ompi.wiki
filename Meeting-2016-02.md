@@ -105,11 +105,6 @@ Attending Remotely:
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
    * 'nm' test for each framework?
    * Singularity test(s)
-1. Jeff: Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
-   * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
-   * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
-   * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
-   * How does is this affected when run under CGROUPs?
 1. :phone: Josh: Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
@@ -199,3 +194,9 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    1. Or is that the wrong question -- should we really be working to enable individual component distribution?  This would disallow vendors from distributing patches to core.
    * **We don't take the patches in our tarball, but we did add the infrastructure so user's can download patches and then use this option to apply them on-site**
    * **Mellanox is satisfied with this approach, so nothing needs to be done.**
+1. Jeff: Per https://github.com/open-mpi/ompi/issues/1379, it looks like MPI processes are "becoming invisible" to the resource manager (SLURM, in Cisco's case).  Ralph and Jeff are pretty sure that are some point in the past, we set the orted to create its own process group and launch all MPI processes in that.  This means that if/when the RM tries to kill the process group that it launches, it won't kill any of the MPI processes (because they opted out / created their own process group).
+   * Ralph thinks that this may have been done so that we could deliver a signal to the entire MPI process group and not signal the orted.  He remembers that this was a Sun-asked-for feature.
+   * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
+   * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
+   * How does is this affected when run under CGROUPs?
+   * Ralph will modify the orted to no leave 
