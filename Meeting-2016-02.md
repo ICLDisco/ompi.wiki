@@ -54,10 +54,6 @@ Attending Remotely:
 
 ## Suggested topics:
 
-1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
-   * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
-   * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
-   * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
 1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
 1. :phone: Ralph/George/Jeff/Edgar: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
    * In December, Ralph/George/Jeff talked about Intel's desire to use some of OPAL/ORTE/OMPI's frameworks in its own projects.  Ralph had previously been copying source code around between repositories, and it was pretty much a mess.
@@ -218,4 +214,9 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * **Ralph will publish a proposal - we will rename libraries to <project>_<framework>_<component>.la**
 1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
    * This may have been solved already...?
-
+   * **George and Nathan have agreed**
+1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
+   * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
+   * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
+   * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
+   * **No issue with recombining libraries, need to look closer at whether ORTE/OPAL symbols still need to be public**
