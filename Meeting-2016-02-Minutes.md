@@ -244,3 +244,5 @@ Collaboration:
       * FEFS is based on Lustre - which to use?
       * OMPIO datatype engine is much better than ROMIO.  Today Edgar says ROMIO.
    * Non-blocking collectives - libNBC?  want to investigate.
+      * No - just have it for conformance.  
+   * Planning to move to a new TOFU interface, and if/when they do that, then they can contribute BTL to community.
