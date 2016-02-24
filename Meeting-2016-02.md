@@ -223,4 +223,4 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * **Deferred to offline**
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
-   * **Generic hook name, static framework, in opal layer**
+   * **Generic hook name, static framework, in opal layer, single-threaded**
