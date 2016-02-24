@@ -58,12 +58,6 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
  * PMIx
  * MTT
 
-1. Jeff: Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
-   1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
-   1. Related question for MPI_T: we have tool developers asking if we can report the following:
-      1. Network interface(s) being used
-      1. Some kind of descriptive name of the network interface(s) being using for each interface
-      1. Transport protocol being used on each interface
 1. Jeff+Ralph: Re-discuss the separation of our libraries into libmpi, libopen-rte, and libopen-pal.
    * Beginning of the project: there was just libmpi.  Later, it was split into projects, and then the project libraries.  Later, the build was unified back into libmpi again.
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
@@ -214,3 +208,13 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * **Ralph and Josh described current status**
 1. Artem: Shipping of UCX with OMPI sources.
    * **No issue so long as the build system is setup to allow internal and external library support as upstream distros will not allow the embedded library**
+1. Jeff: Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
+   1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
+   1. Related question for MPI_T: we have tool developers asking if we can report the following:
+      1. Network interface(s) being used
+      1. Some kind of descriptive name of the network interface(s) being using for each interface
+      1. Transport protocol being used on each interface
+   * Add command line option (e.g., --net) so user can specify "disable:netname" to direct that all components connected to that "netname" shall disqualify themselves
+   * Also exposed as an MCA parameter
+   * Components will register one or more "short name" identifiers that can be checked against those given by user
+   * Short names will be exposed via ompi_info
