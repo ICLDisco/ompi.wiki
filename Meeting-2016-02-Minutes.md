@@ -252,4 +252,4 @@ Collaboration:
    * SPARC64 based CPUs - 32core (FX100) or 16 core (FX10) per node.
    * ~ 100 nodes
    * Would Fujitsu be allowed to publish test results?  - Yes they want to publish.
-   * 
+   * How can Fujitsu publish MTT if not directly connected to Internet?  - Some Relay mechanism needed.
