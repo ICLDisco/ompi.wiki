@@ -66,17 +66,6 @@ Attending Remotely:
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
 1. Jeff: What should be our timeframe for forking for v3.0.0?
-1. Ralph+George: Routing framework
-   * What does this morph into as we move to OFI/BTLs under RML?
-   * What happens to RML resilience, which currently flows through the routed framework?
-1. Jeff+Ralph: TCP OOB component currently takes all IP addresses from all peers and tries to connect to them in order.  If it fails to connect, it will timeout and move on and try the next IP address to the peer -- but it can stall the job for 30-60 seconds (during MPI_INIT) with no real output/feedback to the user, unless `oob_base_verbose` is high.
-   * Can we make this better?
-   * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
-   * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
-   * Or ...?
-1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
-   * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
-   * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
 1. Discuss some additional tests
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
@@ -220,3 +209,17 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * In Dec 2012 ([here's the commit](https://github.com/open-mpi/ompi/commit/97cc91600754a7707baff042c92ff6531588b4f5)), we split the build back into 3 libraries.  The commit message cites discussion at the [Dec 2012 Open MPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2012-12) -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes.  Was it just because we developers like having 3 smaller libraries?  Or is there some deeper technical issue?  Neither Ralph nor Jeff remembers.  :frowning: 
    * Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem.  ...but we cannot recall if there are undesirable side-effects.
    * **No issue with recombining libraries, need to look closer at whether ORTE/OPAL symbols still need to be public**
+1. Ralph+George: Routing framework
+   * What does this morph into as we move to OFI/BTLs under RML?
+   * What happens to RML resilience, which currently flows through the routed framework?
+   * **Deferred to offline**
+1. Jeff+Ralph: TCP OOB component currently takes all IP addresses from all peers and tries to connect to them in order.  If it fails to connect, it will timeout and move on and try the next IP address to the peer -- but it can stall the job for 30-60 seconds (during MPI_INIT) with no real output/feedback to the user, unless `oob_base_verbose` is high.
+   * Can we make this better?
+   * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
+   * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
+   * Or ...?
+   * **Deferred to offline**
+1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
+   * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
+   * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
+   * **Deferred to offline**
