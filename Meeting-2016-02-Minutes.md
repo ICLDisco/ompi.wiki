@@ -261,3 +261,18 @@ Collaboration:
 * Framework rename from mca_framework_component, name project_framework_component in package libdir.  Shooting for Open MPI 2.1
    * A couple of ISVs that do this.
 
+* Multiple Libraries issue:
+   * App links against 3 libs.  orte, orcm, mpi.
+   * ACTION: agreed to slurp 3 libraries back to 1 library, and hopefully only expose MPI symbols in libmpi.
+
+* Static Framework for licensing. 
+   * name it more generically: ompi/mca_hooks - mpi init_fini hooks. 
+   * opal_init - borth orted, and ranks - no communicators available.  - Can use PMI-x to do communication.  
+      * opal_init_util - don't have to get key here.
+   * Framework should live in opal, but can open the framework wherever.
+   * orte_init - has communication.  available.
+   * use string instead of enum to plugin to framework to get hooks multiple.
+      * many of many - allow multiple callbacks.
+   * opal_showhelp something nice and abort - If want abort and don't want mpirun to show another error.
+   * Don't worry about threading.
+   
