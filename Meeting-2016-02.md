@@ -73,8 +73,6 @@ Attending Remotely:
    * Singularity test(s)
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
-1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
-   * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
 1. Memory Pool/Registration Cache rewrite
 1. George: request overhaul?
 
@@ -223,3 +221,6 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
    * **Deferred to offline**
+1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
+   * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
+   * **Generic hook name, static framework, in opal layer**
