@@ -201,4 +201,4 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * **Ralph will modify the orted to not put the application procs in a separate process group**
    * Please see https://www.open-mpi.org/community/lists/devel/2016/02/18612.php for explanation of the issue - **this question needs to be revisited**
 1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
-   * ***Resolved: George to move the code to `ompi/contrib` and file a PR to move it to v2.1.0.***
+   * **Resolved: George to move the code to `ompi/contrib` and file a PR to move it to v2.1.0.**
