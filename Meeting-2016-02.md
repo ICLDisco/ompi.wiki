@@ -65,7 +65,6 @@ Attending Remotely:
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
-1. Jeff: What should be our timeframe for forking for v3.0.0?
 1. Discuss some additional tests
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
@@ -139,6 +138,13 @@ Attending Remotely:
       * **Howard is experimenting with this now - sounds like schizo should provide the necessary hooks**
    * ...add your own favorite features here...
       * **Singularity container support**
+      * **Debugger support, PMIx 1.2 upgrade [may move to 2.0.1]**
+      * **Treematch**
+      * **OSHMEM/UCX atomics support**
+      * **Mpool/rcache update**
+      * **OpenMP/MPI hybrid operations**
+      * **MPI_Info update**
+      * **Slurm-native Cray support?**
       * _**PLEASE ADD FEATURES HERE**_
 1. George: [Per #1308](https://github.com/open-mpi/ompi/pull/1308), there's an ambiguity between the info key value that a user/application sets with MPI_COMM_INFO_SET and the value that is actually propagated to a child communicator via MPI_COMM_DUP_WITH_INFO: does it use the value that the user set, or the value that OMPI decided to use?
    * [Jeff proposed one possibility here](https://github.com/open-mpi/ompi/pull/1308#issuecomment-184321845)
@@ -224,3 +230,5 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
    * **Generic hook name, static framework, in opal layer, single-threaded**
+1. Jeff: What should be our timeframe for forking for v3.0.0?
+   * **Proposal: cap the 2.x series with 2.1, perhaps with a 2.2 for a cleanup feature/bug release. Branch for v3.x once 2.1 is released, recognizing that 3.x may linger for awhile prior to 3.0.0 release while it stabilizes. Aiming for v3.x branch sometime summer 2016**
