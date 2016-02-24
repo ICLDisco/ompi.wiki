@@ -93,8 +93,6 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
    * 'nm' test for each framework?
    * Singularity test(s)
-1. :phone: Josh: Review MTT database schema
-   * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
@@ -220,4 +218,7 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * Source Code Contribution
    * Collaborative Development
    * Contribution for Quality
+1. :phone: Josh: Review MTT database schema
+   * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
+   * **Yay!**
 
