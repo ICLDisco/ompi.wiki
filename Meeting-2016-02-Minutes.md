@@ -180,3 +180,45 @@
    * How can the users figure out what the options are?  If we use registration system, can use ompi_info.
    * Sticky because head node doesn't neccisarily.  
    * libfabric - fi_info shows options - lists everything that's built in, UCX?  We dont want to initialize library.
+
+--- Wednesday after Lunch --
+
+Takahiro Kawashari - Fujitsu presents.
+Fujitsu Roadmap - K Computer FX10 and FX100 in operation now.
+   * Flagship 2020 project is post K computer.
+   * 2016-2017 - Fujitsu MPI is OMPI 1.8.4 based.  (Skipping 1.10, but backporting many bugfixes)
+   * 2018 sometime Fujitsu MPI will update to OMPI 2.0.x
+   * late 2019 Fujitsu MPI will move to OMPI 3.0.x - Post K computer (mid 2020).
+Post K computer - true use of several million processes.  targeting < 1GB memory usage per process.
+   * Open MPI 2.0 add-procs will be a big win here.
+   * SPARC 64 IXFX - TWO CCNUMA NODES.
+   * TOFU2 - 6D TORUS/MESH; 4 RDMA engines per node (put, get, atomic); Global barrier with reduction operation.
+   * tofu BTL, tofu LLP
+   * tofu specific collectives mtofu COLL.
+   * tofu OSC.  Progress thread on  assistant core (OPAL runtime) - developed for tofu purpose (not same as Open MPI progt).
+   * Tofu - Processess management (no orted)
+   * FEFS (Fujitsu's filesystem) ad_fefs in ROMIO.
+   * statistical information for tuning.... and others.
+Challenges:
+   * Reducing memory consumption for exa-scale (10M)
+   * Reducing MPI_Init/Finalize time for exa-scale 
+   * Collective communication algorithms tunes for the new interconnect.
+   * Supporting the next MPI standard such as MPI-4.0?
+   * many-core processing, power saving, etc.
+Collaboration:
+   * Submitted PRs and patches for bug fixes.
+   * Plan to merge some enhancements.
+   * Develop new features and performance improvements
+   * run MTT on our machines
+   * Provide test programs.
+   * Some source code contribution plan target for OMPI 2.1 or 3.0?
+      * Statistical tuning.
+   * Plan to reimplement statistical information based on MPI_T performance variable and contribute back.
+   * Feedback PAPI has a system to expose software counters.  PAPI will go through MPI_T.
+   * Fujitsu MPI has timeout-based deadlock detection feature. (~ 1 minute)
+      * --mca mpi_deadlock_timeout <second>  
+      * not intellegent, but sufficient for most deadlock bugs.  timing Requests call WAIT on.
+   * MPI Function hook (1/3) like PMPI but at configure time instead of link or runtime.
+      * Procedures are implemented as components of MFH framework.
+      * can wrap ALL functions at MPI layer via CPP magic by defining 
+      * OMPI_MFH_FOO_DEFINE()  in ompi/mca/mfh/foo/mfh_foo_call.h
