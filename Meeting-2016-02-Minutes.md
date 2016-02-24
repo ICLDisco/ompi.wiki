@@ -255,3 +255,9 @@ Collaboration:
    * How can Fujitsu publish MTT if not directly connected to Internet?  - Some Relay mechanism needed.
    * Currently only support MPI_THREAD_SERIALIZED with progress thread.  Not MPI_THREAD_MULTIPLE.
 
+* Edgar reported some OMPI vs ROMIO performance numbers in various cases.
+   * Bottom line is OMPI performance is quite on par, or better in many cases due to more efficent datatype representation and progression engine hooks (only for BTLs???)
+
+* Framework rename from mca_framework_component, name project_framework_component in package libdir.  Shooting for Open MPI 2.1
+   * A couple of ISVs that do this.
+
