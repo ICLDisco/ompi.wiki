@@ -236,3 +236,10 @@ Collaboration:
       * ULFM: fault-tolerance.org - George is hoping pull it back in after PMI-x integration.
       * endpoints: thought it'd be accepted into MPI standard by now.
          * We don't see endpoints in MPI Forum next week, Open MPI is watching, seems plausable, but hasn't tried yet.
+   * PMI-x - considering using PMIx API instead of Fujitsu proprietary API.
+      * may collaborate to design exa-scale and fault tolerant capable API.
+   * Fujitsu interestes: Memory footprint; launch scaling; ULFM; power control/management; common predefined info keys.  Network topology information, etc.
+   * Display graph of parallelizing MPI_Pack, can get good parallelization IF large blocks and many blocks, and extra cores to do the work.
+   * Fujitsu MPI - OMPIO or ROMIO?
+      * FEFS is based on Lustre - which to use?
+   * Non-blocking collectives - libNBC?  want to investigate.
