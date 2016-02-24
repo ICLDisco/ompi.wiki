@@ -88,10 +88,6 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
-1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
-   * Source Code Contribution
-   * Collaborative Development
-   * Contribution for Quality
 1. Discuss some additional tests
    * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
    * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
@@ -219,4 +215,9 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    1. **Components will register one or more "short name" identifiers that can be checked against those given by user**
    1. **Short names will be exposed via ompi_info**
    1. **Hide the "self" BTL as it is not optional anyway**
+   1. **Still many issues (e.g., does "disable TCP" disable the RTE's TCP components as well?), but we will take baby steps first and deal solely with the MPI layer**
+1. :phone: Fujitsu: Collaboration of Fujitsu and Open MPI Community
+   * Source Code Contribution
+   * Collaborative Development
+   * Contribution for Quality
 
