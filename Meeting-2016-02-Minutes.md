@@ -235,4 +235,4 @@ Collaboration:
       * ULFM and endpoints - in Open MPI 2.1 or 3.0 and post K computer 2020.
       * ULFM: fault-tolerance.org - George is hoping pull it back in after PMI-x integration.
       * endpoints: thought it'd be accepted into MPI standard by now.
-         * 
+         * We don't see endpoints in MPI Forum next week, Open MPI is watching, seems plausable, but hasn't tried yet.
