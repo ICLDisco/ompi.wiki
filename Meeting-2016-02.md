@@ -78,9 +78,6 @@ Attending Remotely:
    * E.g., use usnic-btl-like network graph solving to figure out which local interface should be used to communicate with which remote interface?
    * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
    * Or ...?
-1. Renaming the component DLL's using the project-level name - i.e., change mca_ess_tm.la to orte_ess_tm.la. This would remove the current restriction against having the same framework name in two different projects, which is becoming more of an issue as ORTE and OPAL are reused.
-1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
-   * This may have been solved already...?
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
    * Jeff has an old note about this -- something about conflicting version numbers between OPAL and ORCM...?  I don't remember the exact context.
    * The usNIC BTL currently uses the OPAL version number to determine what to do w.r.t. compatibility between the v1.10, master, and v2.x trees.
@@ -217,4 +214,8 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
 1. :phone: Josh: Review MTT database schema
    * There are evolving requirements on this schema - e.g., correlation to external data, addition of inventory, referencing the actual .ini file. Let's see if a more flexible schema can be devised that can accommodate the broader set of requirements
    * **Yay!**
+1. Renaming the component DLL's using the project-level name - i.e., change mca_ess_tm.la to orte_ess_tm.la. This would remove the current restriction against having the same framework name in two different projects, which is becoming more of an issue as ORTE and OPAL are reused.
+   * **Ralph will publish a proposal - we will rename libraries to <project>_<framework>_<component>.la**
+1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
+   * This may have been solved already...?
 
