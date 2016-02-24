@@ -164,3 +164,18 @@
       * When components register themselves.
       * Call these "option-sets".
    * Do we need to specify an option that seperates runtime (ORTE) from MPI layer
+   * Would be nice if this was syntactic sugar on top of what we have today, with also new names.
+   * UUD component in OOB will register in Infiniband.  User turns this off since they're thinking MPI.
+      * Should this apply ONLY to MPI layer?  What about OPAL layer?
+      * RTE might need it.
+      * As we move to point where runtimes / startup is using the fabric, we might want it to apply to both?
+      * If you cut TCP - makes sense for MPI, but need it for IO, and other RTE stuff.
+   * TCP o IB is complex too - looks like TCP, but runs over Infiniband.
+   * lets not let this paralize us.  Still some stuff we can do.
+   * First step, lets take the first step.  Don't get screwed up with TCPoIB.
+   * Just apply to MPI, 1sided, pt2pt and coll traffic today!
+   * In register, register short names, btls, mtls, OSC, COLLS, PMLs,  MCA base will filter, R2 will have to filter, OSC will filter.  Give it a component structure, and filter type, and will return a boolean if you can use it.
+   * Any reason to specify self or shared memory?  (cross memory attach, etc).
+   * Okay with always imply self.  but why is shared memory different?
+   * How can the users figure out what the options are?  If we use registration system, can use ompi_info.
+
