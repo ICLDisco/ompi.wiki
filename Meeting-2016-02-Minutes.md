@@ -242,4 +242,5 @@ Collaboration:
    * Display graph of parallelizing MPI_Pack, can get good parallelization IF large blocks and many blocks, and extra cores to do the work.
    * Fujitsu MPI - OMPIO or ROMIO?
       * FEFS is based on Lustre - which to use?
+      * OMPIO datatype engine is much better than ROMIO.  Today Edgar says ROMIO.
    * Non-blocking collectives - libNBC?  want to investigate.
