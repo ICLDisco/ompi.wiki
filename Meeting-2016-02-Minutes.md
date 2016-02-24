@@ -247,4 +247,9 @@ Collaboration:
       * No - just have it for conformance.  
    * Planning to move to a new TOFU interface, and if/when they do that, then they can contribute BTL to community.
    * Fujitsu is not currently using hwloc, though hwloc WORKs on K computer.
-*
+*Run MTT on SPARC64 cluster - maybe weekly or nightly.
+   * still need negotiate with owner.  Cannot guarantee.
+   * SPARC64 based CPUs - 32core (FX100) or 16 core (FX10) per node.
+   * ~ 100 nodes
+   * Would Fujitsu be allowed to publish test results?  - Yes they want to publish.
+   * 
