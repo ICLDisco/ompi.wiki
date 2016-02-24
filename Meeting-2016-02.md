@@ -54,6 +54,10 @@ Attending Remotely:
 
 ## Suggested topics:
 
+Wednesday morning suggestions (requested by Perry and Rayaz):
+ * PMIx
+ * MTT
+
 1. :phone: Ralph: PMIx
    * Fault response APIs - definition, requests
    * Information request APIs - definition, requests
