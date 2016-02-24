@@ -117,6 +117,7 @@ Wednesday morning suggestions (requested by Perry and Rayaz):
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
 1. Memory Pool/Registration Cache rewrite
 1. George: request overhaul?
+1. Artem: Shipping of UCX with OMPI sources.
 
 ## RESULTS
 1. Can we double check that all vendor Open MPI distributions are appropriately marked?  E.g., via `--with-ident-string`?  Not sure how to do this other than to ask each vendor/distribution -- perhaps we should default to "Unknown distribution" and have the nightly/release scripts set the official strings...?
