@@ -199,4 +199,4 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * We might not want that behavior by default any more -- for the reasons cited on https://github.com/open-mpi/ompi/issues/1379 (i.e., that old stale processes can get left around and not killed by the resource manager).
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
    * How does is this affected when run under CGROUPs?
-   * Ralph will modify the orted to no leave 
+   * **Ralph will modify the orted to not put the application procs in a separate process group**
