@@ -226,4 +226,13 @@ Collaboration:
       * can hook C or Fortran mpif.h or both, also Doesn't support F08 yet.
       * Originally designed for exclusion control between an application thread and a progress thread.
       * Fujitsu MPI is NOT thread safe, so needs exclusion control.
-   * Shows the code for cpp.
+   * Shows the code for cpp magic.  Massive file that includes lots of info (args, name, etc) for each MPI routine.
+   * Other use cases.  Statistical info; Handle errors; Log function calls for debug; check of MPI_THREAD_SERIALIZED.
+   * Can install multiple hooks, defined at configure time.
+   * Memory consumption MPI_Init / Finalize time.  Big challenges for exa-scale.
+   * Fujitsu will evaluate add_procs - improvement soon.  it's great!
+   * MPI-4 would like to see candiate features:
+      * ULFM and endpoints - in Open MPI 2.1 or 3.0 and post K computer 2020.
+      * ULFM: fault-tolerance.org - George is hoping pull it back in after PMI-x integration.
+      * endpoints: thought it'd be accepted into MPI standard by now.
+         * 
