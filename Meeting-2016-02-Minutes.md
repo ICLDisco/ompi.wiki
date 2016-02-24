@@ -107,4 +107,7 @@
 --- Wednesday ----
 
 * PMI-x 
-   * Two barriers to eliminate.  One at beggining of Finalize.  One at end of MPI_Init.
+   * Two barriers to eliminate.  One at beggining of Finalize - can't get rid of now.
+   * One at end of MPI_Init.
+   * BUT (Only for fabrics that can pre-compute endpoints).
+   * Optional flag built in.  Today PML selection is local decision.  
