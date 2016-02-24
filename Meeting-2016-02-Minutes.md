@@ -119,4 +119,13 @@
    * One option would be if the app gets the callback, then the app can call one of PMIx Error handling functions.
    * Or can come up with some MPI wrappers to eventually push into standard.
    * Question: Does it have to be an MPI function?  - No, but for Open MPI it's coming to the application through MPI API.
-   * 
+* Status update on new MTT database / Schema
+* UCX - Collaborative 
+   * Would be nice to have UCX source be included in OMPI sources.
+   * Precident for this: libfabric, PMI-x, hwloc, others.
+      * Do it as a framework.
+      * Must support internal / external.  Have to do some configury work.
+      * Same License.
+* Question - for subprojects, at a given level of OMPI say 2.1, can the subcomponent rev with new features?
+   * There is precident:  brought in a new version of hwloc for some bug fixes in 1.10.x, but that brought in some more features.
+ 
