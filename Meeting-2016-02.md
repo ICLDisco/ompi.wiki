@@ -214,7 +214,9 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
       1. Network interface(s) being used
       1. Some kind of descriptive name of the network interface(s) being using for each interface
       1. Transport protocol being used on each interface
-   * Add command line option (e.g., --net) so user can specify "disable:netname" to direct that all components connected to that "netname" shall disqualify themselves
-   * Also exposed as an MCA parameter
-   * Components will register one or more "short name" identifiers that can be checked against those given by user
-   * Short names will be exposed via ompi_info
+   1. **Add command line option (e.g., --net) so user can specify "disable:netname" to direct that all components connected to that "netname" shall disqualify themselves**
+   1. **Also exposed as an MCA parameter**
+   1. **Components will register one or more "short name" identifiers that can be checked against those given by user**
+   1. **Short names will be exposed via ompi_info**
+   1. **Hide the "self" BTL as it is not optional anyway**
+
