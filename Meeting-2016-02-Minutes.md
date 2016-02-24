@@ -253,3 +253,5 @@ Collaboration:
    * ~ 100 nodes
    * Would Fujitsu be allowed to publish test results?  - Yes they want to publish.
    * How can Fujitsu publish MTT if not directly connected to Internet?  - Some Relay mechanism needed.
+   * Currently only support MPI_THREAD_SERIALIZED with progress thread.  Not MPI_THREAD_MULTIPLE.
+
