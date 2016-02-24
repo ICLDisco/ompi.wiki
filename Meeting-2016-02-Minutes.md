@@ -128,4 +128,12 @@
       * Same License.
 * Question - for subprojects, at a given level of OMPI say 2.1, can the subcomponent rev with new features?
    * There is precident:  brought in a new version of hwloc for some bug fixes in 1.10.x, but that brought in some more features.
- 
+* Names of high speed networks are very Open MPI specific: vader, OB1, CM, etc.
+   * In addition, there are mulitple paths to a particular type of network through Open MPI.
+   * Have talked about --[enable|disable] NETWORK_TYPE:QUALIFIER.
+   * Now Tools want this same information.
+   * What Platform-MPI does for Network types:  MPI_IC_ORDER xxx,yyy,zzz,tcp (TCP is always last since it's slowest).
+      * On command line can take lowercase (hint) or Uppercase (Demand) - -xxx, -XXX.
+      * When doing "hybrid" approaches, like ROCE or IPoIB, command line looks like protocol, and some additional parameters to supply additional information when needed.
+      * Seperate -intra=nic option to specify don't use shared memory for ranks on same node.
+
