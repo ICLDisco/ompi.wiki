@@ -178,4 +178,5 @@
    * Any reason to specify self or shared memory?  (cross memory attach, etc).
    * Okay with always imply self.  but why is shared memory different?
    * How can the users figure out what the options are?  If we use registration system, can use ompi_info.
-
+   * Sticky because head node doesn't neccisarily.  
+   * libfabric - fi_info shows options - lists everything that's built in. 
