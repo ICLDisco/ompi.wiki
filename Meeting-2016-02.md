@@ -54,6 +54,12 @@ Attending Remotely:
 
 ## Suggested topics:
 
+1. :phone: Ralph: PMIx
+   * Fault response APIs - definition, requests
+   * Information request APIs - definition, requests
+   * If/how we integrate the above into OMPI
+   * Memory and file descriptor leaks in the server
+   * Remove the barrier at the end of MPI_Init?
 1. Jeff: Now that high-speed networks can be accessed via multiple network stacks (and multiple Open MPI components), users are getting confused about how to (un)select specific networks.  We need to figure out a better / easier way for users to convey what they want.  See http://www.open-mpi.org/community/lists/devel/2015/10/18154.php for more detail.
    1. One (very loose and probably not yet well thought-out) idea is to have some kind of higher-level abstraction: `--[enable|disable] NETWORK_TYPE:QUALIFIER`
    1. Related question for MPI_T: we have tool developers asking if we can report the following:
@@ -76,11 +82,6 @@ Attending Remotely:
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
 1. Jeff: What should be our timeframe for forking for v3.0.0?
-1. :phone: Ralph: PMIx
-   * Fault response APIs - definition, requests
-   * Information request APIs - definition, requests
-   * If/how we integrate the above into OMPI
-   * Memory and file descriptor leaks in the server
 1. Ralph+George: Routing framework
    * What does this morph into as we move to OFI/BTLs under RML?
    * What happens to RML resilience, which currently flows through the routed framework?
@@ -90,7 +91,6 @@ Attending Remotely:
    * Or simultaneously open multiple non-blocking `connect(2)`ions and see which/if any succeed?
    * Or ...?
 1. Renaming the component DLL's using the project-level name - i.e., change mca_ess_tm.la to orte_ess_tm.la. This would remove the current restriction against having the same framework name in two different projects, which is becoming more of an issue as ORTE and OPAL are reused.
-1. Ralph: Remove the barrier at the end of MPI_Init?
 1. George+Nathan: Alternative mechanisms for tagging sentinel ompi_proc_t locations that preserve 32-bit support and do not depend on the size of the opal_process_name_t. See https://github.com/open-mpi/ompi/pull/1345
    * This may have been solved already...?
 1. Jeff+Ralph: What to do about conflicting OPAL version numbers?
