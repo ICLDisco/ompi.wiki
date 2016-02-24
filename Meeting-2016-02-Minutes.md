@@ -104,3 +104,7 @@
    * Something shows up in ompi_info when they do --with-platform=FILE.
    * 
 
+--- Wednesday ----
+
+* PMI-x 
+   * Two barriers to eliminate.  One at beggining of Finalize.  One at end of MPI_Init.
