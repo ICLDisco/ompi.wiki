@@ -153,4 +153,14 @@
    * ^ for disable??  can disable a "group" of protocols.
    * tricky one is libfabrics that can do 
    * QUALIFIER - could specify path through Open MPI.
-   * 
+   * Conflicts should abort.
+   * How do we override if a system admin put a variable in the default params file?
+      * No way to zero out an mca paratemer set in a file.
+      * Maybe we need to address THAT!
+      * perhaps an 'unset' option.
+   * Can add an explicit call for MCA base framework - components decide what grouping they are in.
+   * Right now for an mca parameter, can't negate specific items in the list.. .only the entire list.
+   * MCA base can resolve the multiple framework.
+      * When components register themselves.
+      * Call these "option-sets".
+   * Do we need to specify an option that seperates runtime (ORTE) from MPI layer
