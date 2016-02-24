@@ -246,3 +246,5 @@ Collaboration:
    * Non-blocking collectives - libNBC?  want to investigate.
       * No - just have it for conformance.  
    * Planning to move to a new TOFU interface, and if/when they do that, then they can contribute BTL to community.
+   * Fujitsu is not currently using hwloc, though hwloc WORKs on K computer.
+*
