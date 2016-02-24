@@ -200,3 +200,4 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * Let's check the code and decide if we want to revisit this decision of creating a process group by default.
    * How does is this affected when run under CGROUPs?
    * **Ralph will modify the orted to not put the application procs in a separate process group**
+   * Please see https://www.open-mpi.org/community/lists/devel/2016/02/18612.php for explanation of the issue - **this question needs to be revisited**
