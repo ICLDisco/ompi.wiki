@@ -110,4 +110,13 @@
    * Two barriers to eliminate.  One at beggining of Finalize - can't get rid of now.
    * One at end of MPI_Init.
    * BUT (Only for fabrics that can pre-compute endpoints).
-   * Optional flag built in.  Today PML selection is local decision.  
+   * Optional flag to say if want Barrier or not.  Today PML selection is local decision.
+* PMI-x Fault Response APIs
+   * MPI has some error registration capability.
+   * in PMI-x, offered the capability for the application to describe what the response should be.
+   * Reg Err (callback fnc) - MPI has a way to register callback.
+   * PMI-x adding Error response.
+   * One option would be if the app gets the callback, then the app can call one of PMIx Error handling functions.
+   * Or can come up with some MPI wrappers to eventually push into standard.
+   * Question: Does it have to be an MPI function?  - No, but for Open MPI it's coming to the application through MPI API.
+   * 
