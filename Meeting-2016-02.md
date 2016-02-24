@@ -111,7 +111,6 @@ Attending Remotely:
 1. Async progress - status? What still needs to be done?
 1. Geoff: Licensing framework - compiles out by default.  Provide a component and it will SLURP it into library.  Hooks in `MPI_INIT`, `MPI_FINALIZE`, all of the local calls allowed before `MPI_INIT`.
    * Jeff asks: do you need `MPI_T_INIT` and `MPI_T_FINALIZE`, too?  What about `orte_init` and/or `opal_init[_*]`?
-1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
 1. Memory Pool/Registration Cache rewrite
 1. George: request overhaul?
 
@@ -201,3 +200,5 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * How does is this affected when run under CGROUPs?
    * **Ralph will modify the orted to not put the application procs in a separate process group**
    * Please see https://www.open-mpi.org/community/lists/devel/2016/02/18612.php for explanation of the issue - **this question needs to be revisited**
+1. Jeff+George: discuss installation of monitoring test (https://github.com/open-mpi/ompi/pull/1390)
+   * ***Resolved: George to move the code to `ompi/contrib` and file a PR to move it to v2.1.0.***
