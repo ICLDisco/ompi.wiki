@@ -382,3 +382,17 @@ Collaboration:
    * It would be nice to unbind it to either the socket or the NUMA.
    * Nathan does see UDCM retransmits just because the thread doesn't wake up enough.
    * Nathan will do test to go into opal_prog_thread and unbind prog threads to NUMA and test.
+* OMPI-tests Licensing might be a problem - Private Redistribution rights - all tests in here from Internet.
+   * OMPI is not redistributing this.  Just using.
+   * Downloaded - Stuff from internet, or wrote ourselves.
+   * How does MPICH do this?  - The MPICH developers just download stuff directly.
+* Async progress?
+   * Howard added it to UGenie.  Don't care anymore since doing it all in OFIE MTL - libfabric.
+      * You will need to set OPAL_USING_THREADS.
+   * For networks that don't have MATCHING, no point of having a matching layer in OMPI.
+   * George - if turn on threading then every btl or mtl is free to do what they want.
+   * Have progress thread out, and reistration so others can register hooks into progress thread.
+* Nonblocking collectives?
+   * Only if lower levels make callbacks into OMPI.
+   * ACTION: Components ALL have to make the upcall back to OMPI to notify OMPI layer when 
+      * Standard tags upcall.
