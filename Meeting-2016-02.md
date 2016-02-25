@@ -130,6 +130,7 @@ Attending Remotely:
    * if user explicitly states "no binding" to the resource manager on a direct launch cmd line, should we disable our auto-binding?
    * **Leave the case where nothing is specified on direct launch alone - we will still bind by default in that case. Users can use the MCA param to request "do-not-bind", and admins can set that in the default MCA param file if they want**
    * **Look for envars to indicate "bind-to-none" was given to the RM on direct launch, and don't bind if so**
+   * **Nathan or Ralph will look at adding "section" support into the MCA param file so someone can specify different default params for direct launch vs mpirun launch**
    * **Leave rest alone**
 1. Howard: let's start discussing the features we want for v2.1.0.
    * OpenMP/Open MPI interop - might be able to help support this via schizo framework
