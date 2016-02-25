@@ -362,7 +362,7 @@ Collaboration:
    * Jeff and George will talk.  Last night jeff opened issue about singletons.
 * Request overall
    * george will send nathan a patch
-   * and george will file a PR.
+   * and george will file a PR - and we'll see if can get into 2.0.0
 * Status of MPI_THREAD_MULTIPLE?
    * Mellanox is running threaded test but it's running bind to core.  Can catch some issues...
    * Should also test bound to socket, so more chance of threads stomping on each other.
@@ -374,3 +374,4 @@ Collaboration:
    * What do we say in README - THREAD_MULTIPLE included, but only 
       * Not only TCP, SM, SELF - are considered Thread multiple.
       * There is a deadlock in TCP BTL - George knows what this is.
+   * 
