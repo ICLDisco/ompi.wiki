@@ -360,7 +360,7 @@ Collaboration:
 * make check discussion continuation from last night.
    * easiest to have make check do a make install to somewhere under build, and then run check tests against that.
    * Jeff and George will talk.  Last night jeff opened issue about singletons.
-* Request overall
+* George has a change that improves performance of multi-thread!
    * george will send nathan a patch
    * and george will file a PR - and we'll see if can get into 2.0.0
 * Status of MPI_THREAD_MULTIPLE?
@@ -374,7 +374,11 @@ Collaboration:
    * What do we say in README - THREAD_MULTIPLE included, but only 
       * Not only TCP, SM, SELF - are considered Thread multiple.
       * There is a deadlock in TCP BTL - George knows what this is.
+   * Nathan hit OSC pt2pt hard with multiple threads.
+      * Will commit new 1sided threaded tests.
+   * Is MT better than 1.10? 
+      * Yes - better, and with George's performance much better 
 * openib has a progress thread - but it gets bound to same core.
    * It would be nice to unbind it to either the socket or the NUMA.
    * Nathan does see UDCM retransmits just because the thread doesn't wake up enough.
-   * Nathan will do test to go into opal_prog_thread and unbind prog threads and test.
+   * Nathan will do test to go into opal_prog_thread and unbind prog threads to NUMA and test.
