@@ -54,7 +54,6 @@ Attending Remotely:
 
 ## Suggested topics:
 
-1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
 1. :phone: Ralph/George/Jeff/Edgar: establishing dependencies in frameworks.  This is a somewhat larger topic, but for the time being we will focus on a simple usage scenario...
    * In December, Ralph/George/Jeff talked about Intel's desire to use some of OPAL/ORTE/OMPI's frameworks in its own projects.  Ralph had previously been copying source code around between repositories, and it was pretty much a mess.
    * After much discussion, we realized that Ralph can just link projects like SCON against `libopen-rte.so` and just access the frameworks that he wants.  I.e., do a full install of ORTE (or probably OMPI?) using `--with-devel-headers`, and then literally treat OMPI/ORTE/OPAL frameworks just like any other shared library.  Yay!
@@ -232,3 +231,6 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * **Generic hook name, static framework, in opal layer, single-threaded**
 1. Jeff: What should be our timeframe for forking for v3.0.0?
    * **Proposal: cap the 2.x series with 2.1, perhaps with a 2.2 for a cleanup feature/bug release. Branch for v3.x once 2.1 is released, recognizing that 3.x may linger for awhile prior to 3.0.0 release while it stabilizes. Aiming for v3.x branch sometime summer 2016**
+1. :phone: Geoff Paulsen: fast path for send when only 1 outstanding request (a la Platform MPI)
+   * IBM has seen some linkage from libmpi directly to fabric libraries. Jeff indicates this was due to an issue in USNIC, but has been cleaned up on master and should have been back-ported to the release branches.
+   * Already have some fast path code, but there are some additional optimizations we could do. IBM is interested in pursuing, Nathan/George are also looking at it. IBM will continue to compare to what they already have and make suggestions.
