@@ -374,4 +374,7 @@ Collaboration:
    * What do we say in README - THREAD_MULTIPLE included, but only 
       * Not only TCP, SM, SELF - are considered Thread multiple.
       * There is a deadlock in TCP BTL - George knows what this is.
-   * 
+* openib has a progress thread - but it gets bound to same core.
+   * It would be nice to unbind it to either the socket or the NUMA.
+   * Nathan does see UDCM retransmits just because the thread doesn't wake up enough.
+   * Nathan will do test to go into opal_prog_thread and unbind prog threads and test.
