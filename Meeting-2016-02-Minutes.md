@@ -276,3 +276,41 @@ Collaboration:
    * opal_showhelp something nice and abort - If want abort and don't want mpirun to show another error.
    * Don't worry about threading.
    
+--- Thursday ---
+
+* Single Outstanding Request performance enhancement.
+   * Nathan will look at C11 thread stuff for ‘super fast path’ - should detect when debugger  - GCC5.  icc16 probably.
+   * Mark and nsyal look at super fast path as another set of eyes.
+   * george will look at converter initialization for contiguous.
+      * possibly only call sendi on contiguous data if contiguous converter 
+
+* Pro-tip: if you do git clone, configure will see .git dir and it turns on enable debug, enable memdebug.
+   * If you clone, Need to configure it properly.
+* ACTION: Jeff pretty sure it turns on 3 things.  but just in one place detect .git.  Update hacking and readme.
+   * Geoff - will do this - HACKING file intended for HACKING developers.
+      * README - just check if we mention it here, and edit if it does.
+      * configure —help does not mention that this happens.
+      * code in: opal_configure_options.m4 - in config.  if test .git - opal_devel =1.
+
+* MPOOL discussion:
+* MPOOL users: grdma, gpusm, 
+   * When you create MPOOL, depspite the name, they are not BASE resources, they create resources in the component.
+      * Abstraction VIOLATION!
+   * Memory Pool: alloc, realloc, free, 
+   * registration cache: register, deregister, find, relelase_addre_range.
+* RCACHDE - vmc - two users: mpoolgdrdma and btl/vader.
+   * tree_add, invalidate... literally just exposes a VM tree.
+* Nathan's proposal
+   1. break the abstraction violation
+   1. break apart the mpool and registration.
+   * Now a few allocators: huge_page, default, gpusm, rgpum
+   * rcaches: gdrdma, (udreg == Cray/MPICH). - base handles mca memory system framework.
+   * freelist now take an additional argument, can pass in allocator, and can pass in a pointer to a registrator.
+   * Now a memkind component - now can tell openib to use memkind and 
+      * USER can expose this to usernow pick what they want.
+      * Since we dont have opal_info_t key=value, mpool lookup takes a string "huge_page" - would get 2M pools.
+         * Because info isn't there, it takes a comma seperated value "huge_page,page_size=8M".
+         * Inside the code would set this hint, but components Could expose controls.
+      * May have a couple different allocators.  Cray supports multiple huge pages.
+   * can be put into Open MPI 2.1, since this is all internal, but will require compoents to rebuild.
+   * 
