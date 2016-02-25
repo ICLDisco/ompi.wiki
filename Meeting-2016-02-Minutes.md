@@ -323,4 +323,26 @@ Collaboration:
    * Where is MEMKIND these days?  - still under active development.
 * Status of Comm_info_ code.
    * Slit it into opal_info_t and ompi_info_t (wraps the opal_info_t).
-* Additional tests - Intel's desire to use some of 
+* Intel's desire to use some of the frameworks directly rather than calling 
+   * There is begining to be more projects who want to use OMPI, ORTE, or OPAL frameworks.
+   * They don't want everything, but you have to pull in the whole thing in, because there is init functions for each layer, that has a magical sequence of opening.
+      * Not described anywhere, hand coded in init functions.
+      * others who just want something, have to manually figure this out.
+      * Wouldn't it be great if the frameworks KNEW what their dependancies were?
+   * Would simply opening just a few frameworks.
+   * Nathan wanted to do this when frameworks were first introduced, but was shot down.
+   * Someone will have to encode and check if it's already been opened.
+   * Frameworks dont really depend on frameworks, but components depend on frameworks.
+   * Could reduce future bugs potentially.
+   * It's a lot of book keeping.  Moving the book keeping from orte_ess to every component.
+   * Directly or indirectly?  consensus seems Directly.
+   * Alternatively do framework open in each component.   Each component knows what it depends on due to header files.
+      * At THAT time it does the open.
+   * Can you do this with CPP magic based on what headers are #included?
+      * No, need to look at all .c in component
+   * Common messes up this up because different shared codes depends on different components.
+      * May require commons to explicitly open frameworks each stuff it needs.
+   * MCA_Depend_On(...) - I can do this because I can open these, or they're already open, or detect cyclical 
+      * Have to do this in every component.
+      * But just need to explicitly declare what YOU need.
+   * Consensus we all like this, but no one wants to do it NOW.
