@@ -113,8 +113,8 @@ Attending Remotely:
    * Can we avoid a flip-flip between 1.10.x and 2.x?
    * Geoff - Interest in --hostlist behavior from Platform-MPI?  looks something like: --hostlist "mpi0[1-4,6]:2"
    * Another much more complex example:  --hostlist "mpi[01-10:2,13-11:4,16]:2,clustA[01-04]:4"
-   * **If num procs is not specified, we will exit with error**
-   * **Add a new option for "fill-me-up", one per "slot"**
+   * **If num procs is not specified, we will exit with error** **`DONE`**
+   * **Add a new option for "fill-me-up", one per "slot"**   **`DONE - NEW OPTION --fully-load`**
    * **If the user cmd line requires topological detail, then we will look to the hostfile and resource manager (via PMIx) first. If we can't get it otherwise, then launch the DVM to get it. Otherwise, we will not launch the DVM as we don't need the topological detail.**
    * **Geoff will create a new host parsing framework with these three new components. It will be multi-select, with each component looking at the orte_job_t to decide if an option was provided that they should parse. Output will be the list of node objects**
    * **hostlist will require use of "sequential" mapper. Sequential mapper will not require -np to be provided.**
