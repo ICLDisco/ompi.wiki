@@ -357,4 +357,7 @@ Collaboration:
    * Resolution - Create an OMPI specific subcomponent in common, and link it directly to all of the components of fcoll
       * Then fcoll / fbtl components - can directly call - commmon/ompio stuff, dont need to do function pointers.
    * This okay to go into 2.0.1 or 2.1 since won't affect users.
-*
+* make check discussion continuation from last night.
+   * easiest to have make check do a make install to somewhere under build, and then run check tests against that.
+   * Jeff and George will talk.  Last night jeff opened issue about singletons.
+* 
