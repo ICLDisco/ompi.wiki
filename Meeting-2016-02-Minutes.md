@@ -346,3 +346,15 @@ Collaboration:
       * Have to do this in every component.
       * But just need to explicitly declare what YOU need.
    * Consensus we all like this, but no one wants to do it NOW.
+* ACTION: Geoff will create an 'nm' test against the libMPI.so to detect bad exported symbols.
+* Still have issues with no test to catch component calling another component directly.
+* Edger has an IO issue that OMPIO specific symbols used by fcoll components and fbtl components.
+   * Has a structure that has a structure of function pointers so not directly linking, but calling through function ptrs.
+   * Either replicate the code.
+   * Or add it to IO base, or add it to structure.
+   * Or add an OMPIO section to common framework.
+   * This never an issue because FCOLL and FBTL is only loaded when OMPIO is used.
+   * Resolution - Create an OMPI specific subcomponent in common, and link it directly to all of the components of fcoll
+      * Then fcoll / fbtl components - can directly call - commmon/ompio stuff, dont need to do function pointers.
+   * This okay to go into 2.0.1 or 2.1 since won't affect users.
+*
