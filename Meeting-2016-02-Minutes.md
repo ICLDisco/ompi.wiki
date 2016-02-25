@@ -312,5 +312,15 @@ Collaboration:
          * Because info isn't there, it takes a comma seperated value "huge_page,page_size=8M".
          * Inside the code would set this hint, but components Could expose controls.
       * May have a couple different allocators.  Cray supports multiple huge pages.
+      * Consistant string from what we could get from a user or BTL.  Want to keep it a string.
+      * Pull request for this, on nathan's branch PR open - openib can take a hint for mempool.
+   * Does NOT work for SHared memory?  No - different allocator, 
+   * GPU buffer registration DOES go through this new RCACHE.
+      * Untested until nVidia gets 
+   * original mpool was old code, and Nathan cleaned up.
    * can be put into Open MPI 2.1, since this is all internal, but will require compoents to rebuild.
-   * 
+   * Discussion to Pull to Master sooner than later to get some testing.
+   * Where is MEMKIND these days?  - still under active development.
+* Status of Comm_info_ code.
+   * Slit it into opal_info_t and ompi_info_t (wraps the opal_info_t).
+* Additional tests - Intel's desire to use some of 
