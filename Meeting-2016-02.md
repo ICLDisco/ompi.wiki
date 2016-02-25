@@ -54,11 +54,6 @@ Attending Remotely:
 
 ## Suggested topics:
 
-1. Discuss some additional tests
-   * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
-   * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
-   * 'nm' test for each framework?
-   * Singularity test(s)
 1. :phone: Thread multiple support - where are we on this?
 1. Async progress - status? What still needs to be done?
 1. George: request overhaul?
@@ -236,3 +231,10 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * Such a system could actually be used throughout all of OPAL, ORTE, OMPI, OSHMEM.  It would not only eliminate the "magic ordering" that we have in `opal_init()`, `orte_init()`, `ompi_runtime_init()`, and `oshmem_runtime_init()`, but also allow for minimal initialization in cases where not all components are necessary for a particular run.
    * MPI_Comm_Info ramifications...
    * **NOTE:** This could also be useful for the "Additional tests to check for inadvertant dependencies between components / frameworks" bullet, much further down in this list.
+   * **CONSENSUS: NICE IDEA, LOVE TO SEE SOMEONE'S PR**
+1. Discuss some additional tests
+   * Can we have some tests to check to see if there are components that are dependent upon other components (and should not be)?
+   * @edgargabriel has some issues in OMPIO that he'd like to do better: many of the OMPIO sub-frameworks (e.g., fcoll, fbtl, ...etc.) require the functionality of the ompio component in the io framework.  How should he do this?
+   * 'nm' test for each framework?
+   * Singularity test(s)
+   * **Someone might be willing to write the 'nm' symbol test to detect abstraction violations**
