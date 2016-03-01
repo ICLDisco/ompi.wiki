@@ -238,3 +238,8 @@ Notes : https://gist.github.com/markalle/52fb42c701267c49b450
    * 'nm' test for each framework?
    * Singularity test(s)
    * **Someone might be willing to write the 'nm' symbol test to detect abstraction violations**
+
+Presentation Material
+-----
+
+* [Collaboration of Fujitsu and Open MPI Community](https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-attachments/Fujitsu-OMPI-Dev-Meeting-2016-Feb.pdf)
