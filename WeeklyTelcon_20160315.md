@@ -3,17 +3,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Jeff Squyres
-* Brad Benton
-* Dave Solt
-* Howard
-* Josh Hursey
-* Joshua Ladd
-* Nathan Hjelm
-* Ralph
-* Ryan Grant
-* Sylvain Jeaugey
-* Todd Kordenbrock
 
 
 ---
