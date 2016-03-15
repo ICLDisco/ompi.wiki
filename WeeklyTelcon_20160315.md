@@ -27,6 +27,7 @@
    * PR 1008 - Jeff already reviewed.
 * 1.10.3 in Late April - Some smaller fixes accumulating in the branch
    * Nothing critical at the moment
+   * Anyone testing on PSM2 or Omnipath?  Intel guys have been.  Howard - Ralph check this.
 
 
 ### Review 2.0.x
