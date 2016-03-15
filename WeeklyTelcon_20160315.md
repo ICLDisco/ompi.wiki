@@ -40,6 +40,7 @@
       * Ralph working on a fix - still brewing. Difficult to replicate.
    * [[Issue 1406|https://github.com/open-mpi/ompi/issues/1406]] - TCP BTL THREAD_MULTIPLE deadlock
       * Nathan - George is working on a fix, but it is a rewrite. So might take some time.
+      * ONLY remaining blocker.
    * [[Issue 1353|https://github.com/open-mpi/ompi/issues/1353]] - -host behavior
       * Ticket has been updated with new commits. Jeff to test.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
