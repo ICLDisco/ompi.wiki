@@ -61,7 +61,7 @@
 * Jeff saw someone is getting OPAL-FIFO is failing on 2.0.
 * Need more thread safety testing.
    * Jeff added his thread safety tests are a 2 night cycle to do all the tests.
-* Jeff seeing SIGPIPEs on master with usNIC - Ralph wonders if it's valgrind issue Mellanox was seeing.
+* Jeff seeing SIGPIPEs ONLY on master with usNIC - Ralph wonders if it's valgrind issue Mellanox was seeing.
 
 
 ### Misc
@@ -81,30 +81,17 @@
 
 
 ### Review Master?
-* Remove invisibility for process group - SIGSTOP/SIGCONT delivery
-   * [[PR 1431|https://github.com/open-mpi/ompi/pull/1431]] - Change process group of children
-   * See [[Open MPI Developer's Meeting|https://github.com/open-mpi/ompi/wiki/Meeting-2016-02]] notes for some more details.
-   * IBM to look at this to see if we need to work it back in. See notes from developers meeting about path forward
-* Debug build
-   * [[PR 1417|https://github.com/open-mpi/ompi/pull/1417]] - warn if this is a debug build
-   * Debug build is off by default
-   * If you ask for it explicitly then do not issue a warning
 * https://github.com/open-mpi/ompi/pull/1417: "RFC: change default build to always be optimized (even for developers)"  If no one has any further comments, it's time to merge.
+   * Jeff thinks we are in consensus, but wants to check with developers.
+   * To turn on --enable-debug, --enable-memdebug, --enable-picky.
+* Nathan - heads up that mpool re-write is ready to go.
+   * will get merged in afternoon today.
 
 ### MTT status:
 * Really need more people doing testing on v2.0 branch
-* One-sided failures seen in nightly testing - Nathan to look at it today
-   * [[Issue 1427|https://github.com/open-mpi/ompi/issues/1427]] Segmentation fault in Aint tests with IB
-
 
 ### Status Updates:
-* Cisco
-   * v2.0 release engineering
-   * General bug fixing and review
-* ORNL - N/A
-* UTK - N/A
-* NVIDIA
-   * Getting MTT working and reporting issues as they come up
+* delayed until next week.
 
 ---
 ### Status Update Rotation
