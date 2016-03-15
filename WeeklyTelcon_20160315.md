@@ -26,7 +26,7 @@
    * PR 1006 - Ralph will review.
    * PR 1008 - Jeff already reviewed.
    * Anyone testing on PSM2 or Omnipath?  Intel guys have been.  Howard - Ralph check this.
-      * Symbol confusion fix requires 1.10.2, no Omnipath driver. 
+      * Symbol confusion fix requires 1.10.2, and need newer Omnipath (PSM2) library/driver.
 * 1.10.3 in Late April - Some smaller fixes accumulating in the branch
    * Nothing critical at the moment
 
