@@ -3,7 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Jeff Squyres
+* Geoff Paulsen
+* Brad Benton
+* Howard
+* Josh Hursey
+* Nathan Hjelm
+* ralph
+* Ryan Grant
+* Sylvain Jequgey
+* Todd Kordenbrock
+* Yohann Burette
 
 ---
 ## Agenda
@@ -13,7 +23,9 @@
       * Needs reviewer
    * [[PR 1002|https://github.com/open-mpi/ompi-release/pull/1002]] - Memory allocation hooks
       * Jeff to review
-* 1.10.3 in April/May - Some smaller fixes accumulating in the branch
+   * PR 1006 - Ralph will review.
+   * PR 1008 - Jeff already reviewed.
+* 1.10.3 in Late April - Some smaller fixes accumulating in the branch
    * Nothing critical at the moment
 
 
