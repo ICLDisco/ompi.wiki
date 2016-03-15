@@ -37,14 +37,15 @@
    * [[Issue 1425|https://github.com/open-mpi/ompi/issues/1425]] - External PMIx server support
       * Ralph working on a fix - should be quick.
    * [[Issue 1418|https://github.com/open-mpi/ompi/issues/1418]] - fix MPI process suicide code
-      * Ralph working on a fix - still brewing. Difficult to replicate.
+      * Delayed until 2.1 or 3.0
    * [[Issue 1406|https://github.com/open-mpi/ompi/issues/1406]] - TCP BTL THREAD_MULTIPLE deadlock
       * Nathan - George is working on a fix, but it is a rewrite. So might take some time.
          * If old and new rewrite of TCP BTL are "compatible", then we can switch based on threaded state of MPI_Init.
          * OR could require two different TCP components "tcp" / "tcpmt", and expose this issue to users.
-      * ONLY remaining blocker.
    * [[Issue 1353|https://github.com/open-mpi/ompi/issues/1353]] - -host behavior
       * Ticket has been updated with new commits. Jeff to test.
+      * Ralph is out of time to work on.
+      * Need to document behavior in different releases, then close this for v2.0.0.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    * [[PR 1003|https://github.com/open-mpi/ompi-release/pull/1003]] - Race condition in process matching thread
       * Nathan to review the patch and sign off.
