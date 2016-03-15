@@ -55,9 +55,13 @@
       * Ralph to review and update
    * [[PR 973|https://github.com/open-mpi/ompi-release/pull/973]] - Parsing of envvars in MCA
       * Nathan pushing update, Jeff to review after the call.
+* Reviewed all Pull Requests, and pinged a few for comments.
 * Really need more people doing testing on v2.0 branch
-* Need some followup discussion about what to do about the TCP BTL...
-* Decision: Delay "killing of SM", and bringing in "component aliasing" to 2.1
+* Decision to shoot for April 24th for RC0 of 2.0.
+* Jeff saw someone is getting OPAL-FIFO is failing on 2.0.
+* Need more thread safety testing.
+   * Jeff added his thread safety tests are a 2 night cycle to do all the tests.
+* Jeff seeing SIGPIPEs on master with usNIC - Ralph wonders if it's valgrind issue Mellanox was seeing.
 
 
 ### Misc
