@@ -40,6 +40,8 @@
       * Ralph working on a fix - still brewing. Difficult to replicate.
    * [[Issue 1406|https://github.com/open-mpi/ompi/issues/1406]] - TCP BTL THREAD_MULTIPLE deadlock
       * Nathan - George is working on a fix, but it is a rewrite. So might take some time.
+         * If old and new rewrite of TCP BTL are "compatible", then we can switch based on threaded state of MPI_Init.
+         * OR could require two different TCP components "tcp" / "tcpmt", and expose this issue to users.
       * ONLY remaining blocker.
    * [[Issue 1353|https://github.com/open-mpi/ompi/issues/1353]] - -host behavior
       * Ticket has been updated with new commits. Jeff to test.
@@ -54,6 +56,7 @@
       * Nathan pushing update, Jeff to review after the call.
 * Really need more people doing testing on v2.0 branch
 * Need some followup discussion about what to do about the TCP BTL...
+* Decision: Delay "killing of SM", and bringing in "component aliasing" to 2.1
 
 
 ### Misc
