@@ -13,7 +13,7 @@
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
    * [PR1004](https://github.com/open-mpi/ompi-release/pull/1004) - no INPLACE for neighborhood.  Ready?
    * [PR1030](https://github.com/open-mpi/ompi-release/pull/1030) - needs to be rebased to pull in.
-* 1.10.3 in Late April - Some smaller fixes accumulating in the branch.
+* 1.10.3 in April - collecting some smaller fixes accumulating in the branch.
    * Nothing critical at the moment
 
 ### Review 2.0.x
