@@ -3,9 +3,13 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Jeff Squyres
+* Geoff Paulsen
+* Brad Benton
+* Geoffroy Vallee
+* Howard Pritchard
+* Josh Hursey
+* Nathan 
 
 ---
 ## Agenda
