@@ -59,8 +59,13 @@
 ### MTT status:
 * Working on submit interface to make client easier to submit to.  Should help Ralph's team.
 
-* PR1483 - allows base iterators to determine flag values.
-   * Only issues is how this is exposed
+* PR1483 - allows base btl iterators to determine flag values.
+   * Only issues is how this is exposed to MTT
+   * Expose to Tools Working Group
+   * Gives you comma delineated list, and gives you all possible values.
+* PR1482 - Support in MCA base to force components to always be on.
+   * If you make your component static, and component says it's Always-on.
+   * Key usage for this is forcing BTL self (If  you say not-self, will give error and abort)
 
 
 ### Status Updates:
