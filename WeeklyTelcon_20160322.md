@@ -23,9 +23,10 @@
       * TCP BTL THREAD_MULTIPLE deadlock
          * If old and new rewrite of TCP BTL are "compatible", then we can switch based on threaded state of MPI_Init.
          * OR could require two different TCP components "tcp" / "tcpmt", and expose this issue to users.
+      * George working on patch.
    * Is [Issue 299](https://github.com/open-mpi/ompi/issues/299) an issue on 2.0.0?  If so, that should also be a blocker!
       * Related to [Issue 429](https://github.com/open-mpi/ompi/issues/429)?
-      * Would merging opal and orte into one lib workaround this?
+         * Would merging opal and orte into one lib workaround this?
    * Unblock [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1?
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
