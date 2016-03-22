@@ -11,7 +11,7 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
-   * [PR1004|https://github.com/open-mpi/ompi-release/pull/1004] - no INPLACE for neighborhood.  Ready?
+   * [PR1004](https://github.com/open-mpi/ompi-release/pull/1004) - no INPLACE for neighborhood.  Ready?
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
