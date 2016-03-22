@@ -9,7 +9,12 @@
 * Geoffroy Vallee
 * Howard Pritchard
 * Josh Hursey
-* Nathan 
+* Nathan Hjelm
+* Nysal
+* Ralph Castain
+* Sylvain Jeaugey
+* Todd Kordenbrock
+* Tommy Janjusic (Mellanox)
 
 ---
 ## Agenda
@@ -53,6 +58,10 @@
 
 ### MTT status:
 * Working on submit interface to make client easier to submit to.  Should help Ralph's team.
+
+* PR1483 - allows base iterators to determine flag values.
+   * Only issues is how this is exposed
+
 
 ### Status Updates:
 *
