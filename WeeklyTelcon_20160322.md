@@ -70,7 +70,16 @@
    * need to look at other components (Maybe Coll-basic), (Same with libnbc)
 
 ### Status Updates:
-*
+* Mellanox - 
+* Sandia - Todd Kordenbrock - Made a PR1443 PR 1037 for rondevue
+* Intel - Working on Debugger Attach.  If Ralph simulates debugger attach it works okay.
+   * Ralph doesn't have partner license.
+   * Not sure what the issue is, does mpirun not know if it's being debugged?  Is the message not getting through?
+      * How does this relate to USOCK issue?
+      * Ralph was hoping to fix this, and debugger attach, and USOCK
+      * Once John helps Ralph reproduce issue, can do USOCK this right away.
+   * Still working alot on PMIx event reservation system.
+   * Still working on ORTE launch fun.
 
 ---
 ### Status Update Rotation
