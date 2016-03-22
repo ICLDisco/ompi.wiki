@@ -19,6 +19,9 @@
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
    * [Issue 1406](https://github.com/open-mpi/ompi/issues/1406)
+   * Is [Issue 299](https://github.com/open-mpi/ompi/issues/299) an issue on 2.0.0?  If so, that should also be a blocker!
+      * Related to [Issue 429](https://github.com/open-mpi/ompi/issues/429)?
+      * Would merging opal and orte into one lib workaround this?
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
