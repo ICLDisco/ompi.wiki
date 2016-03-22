@@ -34,14 +34,21 @@
       * Assign to Mark Allen. - HIGH PRIORITY.
    * Unblock [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
       * For 2.0 document what behavior is, and push change back to 2.1.
-   * 
+   * 1038 - waiting on review mellanox
+   * 1015 - segv ibm - Howard
+   * 1014 - don't return Err_pending from collectives?
+   * Jeff will test USOCK today. - Coverity found an issue, Ralph will look at tomorrow.
+   * George has a patch to fix TCP (smaller patch to fix
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
 ### Review Master?
+* Master tests are failing.
+* C++ bindings failing to compile is a symptom.  cyclic dependencies?
+
 
 ### MTT status:
-*
+* Working on submit interface to make client easier to submit to.  Should help Ralph's team.
 
 ### Status Updates:
 *
