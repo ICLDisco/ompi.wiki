@@ -66,7 +66,8 @@
 * PR1482 - Support in MCA base to force components to always be on.
    * If you make your component static, and component says it's Always-on.
    * Key usage for this is forcing BTL self (If  you say not-self, will give error and abort)
-
+   * Useful for hook licensing framework.
+   * need to look at other components (Maybe Coll-basic), (Same with libnbc)
 
 ### Status Updates:
 *
