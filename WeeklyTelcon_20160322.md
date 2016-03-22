@@ -25,10 +25,16 @@
          * OR could require two different TCP components "tcp" / "tcpmt", and expose this issue to users.
       * George working on patch.
    * Is [Issue 299](https://github.com/open-mpi/ompi/issues/299) an issue on 2.0.0?  If so, that should also be a blocker!
+      * Issue linked on mailing list.  User sent
       * Related to [Issue 429](https://github.com/open-mpi/ompi/issues/429)?
-         * Would merging opal and orte into one lib workaround this?
-         * Still issue with UCX (who does hooking?)
-   * Unblock [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1?
+         * Would merging opal and orte into one lib workaround this?  - Probably, but that's alot of work.
+      * Still issue with UCX (who does hooking?)
+      * If we make a blocker, can accelerate fix?  - Yes.
+      * Some assembly required.  Might need someone to 
+      * Assign to Mark Allen. - HIGH PRIORITY.
+   * Unblock [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
+      * For 2.0 document what behavior is, and push change back to 2.1.
+   * 
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
