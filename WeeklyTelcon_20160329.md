@@ -28,8 +28,11 @@
          * Would merging opal and orte into one lib workaround this?  - Probably, but that's alot of work.
       * Still issue with UCX (who does hooking?)
       * Assign to Mark Allen. - HIGH PRIORITY.
-   * Unblock -host [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
-      * For 2.0 document what behavior is, and push change back to 2.1.
+   * -host [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
+      * Ralph did some work here.  But spreadsheet says that if users don't specify -np, it errors out as compromise.
+         * In case where users says -host foo:2 (they've explicitly mentioned number of slots).
+         * -host foo,foo is the SAME as foo:2 (2 slots on foo).
+      * Easy change for Ralph to make today.  Against Master and try to get into v2.0.0
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
