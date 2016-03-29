@@ -59,7 +59,10 @@
 * special Mellanox - Mike and Josh have been promoted.  Mike no longer Mellanox Jenkin's contact.
    * Jeff will sent out new Mellanox ID.
    * We will see more of Tommy (Austin) Work on collectives, Open MPI, MPICH, etc. 
-* LANL - 
+* LANL - Howard is testing out Ralph's USOCK stuff.
+   - Nathan working on patcher stuff, bugfixes, cleanup, and some 1sided design that's too early.
+   - Nathan should have patcher code up for PR today.
+   - Nathan will be testing with Jenkins
 * Houston - 
 * IBM - Working to get Cluster available for community jenkins testing.
    - Working on symbol patcher.
@@ -67,6 +70,7 @@
    - Working on building with external pmix, hwloc, and libevent.
    - Integrating our PAMI transport PML.
    - scoping hostlist syntax work for April - PMIx also interested in.
+      * Ralph curious of mapping representation.
 
 ---
 ### Status Update Rotation
