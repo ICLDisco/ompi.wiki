@@ -29,12 +29,10 @@
          * Before the patcher code, it's safe to call opal_finalize.
          * Asked Yoci (who did UCX hooks), about providence of UCX hook code.  George says, got that code from IBM.
          * Need to wait for Yoci to come back.
-Should [Issue 299](https://github.com/open-mpi/ompi/issues/299) be a blocker!?
-      * Issue linked on mailing list.  User sent
-      * Related to [Issue 429](https://github.com/open-mpi/ompi/issues/429)?
-         * Would merging opal and orte into one lib workaround this?  - Probably, but that's alot of work.
-      * Still issue with UCX (who does hooking?)
-      * Assign to Mark Allen. - HIGH PRIORITY.
+      * Even though UCX is a PML, there are still paths where BTL might be in use (one sided for example).
+      * Howard liks this solution that plays nicely with other approaches.
+         * derived datatypes, too complicated to write OSC for libfabric, so easier just to write a BTL for OMPI.
+         
    * -host [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
       * Ralph did some work here.  But spreadsheet says that if users don't specify -np, it errors out as compromise.
          * In case where users says -host foo:2 (they've explicitly mentioned number of slots).
