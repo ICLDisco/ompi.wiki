@@ -48,14 +48,15 @@
 ### Review Master?
 * Master tests are failing.
 * Josh question on [PR1482](https://github.com/open-mpi/ompi/pull/1482).
-   * legitimate concerns.
+   * legitimate concerns on mechanism.
+   * Users confused why self
 
 ### MTT status:
 * 
 
 
 ### Status Updates:
-* Mellanox - Mike and Josh have been promoted.  Mike no longer Mellanox Jenkin's contact.
+* special Mellanox - Mike and Josh have been promoted.  Mike no longer Mellanox Jenkin's contact.
    * Jeff will sent out new Mellanox ID.
    * We will see more of Tommy (Austin) Work on collectives, Open MPI, MPICH, etc. 
 * LANL - 
