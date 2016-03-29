@@ -9,9 +9,11 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
-   * [PR1004](https://github.com/open-mpi/ompi-release/pull/1004) - no INPLACE for neighborhood.  Needs reviewer
+   * [PR1004](https://github.com/open-mpi/ompi-release/pull/1004) - no INPLACE for neighborhood.  Needs George to review.
+   * PR1020 was thumbed up by Edgar.
 * 1.10.3 in April - collecting some smaller fixes accumulating in the branch.
-   * Nothing critical at the moment
+
+
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
