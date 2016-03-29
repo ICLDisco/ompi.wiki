@@ -22,6 +22,7 @@
       * [PR 1491](https://github.com/open-mpi/ompi/pull/1491) Resolved and merged to master.
       * [PR 1505](https://github.com/open-mpi/ompi/issues/1505) - for v2.x merge (after sits on master a bit)
       * TCP BTL THREAD_MULTIPLE deadlock
+      * TCP async progress only in active if requested via requested via MCA param.
    * Issue 1495 - Nathan gives status.
       * Originally got some code from IBM to patch binaries. x86, x86_64, ia64, ppc64.
          * Got some UCX error when running with UCX.
@@ -32,12 +33,12 @@
       * Even though UCX is a PML, there are still paths where BTL might be in use (one sided for example).
       * Howard liks this solution that plays nicely with other approaches.
          * derived datatypes, too complicated to write OSC for libfabric, so easier just to write a BTL for OMPI.
-         
    * -host [PR 1353](https://github.com/open-mpi/ompi/pull/1353) move to 2.1? 
       * Ralph did some work here.  But spreadsheet says that if users don't specify -np, it errors out as compromise.
          * In case where users says -host foo:2 (they've explicitly mentioned number of slots).
          * -host foo,foo is the SAME as foo:2 (2 slots on foo).
       * Easy change for Ralph to make today.  Against Master and try to get into v2.0.0
+   * USOCK component came in, and missing some commit, and causing failures on Master.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
