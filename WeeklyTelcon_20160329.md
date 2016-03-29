@@ -22,7 +22,14 @@
       * [PR 1491](https://github.com/open-mpi/ompi/pull/1491) Resolved and merged to master.
       * [PR 1505](https://github.com/open-mpi/ompi/issues/1505) - for v2.x merge (after sits on master a bit)
       * TCP BTL THREAD_MULTIPLE deadlock
-   * Should [Issue 299](https://github.com/open-mpi/ompi/issues/299) be a blocker!?
+   * Issue 1495 - Nathan gives status.
+      * Originally got some code from IBM to patch binaries. x86, x86_64, ia64, ppc64.
+         * Got some UCX error when running with UCX.
+         * If we always use the Linux patcher on Linux, it should play nicely with UCX.  It replaces the function pointer in symbol table.  This should always chain all of the hooks.  This is what UCX does.
+         * Before the patcher code, it's safe to call opal_finalize.
+         * Asked Yoci (who did UCX hooks), about providence of UCX hook code.  George says, got that code from IBM.
+         * Need to wait for Yoci to come back.
+Should [Issue 299](https://github.com/open-mpi/ompi/issues/299) be a blocker!?
       * Issue linked on mailing list.  User sent
       * Related to [Issue 429](https://github.com/open-mpi/ompi/issues/429)?
          * Would merging opal and orte into one lib workaround this?  - Probably, but that's alot of work.
