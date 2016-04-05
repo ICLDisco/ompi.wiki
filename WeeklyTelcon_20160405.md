@@ -31,6 +31,7 @@
       * TCP BTL THREAD_MULTIPLE deadlock
          * Resolution: Bugfixing goodness.
       * New non-default feature: TCP async progress only in active if requested via requested via MCA param.
+      * Ralph pointed out some compiler errors, that George just fixed yesterday, don't lose those.
       * Howard will merge to Master, and open a PR againt 2.0.0
    * Memory Hooks: [PR 1495](https://github.com/open-mpi/ompi/pull/1495)
       * move registration of memory manager to as late as possible.
