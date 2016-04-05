@@ -31,6 +31,8 @@
       * TCP BTL THREAD_MULTIPLE deadlock
          * Resolution: Bugfixing goodness.
       * New non-default feature: TCP async progress only in active if requested via requested via MCA param.
+      * Howard will merge to Master, and open a PR againt 2.0.0
+   * Memory Hooks: [PR 1495](https://github.com/open-mpi/ompi/pull/1495)
       * move registration of memory manager to as late as possible.
       * MxM has it's own way of hooking calls, but doesn't play well with patcher methods put in.
          * Nathan should have a good understanding today.
@@ -39,8 +41,6 @@
       * Howard found another issue where need to set LEAVE_PINNED 
       * If we can't fix this in a week, we may need to fall back to not pinning by default
       * Joshua will setup phone call with Yoci, Howard, Nathan, and Mark to discuss MxM.
-   
-   * [PR 1495](https://github.com/open-mpi/ompi/pull/1495) - Need status update.
    * -host merged to master - [PR 1353](https://github.com/open-mpi/ompi/pull/1353)
       * try to get into v2.0.0?
    * Failures in MTT - prob because USOCK component came in, and missing some commit, and causing failures on Master.
