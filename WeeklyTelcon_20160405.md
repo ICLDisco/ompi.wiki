@@ -3,13 +3,23 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Brad Benton
+* Geoffroy Vallee
+* Howard
+* Josh Hursey
+* Joshua Ladd
+* Nathan Hjelm
+* Ralph
+* Ryan Grant
+* Todd Kordenbrock
+* Geoff Paulsen
 
 ---
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
 * 1.10.3 in April - collecting some smaller fixes accumulating in the branch.
+* waiting for discussion on one PR out there.
 
 
 
