@@ -20,7 +20,7 @@
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
    * [Issue 1406](https://github.com/open-mpi/ompi/issues/1406)
       * [PR 1491](https://github.com/open-mpi/ompi/pull/1491) Resolved and merged to master.
-      * [PR 1505](https://github.com/open-mpi/ompi/issues/1505) - for v2.x merge (after sits on master a bit)
+      * [Issue 1505](https://github.com/open-mpi/ompi/issues/1505) - for v2.x merge (after sits on master a bit)
       * TCP BTL THREAD_MULTIPLE deadlock
          * Resolution: Bugfixing goodness.
       * New non-default feature: TCP async progress only in active if requested via requested via MCA param.
