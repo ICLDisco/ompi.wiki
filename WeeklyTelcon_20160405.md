@@ -64,11 +64,7 @@
 
 
 
-### Status Updates:
-1. Cisco
-1. ORNL
-1. UTK
-1. NVIDIA
+### Status Updates:  No updates this week
 
 ---
 ### Status Update Rotation
