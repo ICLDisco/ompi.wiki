@@ -3,7 +3,7 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Oops.  I forgot to capture this week. :(
 
 ---
 ## Agenda
