@@ -44,20 +44,24 @@
       * Joshua will setup phone call with Yoci, Howard, Nathan, and Mark to discuss MxM.
    * -host merged to master - [PR 1353](https://github.com/open-mpi/ompi/pull/1353)
       * try to get into v2.0.0?
-   * Failures in MTT - prob because USOCK component came in, and missing some commit, and causing failures on Master.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    * 
 * OMPI Release Open Pull Requests: <https://github.com/open-mpi/ompi-release/pulls>
 
 
 ### Review Master?
-* Master tests are failing.
+* Lots of failures on Master.  Items failing out.  MPI_Irecv_Pack (unpack is generating an error).
+   * Just got a lot of packing changes, may be related.
 * Josh question on [PR1482](https://github.com/open-mpi/ompi/pull/1482).
    * legitimate concerns on mechanism.
    * Users confused why self
+* Ralph has committed -host change so people can begin looking at.
+   * At one point talked about moving to 2.x.  If we don't move to 2.0.0, won't move to 2.x at all.
 
 ### MTT status:
-* 
+* Over the weekend, figured out that HTTP access has been ignored for some amount of time, so over the weekend turned it back on.  But if anyone submitted with wrong password, might get bad message.
+   * If you have an issue, please Contact Jeff Squyres or Josh Hursey.
+
 
 
 ### Status Updates:
