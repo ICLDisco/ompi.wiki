@@ -19,11 +19,30 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+   * Ralph will look at the ByNode thing today.
+   * Allena reported a SLURM issue.
+   * Issue 1530 Reason MTT was hanging was due to a test signal handler segving, cores taking a long time to dump.
+   * Next 1.10 release.  need to fix these issues, but looking like early May.
+
+* Github Now DOES allow per-branch permissions, so will look at 
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   *
+   * Down to memory symbol patcher - Nathan / IBM / Mellanox.
+      * Got the original code to stack with UCX.  munmap on Linux has an optional argument.  This doesn't work well with any style of hooking.  Loader ends up patching a random function address.  Didn't understand.  Assembly looked okay, but munmap was randomly 
+      * When UCX is involved, seeing both Open MPI and UCX memhooks, which is great.
+   * SPARC still having issues, so will need a solution for 2.0.1.
+   * Nathan deleted ptmalloc.
+      * on 2.0.0 Nathan will add a --enable-ptmalloc explicit configure option, but doesn't build by default.
+      * No backup symbol patcher solution.  --no-
+   * Now created first time creating an rcache.
+   * Might need to tweak openib BTL, because it created rcache too early.
+   * When you create a thread, it has to expand the heap sometimes.
+   * When they expand heap, they protect entire heap with PROT_NOTE.
+   * munmap, mremap (if new length is smaller than old length), shmdt (only on linux, not OSX), brk. 
+      * need sbrk also (for negative increment).
+   * OPENFABRICS should get it's act together and put in something in kernel to alleviate ll of this.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
