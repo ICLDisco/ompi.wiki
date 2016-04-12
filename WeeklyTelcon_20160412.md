@@ -63,11 +63,13 @@
    * Hoping to have online this week?
 * Better upload interface using by both Ralph and Josh.
 * Plugins to support SLURM, Copy tree, Shell commands.  Compiler version detection.
-* Looking at establishing MTT release .tarballs.  Sooner rather than later.
-* 
+* Looking at establishing MTT release .tarballs.  
+* Timeframe: Sooner rather than later
 
 ### Status Updates:
-*
+1. Cisco - a bunch of release engineering work for both libfabric and OMPI.
+   * assisting on a number of bugs.
+1. NVIDIA - Sylvian - An issue on MTT - looking into.
 
 ---
 ### Status Update Rotation
