@@ -48,13 +48,23 @@
       * Nathan will look at README for memory hook stuff.
       * OPENFABRICS should get it's act together and put in something in kernel to alleviate ll of this.
    * Question, do we want new prettier ompi_info output.  Didn't change parsable output.
+      * Low risk, got contributor agreement (works for SuSE).  Can pull 1515, 1516, 1518 into 2.0.
+      
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
-   *
+   * 
 
 ### Review Master?
+   * Absoft failure.  Need to fix configure stuff with atomics.  On Master.
+   * Nathan - this failure should go into 2.0.1.   Absoft MTT shows that
 
 ### MTT status:
-*
+* IBM has a client facing cluster
+   * Working on getting Jenkins setup on IBM side to ensure Pull Requests get tested on Power also.
+   * Hoping to have online this week?
+* Better upload interface using by both Ralph and Josh.
+* Plugins to support SLURM, Copy tree, Shell commands.  Compiler version detection.
+* Looking at establishing MTT release .tarballs.  Sooner rather than later.
+* 
 
 ### Status Updates:
 *
