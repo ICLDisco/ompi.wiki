@@ -23,9 +23,9 @@
    * Attribute tests keep failing (Cisco)    
       * cxxWinAddr test still failing.
    * Next 1.10 release.  need to fix these issues, but looking like early May.
-   * OMNI-path issue.  Mathias supplied a .patch, but Howard could not get it to work.
+   * OMNI-path issue.  Ralph supplied a matias.diff patchfile, but Howard could not get it to work.
+      * issue seems to be with PSM2 on 1 node creating endpoints.
 
-* Github Now DOES allow per-branch permissions, so will look at 
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
