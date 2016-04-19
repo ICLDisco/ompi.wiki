@@ -22,10 +22,11 @@
    * Predefined datatype test still failing on 1.10.
    * Attribute tests keep failing (Cisco)    
       * cxxWinAddr test still failing.
-   * Next 1.10 release.  need to fix these issues, but looking like early May.
    * OMNI-path issue.  Ralph supplied a matias.diff patchfile, but Howard could not get it to work.
       * issue seems to be with PSM2 on 1 node creating endpoints.
-
+   * Error signal handler in psm libraries.  Nothing we can do at OMPI layer.
+   * Next 1.10 release.  need to fix these issues, but looking like early May.
+   * Jeff and Ralph proposing Stopping the 1.10 series after this release, if we can get 2.0 out.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
