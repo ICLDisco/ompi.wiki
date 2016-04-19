@@ -5,15 +5,25 @@
 * Date: April 19, 2016
 
 ## Attendees
-* 
+* Todd Kordenbrock
+* Geoff Paulsen
+* Jeff Squyres
+* Howard
+* Josh Hursey
+* Joshua Ladd
+* Nathan Hjelm
+* Ralph
+* Sylvain Jeaugey
+
 ---
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
-   * Ralph will look at the ByNode thing today.
-   * Allena reported a SLURM issue.
-   * Issue 1530 Reason MTT was hanging was due to a test signal handler segving, cores taking a long time to dump.
+   * Predefined datatype test still failing on 1.10.
+   * Attribute tests keep failing (Cisco)    
+      * cxxWinAddr test still failing.
    * Next 1.10 release.  need to fix these issues, but looking like early May.
+   * OMNI-path issue.  Mathias supplied a .patch, but Howard could not get it to work.
 
 * Github Now DOES allow per-branch permissions, so will look at 
 
@@ -47,6 +57,11 @@
 ### Review Master?
    * Absoft failure.  Need to fix configure stuff with atomics.  On Master.
    * Nathan - this failure should go into 2.0.1.   Absoft MTT shows that
+
+### New discussion
+   * Merge GITHUB projects/repos into one with master and release branches, with restricted permissions on release branches.
+      * Permissions for tagging, and pushing branches? etc?
+      * Always use PULL request?  or keep master so anyone can push?
 
 ### MTT status:
 * IBM has a client facing cluster
