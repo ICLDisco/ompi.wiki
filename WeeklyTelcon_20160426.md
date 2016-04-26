@@ -17,6 +17,9 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+   * PR 1097 - for 1.10 may be mute.
+   * PSM2 issue short version.  PSM2 API - uses a fixed UUID - so all jobs across cluster use same UUID (bad)
+   * Jeff will check 1.10.3 lib versions.  Ralph already updated for 1.10.3, but jeff will check
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
