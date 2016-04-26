@@ -4,6 +4,7 @@ Using Git and Github
 * [[GitHub migration notes|GithubMigration]]
 
 * [[Initial Git setup|InitialGitSetup]]
+* [[Initial GitHub setup|InitialGitHubSetup]]
 * [[Open MPI's Git repositories on Github|GithubRepos]]
 * [[Open MPI Git best practices|GitBestPractices]]
 * [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
