@@ -28,6 +28,7 @@
    * Memhooks went in yesterday (last blocker)
    * Jeff will make a 2.0 RC tomorrow April 27
       * doing the library version checking is easy (slam them all to 2.0)
+   * Some questions as far as which memhook function we're using with with protocol.  
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
