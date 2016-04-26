@@ -3,9 +3,15 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Jeff Squyres
+* Todd Kordenbrock
+* Sylvain Jeaugey
+* Ralph
+* Nysal
+* Nathan Hjelm
+* Joshua Ladd
+* Howard
+* Geoff Paulsen
 
 ---
 ## Agenda
