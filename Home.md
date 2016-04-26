@@ -17,7 +17,7 @@ Using Git and Github
 * [[How to test pull request with Jenkins|PRJenkins]]
 * [[How to use "bot:" commands in issues and pull requests|OmpiReleaseBotCommands]]
 
-* [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]]
+* [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
 
 Development Documents
 =====================
