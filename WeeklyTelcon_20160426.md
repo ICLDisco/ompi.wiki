@@ -37,18 +37,30 @@
    - Jeff is passing in BTL parameters that limits him to a shared memory component, but it's going across nodes.  So the attribute thinks it's failing, because some of them can't communicate.
 
 
-
 ### MTT Dev status:
-*
-
-### Status Updates:
-*
+* whatever happened to better faster 
+   * Ralph needed an interface to submit results.  That's there today.  They can send a JSON structured packet, and it will submit correctly.
+      * The other side (webside)  Still has a few values that would need to change.
+   * Submitter side is there.
+   * Reporter side would need some work.
+      * Josh had a student write something here in javascript.  Long term would be to port that work to framework.
+   * Perl client uses REST storage.
+   * Should Jeff change his client to use new interface?
+      * Josh would recommend waiting until Ralph got his changes in.
+   * Right now we don't yet do cross product expansion.  This would be good for Howard's intern to look at.
+      * This is the week for Howard / Josh / Ralph to sync up on this work.
+   * Jeff would like to be able to filter out certain failure signatures to see other bugs.  Probably not even in new reporter.
+* On Master, you don't need to do ENABLE_THREAD_MULTIPLE anymore.
+ 
+### Status Updates: (skip until next week)
+* Mellanox
+* Sandia
+* Intel
 
 ---
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM
-
+1. Cisco, ORNL, UTK, NVIDIA
 ---
 ### Back to 2016 [[WeeklyTelcon-2016]]
