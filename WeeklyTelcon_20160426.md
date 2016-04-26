@@ -29,6 +29,8 @@
    * Jeff will make a 2.0 RC tomorrow April 27
       * doing the library version checking is easy (slam them all to 2.0)
    * Some questions as far as which memhook function we're using with with protocol.  
+   * leave-pinned=0 && leave-pipelined=0 <- memhook component will disable itself.
+      * Nathan also will add this change to mpool re-write on master
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
