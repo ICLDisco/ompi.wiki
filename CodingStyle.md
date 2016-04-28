@@ -11,7 +11,7 @@ if (NULL == foo) {
 if (NULL = foo) {
 ```
 
- * More defensive programming: *always* include blocks in curly braces ({}), even if they are only one line long.  For example:
+ * More defensive programming: *always* include blocks in curly braces `{ }`, even if they are only one line long.  For example:
 
 ```C
 /* Do this */
