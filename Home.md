@@ -24,6 +24,7 @@ Development Documents
 =====================
 
 * DRAFT: [[User Migration Guide: 1.8.x and v1.10.x to v2.0.0]]
+* DRAFT: [[Developer Migration Guide: v1.8.x and v1.10.x to v2.x]]
 * [[Are you a new developer to the Open MPI project?|NewDeveloper]]
 * [[Open MPI project infrastructure|infrastructure]]
 * [[Mailing lists used by the Open MPI development team|MailingLists]]
