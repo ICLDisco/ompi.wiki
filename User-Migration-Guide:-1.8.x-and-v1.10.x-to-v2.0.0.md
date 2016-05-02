@@ -10,7 +10,6 @@ I.e., things that may prevent users from simply re-compiling / re-mpirun'ing the
 - mpirun -np behavior
 - OMPIO is now the default (not ROMIO)
 - MPI C++ bindings are disabled by default
-  - **As Orion points out, this is not listed in the NEWS (!)**
 - ...more?
 
 ## New features
