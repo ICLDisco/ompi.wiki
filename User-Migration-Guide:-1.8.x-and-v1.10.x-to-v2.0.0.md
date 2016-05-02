@@ -3,6 +3,8 @@
 
 Users should not treat this wiki page as definitive **(YET)**.  Please check back later.
 
+(this content will likely end up being on the main Open MPI web site -- not on this wiki -- and linked to from https://www.open-mpi.org/software/ompi/v2.x/)
+
 ## User-Noticeable changes
 
 I.e., things that may prevent users from simply re-compiling / re-mpirun'ing their existing MPI app.
