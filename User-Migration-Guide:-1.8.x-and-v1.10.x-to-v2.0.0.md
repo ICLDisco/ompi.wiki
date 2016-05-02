@@ -16,7 +16,7 @@ I.e., things that may prevent users from simply re-compiling / re-mpirun'ing the
 
 - Launch scalability improvements (i.e., support for PMIx)
 - Lots of improvements to MPI RMA
-- Improved support for MPI_THREAD_MULTIPLE
+- Improved support for MPI_THREAD_MULTIPLE (when configured with `--enable-mpi-thread-multiple`)
 - ompi_info pretty print improvements
 - UCX support
 - PLFS support (via OMPIO)
