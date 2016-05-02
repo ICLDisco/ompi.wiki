@@ -28,7 +28,7 @@ I.e., things that may prevent users from simply re-compiling / re-mpirun'ing the
 - OS X Leopard
 - Cray XT
 - VampirTrace
-- Myrinet MX / OpenMX
+- Myrinet MX / Open-MX
 - coll:ml module
 - Alpha processors
 - --enable-mpi-profiling option
