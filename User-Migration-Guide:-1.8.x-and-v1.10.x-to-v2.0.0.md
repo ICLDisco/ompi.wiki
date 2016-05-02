@@ -23,6 +23,7 @@ I.e., things that may prevent users from simply re-compiling / re-mpirun'ing the
 - UCX support
 - PLFS support (via OMPIO)
 - Better Cray build / SLURM support
+- Better infrastructure for patch support
 - ...more?
 
 ## Removed support
