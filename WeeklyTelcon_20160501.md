@@ -48,7 +48,10 @@
       * Howard is okay.
    * Nathan kinda wants PR1127 in v2.x - OSC correctness fixes.  Fixes map-by node for Graph500.
       * Important for Mellanox, v2.0.0
-   * hcoll - Mellanox would prefer v2.0.0 - fix on master, but haven't opened PR for v2.x yet.
+      * Howard is concerned about the change churn to put this into v2.0.0, and would prefer this in v2.0.1
+   * hcoll, hang in Finalize with srun - Mellanox would prefer v2.0.0
+      * Fix on 1.10, but not on master or 2.x, but haven't opened PR for v2.x yet.
+   
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
