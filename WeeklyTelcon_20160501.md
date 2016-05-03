@@ -64,10 +64,15 @@
       * Biggest change is job launch / stuff to support (Josh)
       * PMI support changed, it's a framework now, expect orte_info components.
    * New RMA capabilities (Nathan)
+   * Two minute blurbs, not too much details here.
+   * work on this over next couple of days.
+
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* 
+* min-dist mapper test failing.  Jeff opened Issue 1623.
+   * PMIx external seems like a red-herring.
+   * hwloc
 
 
 ### MTT Dev status:
