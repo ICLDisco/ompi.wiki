@@ -70,9 +70,9 @@
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* min-dist mapper test failing.  Jeff opened Issue 1623.
+* min-dist mapper test failing.  Jeff opened [Issue 1623](https://github.com/open-mpi/ompi/issues/1623).
    * PMIx external seems like a red-herring.
-   * hwloc
+   * hwloc was upgraded.
 
 
 ### MTT Dev status:
