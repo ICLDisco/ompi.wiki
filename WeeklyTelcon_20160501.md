@@ -43,6 +43,10 @@
    * PR 1129 - ralph pulled the fix, waiting for paul's test result.
    * PR 1133 - trivial.
    * PR 1134 - OMPIO comp on netbsd - Paul queued tests.
+   * Howard queued up some Readme changes
+   * PR 1051 - marked for 2.1, but is annoying, would like to pull back to 2.0
+      * Howard is okay.
+   * Nathan kinda wants PR1123 in v2.x - OSC fixes.
    * 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
