@@ -5,6 +5,7 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres
+* Brad Benton
 * Howard
 * Josh Hursey
 * Joshua Ladd
