@@ -17,6 +17,11 @@
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+   * Two pull requests that have not been reviewed:
+      * NULL datatypes - Jeff's looking at some oddities to see if we care.
+      * distinct namespaces for OSC for pt2pt. - Nathan thinks it's fine.
+   * Blocker for "PSM stuff" - Howard reviewed this.  Good with this.
+   * Jeff owes a library versioning review.  already updated for 1.10.3.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
