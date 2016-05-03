@@ -18,6 +18,12 @@
    *
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
+* Discussion:
+   * What "gotchas" do we need to communicate to users?  I.e., what will people upgrading from v1.8.x/v1.10.x be surprised by?
+      * The most obvious one I can think of is mpirun requiring -np when slots are not specified somehow.
+      * What else do we need to communicate?  It would be nice to avoid the confusion users experienced regarding affinity functionality/options when upgrading from v1.6 -> v1.8 (because we didn't communicate these changes well, IMHO).
+
+
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
@@ -31,9 +37,9 @@
 
 ---
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM
+1. Cisco, ORNL, UTK, NVIDIA
 
 ---
 ### Back to 2016 [[WeeklyTelcon-2016]]
