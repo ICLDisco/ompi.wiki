@@ -41,6 +41,8 @@
       * Fix against master in.
    * 32bit powerpc issue in hook.
    * PR 1129 - ralph pulled the fix, waiting for paul's test result.
+   * PR 1133 - trivial.
+   * PR 1134 - OMPIO comp on netbsd - Paul queued tests.
    * 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
