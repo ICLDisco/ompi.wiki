@@ -54,6 +54,12 @@
       * What else do we need to communicate?  It would be nice to avoid the confusion users experienced regarding affinity functionality/options when upgrading from v1.6 -> v1.8 (because we didn't communicate these changes well, IMHO).
       * https://github.com/open-mpi/ompi/wiki/User-Migration-Guide:-1.8.x-and-v1.10.x-to-v2.0.0
       * https://github.com/open-mpi/ompi/wiki/Developer-Migration-Guide:-v1.8.x-and-v1.10.x-to-v2.x
+   * Want it to be googlable.
+   * A couple of paragraphs or 3 on biggest changes.
+   * Removed support.
+   * We need to collectively edit on wiki, and then we'll put it up on the open-mpi website.
+
+
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
