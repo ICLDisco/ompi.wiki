@@ -28,7 +28,7 @@
       * The most obvious one I can think of is mpirun requiring -np when slots are not specified somehow.
       * What else do we need to communicate?  It would be nice to avoid the confusion users experienced regarding affinity functionality/options when upgrading from v1.6 -> v1.8 (because we didn't communicate these changes well, IMHO).
       * https://github.com/open-mpi/ompi/wiki/User-Migration-Guide:-1.8.x-and-v1.10.x-to-v2.0.0
-
+      * https://github.com/open-mpi/ompi/wiki/Developer-Migration-Guide:-v1.8.x-and-v1.10.x-to-v2.x
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
