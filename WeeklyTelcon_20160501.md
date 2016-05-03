@@ -40,7 +40,8 @@
    * Nathan has - can't clobber EBX - would hope the compiler would put store/restore around it.
       * Fix against master in.
    * 32bit powerpc issue in hook.
-   
+   * PR 1129 - ralph pulled the fix, waiting for paul's test result.
+   * 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
