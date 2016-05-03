@@ -10,7 +10,7 @@ Users should not treat this wiki page as definitive **(YET)**.  Please check bac
 I.e., things that may prevent users from simply re-compiling / re-mpirun'ing their existing MPI app.
 
 - mpirun -np behavior
-- OMPIO is now the default (not ROMIO)
+- OMPIO is now the default (not ROMIO): but ROMIO is still the default for Lustre
 - MPI C++ bindings are disabled by default
 - Not ABI compatible with v1.8/v1.10 / describe the new version number scheme
 - ...more?
