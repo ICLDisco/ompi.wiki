@@ -51,6 +51,8 @@
 * Discussion:
    * What "gotchas" do we need to communicate to users?  I.e., what will people upgrading from v1.8.x/v1.10.x be surprised by?
       * The most obvious one I can think of is mpirun requiring -np when slots are not specified somehow.
+      * OMPIO is not default for Luster - Edgar will writeup blurb.
+      * Discuss version numbering change.
       * What else do we need to communicate?  It would be nice to avoid the confusion users experienced regarding affinity functionality/options when upgrading from v1.6 -> v1.8 (because we didn't communicate these changes well, IMHO).
       * https://github.com/open-mpi/ompi/wiki/User-Migration-Guide:-1.8.x-and-v1.10.x-to-v2.0.0
       * https://github.com/open-mpi/ompi/wiki/Developer-Migration-Guide:-v1.8.x-and-v1.10.x-to-v2.x
@@ -58,7 +60,10 @@
    * A couple of paragraphs or 3 on biggest changes.
    * Removed support.
    * We need to collectively edit on wiki, and then we'll put it up on the open-mpi website.
-
+   * new OSHMEM interfaces added, but still not implemented until 2.1
+      * Biggest change is job launch / stuff to support (Josh)
+      * PMI support changed, it's a framework now, expect orte_info components.
+   * New RMA capabilities (Nathan)
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
