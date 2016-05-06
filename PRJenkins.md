@@ -1,3 +1,8 @@
+## Setting up your own Jenkins PR Builder
+
+ * Interested in registering a Jenkins slave node with the [Open MPI community Jenkins](https://jenkins.open-mpi.org/)? Then contact us on the devel list.
+ * Are you behind a firewall? See [[these instructions|PRJenkinsSetupFirewall]] for one solution.
+
 ## Testing OMPI with Jenkins
 
 Every **P**ull **R**equest (PR) submitted to the ompi or ompi-release repositories is monitored by the Mellanox Jenkins server which will start a smoke-test.
