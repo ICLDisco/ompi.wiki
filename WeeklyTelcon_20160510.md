@@ -24,6 +24,7 @@
       * Need Howard or Nathan to verify these two.
    * A bunch of Hangs in 1.10 series, but noone can replicate by hand.
    * Possibly MTT induced?  Some looks like App is not hung, but MTT timeout.
+   * George identified a Blocker C++ hang issue.
 * Schedule?  Maybe end of next week another RC.
    * 
 
