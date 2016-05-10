@@ -3,7 +3,15 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Jeff Squyres
+* Brad Benton
+* george
+* Josh Hursey
+* Joshua Ladd
+* Ralph Castain
+* Geoff Paulsen
+* Ryan Grant
+
 
 ---
 ## Agenda
