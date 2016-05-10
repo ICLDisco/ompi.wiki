@@ -57,9 +57,8 @@
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * min-dist mapper test failing.  Jeff opened [Issue 1623](https://github.com/open-mpi/ompi/issues/1623).
-   * PMIx external seems like a red-herring.
-   * hwloc was upgraded.
-* static build issue because MPIR_ symbols in wrong place, so ORTE
+   * Ralph has some fix on master.
+
 
 * IBM would like an explicit declaration of license the website / documentation is available under
    * no objections.
@@ -73,7 +72,7 @@
    1. Geoff mentioned a possible feature in Platform-MPI could be added, 
 
 ### Status Updates:
-*
+
 
 ---
 ### Status Update Rotation
