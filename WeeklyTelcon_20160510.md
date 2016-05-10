@@ -6,27 +6,33 @@
 * Jeff Squyres
 * Brad Benton
 * george
+* Howard
 * Josh Hursey
 * Joshua Ladd
 * Ralph Castain
 * Geoff Paulsen
 * Ryan Grant
-
+* Todd Kordenbrock
+* Sylvain Jeaugey
 
 ---
 ## Agenda
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
-   * Two pull requests that have not been reviewed:
-      * NULL datatypes - Jeff's looking at some oddities to see if we care.
-      * distinct namespaces for OSC for pt2pt. - Nathan thinks it's fine.
-   * Blocker for "PSM stuff" - Howard reviewed this.  Good with this.
-   * Jeff owes a library versioning review.  already updated for 1.10.3.
+   * PMI Barrier - 2 PRs waiting for verification.
+      * When launched by SLURM, use PMIx ModeX and Blocked Opal Progress.
+      * Need Howard or Nathan to verify these two.
+   * A bunch of Hangs in 1.10 series, but noone can replicate by hand.
+   * Possibly MTT induced?  Some looks like App is not hung, but MTT timeout.
+* Schedule?  Maybe end of next week another RC.
+   * 
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   *
+   * 1663 hwloc fix go in after the call
+   * Ralph will fix configure logic around external pmix 
+      * if user asked for external pmix, but can't find it, it doesn't fail, but could break at runtime.
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
    * Looking pretty good, until Paul found a bunch of obscure things.
@@ -47,9 +53,16 @@
       * Fix on 1.10, but not on master or 2.x, but haven't opened PR for v2.x yet (today).
    * 
 
+### Master PRs
+   * File-get-byte-offset - Edger (not here), jeff will ask about progress.
+   * coll tuned, two proc errors 
+
+
 ### v2.0 Migration Guide
 * Discussion:
    * What "gotchas" do we need to communicate to users?  I.e., what will people upgrading from v1.8.x/v1.10.x be surprised by?
+      * PR 1631 -
+
       * The most obvious one I can think of is mpirun requiring -np when slots are not specified somehow.
       * OMPIO is not default for Luster - Edgar will writeup blurb.
       * Discuss version numbering change.
@@ -67,7 +80,10 @@
    * Two minute blurbs, not too much details here.
    * work on this over next couple of days.
 
-
+### Jenins on Master
+   * Jenkins is having problems, one is induced by Ralph, 
+      * Ralph needs help by Josh Hursey or Josh Ladd.
+      * Env variable forwarding.
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * min-dist mapper test failing.  Jeff opened [Issue 1623](https://github.com/open-mpi/ompi/issues/1623).
@@ -81,7 +97,10 @@
  
 
 ### MTT Dev status:
-*
+* Some Discussion on MTT Timeouts
+   1. Issue is that if MTT Timeout happens during timeout, it looks like a timeout, rather than a success.
+   1. Josh considering adding some additional functionality to grab stack traced on hang.
+   1. Geoff mentioned a possible feature in Platform-MPI could be added, 
 
 ### Status Updates:
 *
