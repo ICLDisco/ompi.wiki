@@ -42,6 +42,11 @@ $PATH_TO_OMPI_TESTS/jenkins/bin/gist.pl --tokenfile $TOKENFILE -cmd create $PATH
 # Setup the configuration for the relay system. Start with the template.
 cp $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc.sample $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
 $EDITOR $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
+
+# Setup a crontab entry for the following script
+crontab -e
+# This script removes gists older than N days (Defined in config.inc)
+0 8 * * * $PATH_TO_OMPI_TESTS/jenkins/bin/clean-history.sh
 ```
 
 ### Setting up the **(Internal)Jenkins** Job
