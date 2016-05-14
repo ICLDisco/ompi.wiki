@@ -73,7 +73,12 @@ $EDITOR $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
         -> Schedule: H/5 * * * *
      -> "Trigger Setup"
         -> "Update commit status during build"
+           # The "Commit Status Context" is what is displayed to GitHub next to the build status.
+           # So if you have multiple Jenkins jobs that run on a PR then distinguish them via
+           # this string.
            Commit Status Context: YOUR-COMPANY-CI
+           # This will be the URL posted next to the "Commit Status Context" on GitHub.
+           # This environment variable is set in a .properties.txt file (in next step)
            Commit Status URL: ${GISTURL}
            Commit Status Build Triggered:
            Commit Status Build Started:
