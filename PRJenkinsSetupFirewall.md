@@ -8,6 +8,7 @@ If you have testing equipment behind a firewall then it can be difficult to use 
  * Must be able to test internally without any external entity having access and visibility on the test environment or **(Internal)Jenkins**.
  * **(Internal)Jenkins** must be able to connect to the GitHub API.
  * **(Internal)Jenkins** must be able to report build result to the *open internet* so other developers can view details of build failures.
+ * **(Internal)Jenkins** must be able to connect to the **BuildNode**, where you will run the tests.
 
 ### Setup
 
@@ -27,47 +28,75 @@ If you have testing equipment behind a firewall then it can be difficult to use 
    - Save this token in a **TOKENFILE** somewhere in your environment (plain text file with restricted permissions)
  * You will need a local copy the scripts to seed the environment with variables, and interact with the GitHub Gist API. These are in [ompi-tests](https://github.com/open-mpi/ompi-tests) repository.
 
-## Assorted notes (work in progress - not formatted correctly)
 
-Setting up the environment
+### Setting up the **BuildNode**
+
+Setting up the environment on the **BuildNode**
 ```shell
-shell$ touch $PATH_TO_OMPI_TESTS/log/your-log.md
-shell$ $PATH_TO_OMPI_TESTS/jenkins/bin/gist.pl --tokenfile $TOKENFILE -cmd create $PATH_TO_OMPI_TESTS/log/your-log.md
-shell$ echo "Make note of the URL returned from the above command, as you will need it for the next step"
-shell$ cp $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc.sample $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
-shell$ $EDITOR $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
+# Setup a log file
+touch $PATH_TO_OMPI_TESTS/log/your-log.md
+# Push this file to the Gist site
+# Make sure to note the URL returned, as you will need the ID for later
+$PATH_TO_OMPI_TESTS/jenkins/bin/gist.pl --tokenfile $TOKENFILE -cmd create $PATH_TO_OMPI_TESTS/log/your-log.md
+
+# Setup the configuration for the relay system. Start with the template.
+cp $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc.sample $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
+$EDITOR $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
 ```
 
-Setting up a Jenkins Job
+### Setting up the **(Internal)Jenkins** Job
 
- 1. "This build is parameterized"
+ * Define a default `sha1` parameter and a default parameter that will be the default URL pushed to GitHub when the Jenkins job starts.
 ```text
-  -> "String Parameter"
-     -> Name: GISTURL
-     -> Default Value: https://gist.github.com
-     -> Description: Initial URL for HitHub
+  -> "This build is parameterized"
+     -> "String Parameter"
+        -> Name: sha1
+        -> Default Value: master
+        -> Description: 
+     -> "String Parameter"
+        -> Name: GISTURL
+        -> Default Value: https://gist.github.com
+        -> Description: Initial URL for HitHub
 ```
- 2. "GitHub Pull Request Builder"
+ * Configure the Pull Request Builder
 ```text
-  -> todo...
-  -> "Trigger Setup"
-     -> "Update commit status during build"
-        Commit Status Context: YOUR-COMPANY-CI
-        Commit Status URL: ${GISTURL}
+  -> "GitHub Pull Request Builder"
+     -> Define "Admin list" (add at least your bot account)
+     -> "Advanced"
+        -> Trigger phrase: .*bot:retest.*
+        -> Skip build phrase: .*\[skip\W+ci\].*
+        -> Crontab line: H/5 * * * *
+        -> White list: open-mpi
+        -> Build every pull request automatically without asking (Dangerous!).
+        -> Whitelist Target Branches: master
+     -> Poll SCM
+        -> Schedule: H/5 * * * *
+     -> "Trigger Setup"
+        -> "Update commit status during build"
+           Commit Status Context: YOUR-COMPANY-CI
+           Commit Status URL: ${GISTURL}
+           Commit Status Build Triggered:
+           Commit Status Build Started:
 ```
- 3. "Build" (in this order)
-   a. "Set build status to pending on GitHub commit"
-   b. "Execute shell"
+ * "Build" (in this order)
+   - "Set build status to pending on GitHub commit"
+   - "Execute shell"
 ```shell
 #!/bin/bash -xe
+# This script does a few things:
+# - Post a placeholder file to Gist (we need the ID for later)
+# - Save the GISTID to a .properties.txt file (so we can update it later)
+# - Save the GISTURL to the .properties.txt file (so we can push it to GitHub later)
+# - Create a .env.sh with some information that we will need in the "Execute shell" phase below
 source $PATH_TO_OMPI_TESTS/jenkins/bin/pre-build.sh
 ```
-   c. "Inject environment variables"
-      - Set "Properties File Path" to `.properties.txt`
-   d. "Execute shell"
+   - "Inject environment variables"
+      - Properties File Path: `.properties.txt`
+   - "Execute shell"
 ```shell
 #!/bin/bash -xe
 
+# Pick up the environment variables from the earlier "Execute shell" phase
 source $WORKSPACE/.env.sh
 
 #-----------------------
@@ -75,18 +104,33 @@ source $WORKSPACE/.env.sh
 exec > >(tee -i output.txt)
 exec 2>&1
 
+# Jenkins will fail this script at the point it has a non-zero exist status
+# so we need a file to see if we made it through the CI script successfully.
 touch $WORKSPACE/.in-progress.txt
 
 # Run your CI script here...
 
+# If we get here then everything is fine, so remove the file.
 rm $WORKSPACE/.in-progress.txt
 ```
- 4. "Post-build Actions"
-   a. "Execute a set of scripts"
+ * "Post-build Actions"
+   - "Execute a set of scripts"
       - "Build Steps" -> "Execute shell"
 ```shell
 #!/bin/bash -x
 
+# This script does a few things
+# - Checks for the existance of the $WORKSPACE/.in-progress.txt to determine success/failure
+# - Updates the logfile $PATH_TO_OMPI_TESTS/log/your-log.md
+# - Pushes the log file to Gist
+# - Pushed the output file to Gist
+#   - If the build was successful then the last N lines are sent (defined in config.inc)
+#   - If the build was not successful then the entire output is sent
 source $PATH_TO_OMPI_TESTS/jenkins/bin/post-build.sh
 ```
-   b. "Set build status on GitHub commit"
+   - "Set build status on GitHub commit"
+
+
+## Assorted notes (work in progress - not formatted correctly)
+
+...
