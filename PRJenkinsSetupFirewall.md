@@ -87,6 +87,9 @@ crontab -e
            Commit Status URL: ${GISTURL}
            Commit Status Build Triggered:
            Commit Status Build Started:
+       -> "Build Status Messages"
+          Build Result: Failure
+          Message: "Test Failed! Some friendly string to put in the Comment field of the PR"
 ```
  * "Build" (in this order)
    - "Set build status to pending on GitHub commit"
