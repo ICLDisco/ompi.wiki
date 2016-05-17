@@ -58,8 +58,16 @@
    * Some issues passing certain flags to XL compilers.  Josh Hersey is working on.
 * Cisco / Intercomm create failures.
 * Getbyte offset test requires v2.0.0 or greater and spins until timeout on 1.10.
-* 
-
+* 2nd month of RED.  Can't seem to break out of it.
+* IBM wants to get Jenkins on Power8LE enabled this week.  Looks like got correct permission, using the polling method.
+   * If people pushes quickly, if multiple pushes between polling interval, it'll just pickup the last.
+* Jenkins servers have been hanging / restarting lately.
+   * Howard saw that there was a cron job doing auto-mated updates of jenkins.  Last wednesday jenkins was updated with security fix, but that broken a lot of github integration.
+* [Pull Request 1650](https://github.com/open-mpi/ompi/pull/1650) still causing red X on Mellanox Jenkins.
+   * Red X on master, because issue that hasn't been resolved.
+   * Need nathan or josh hursey or someone to follow.  Who knows AMC code the best?  We could move AMCA out 
+   * MCA variable system 
+   * envlist being available in an aggregate.
 
 ### MTT Dev status:
 *
