@@ -70,7 +70,23 @@
    * envlist being available in an aggregate.
 
 ### MTT Dev status:
-*
+* Jenkins is still the best of the worst for running in non-cloud 
+   * Hudson is enterprise pay-for solution, but we want free 
+* josh posted documentation on wiki, but not the scripts yet.
+   * https://github.com/open-mpi/ompi/wiki/PRJenkinsSetupFirewall
+   * Will be posting a few scripts to pass env vars and manage GitHub Gists to ompi-tests.
+      * 2 shell scripts, and a perl script.
+* MTT some new development to clean out MTT github to MTT devel list.
+   * Clear out some issues and set a new milestone, etc.
+* There is an alternative for Travis, but that hasn't been an issue.
+   * Appvayer
+* What is combinatorial Executor for MTT?
+   * Ralph explains: if you have two different ompi builds (different configure lines)
+   * Big list of tests.
+   * Existing sequential executor would sequentially build both.
+      * but When building tests, it wouldn't automatically build for both, you have to tell it.
+   * The Combinatorial executor would do that.  Build list of tests for EACH configured OMPI build.
+* Chelsio getting some resources to possibly do MTT nightly testing.
 
 ### Status Updates:
 *
