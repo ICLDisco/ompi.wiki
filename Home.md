@@ -1,14 +1,15 @@
-Using Git and Github
-====================
+# Open MPI developer wiki
 
-* [[GitHub migration notes|GithubMigration]]
+This wiki is intended for the developers working on the internals of Open MPI itself.  If you are a user or developer of MPI applications, this wiki likely doesn't have much information that is relevant for you.
+
+## Using Git and Github
+
+Open MPI Git / Github usage:
 
 * [[Initial Git setup|InitialGitSetup]]
 * [[Initial GitHub setup|InitialGitHubSetup]]
 * [[Open MPI's Git repositories on Github|GithubRepos]]
 * [[Open MPI Git best practices|GitBestPractices]]
-* [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
-* ["How to undo almost anything in Git"](https://github.com/blog/2019-how-to-undo-almost-anything-with-git)
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
 * [[How to submit a bug or enhancement|SubmittingBugs]]
 * [[How to submit a pull request (i.e., move code to a release branch)|SubmittingPullRequests]]
@@ -17,11 +18,15 @@ Using Git and Github
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 * [[How to test pull request with Jenkins|PRJenkins]]
 * [[How to use "bot:" commands in issues and pull requests|OmpiReleaseBotCommands]]
-
 * [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
 
-Development Documents
-=====================
+Generic Git information:
+
+* [Awesome flow chart on how to get out of Git messes](http://justinhileman.info/article/git-pretty/)
+* ["How to undo almost anything in Git"](https://github.com/blog/2019-how-to-undo-almost-anything-with-git)
+* [Visual Git cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
+
+## Development Documents
 
 * DRAFT: [[User Migration Guide: 1.8.x and v1.10.x to v2.0.0]]
 * DRAFT: [[Developer Migration Guide: v1.8.x and v1.10.x to v2.x]]
@@ -45,13 +50,12 @@ Development Documents
 * [[Guidelines for MCA / MPI_T parameter levels|MCAParamLevels]]
 * [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
 
-Weekly Telecon Agendas / Meetings
-=================================
+## Weekly Telecon Agendas / Meetings
+
 * [[Weekly Telecons - 2016|WeeklyTelcon-2016]]
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
-Engineering / developer meetings
-================================
+## Engineering / developer meetings
 
 * [[Feb 22-25, 2016, Dallas, TX USA|Meeting-2016-02]]
    * [[Meeting Minutes - Geoff|Meeting-2016-02-Minutes]]
@@ -72,23 +76,17 @@ Engineering / developer meetings
 * [[mid-July 2008, Louisville, KY, USA|Meeting-2008-07]]
 * [[June-July 2008, Menlo Park, CA, USA|Meeting-2008-06]]
 
-Periodic maintenance / logistics
-================================
+## Periodic maintenance / logistics
 
 * [[2014 SVN write access summer cleaning|2014-SVN-summer-cleaning]]
 * [[2012 SVN write access summer cleaning|2012-SVN-summer-cleaning]]
 
-Open MPI Portability
-====================
+## Open MPI Portability
 
 * [[General notes on writing portable code|GeneralPortability]]
 * [[Escape sequences for printf()-like functions|PrintfCodes]]
-* Specific Ports:
-  * [[Microsoft Windows|WindowsPort]]
-  * [[Cray XT-3/XT-4|CrayXT3]]
 
-Features
-========
+## Features
 
 * [[Generic symbol visibility support|Visibility]]
 * [[Heterogeneous support|Heterogeneous]]
@@ -105,20 +103,7 @@ Features
 * [[Modex-less Launches: How to get faster and more scalable launches|ModexlessLaunch]]
 * [[Process placement|ProcessPlacement]]
 
-Design Documents
-================
-
-* [[CPU / Network Topology Description|OnHostTopologyDescription]]
-* [[BTL Semantics Description (or Discovery, as the case may be)|BTLSemantics]]
-* [[Error Messages|ErrorMessages]] How to handle error messages in the Open MPI stack. Also known as OPAL_SOS
-* [[Network Failover Support for IB Networks|HCAFailover]]
-* [[Hierarchical Topology Framework|HiTopo]]
-* [[Cray XE Port|CrayXEPort]]
-* [[Runtime Interposition Project|Runtime_Interposition]] (Code named: Pineapple)
-* [[ORTE Out-of-Band v2.0|OOBv2.0]]
-
-Release documents
-=================
+## Release documents
 
 * General information
   * [[Release methodology|ReleaseMethodology]]
@@ -129,22 +114,12 @@ Release documents
 * [[v1.7 series|Releasev17]]
 * [[v2.0 series|Releasev20]]
 
-Administrative documents
-========================
+## Administrative documents
 
 * [[Administrative rules|Admistrative-rules]]
 
-ORTE documents
-==============
+## Archived wiki pages 
 
-* [[Hostfile Usage Plan|HostFilePlan]]
-* [[Design for IOF 2.0|IOFDesign]]
+These wiki pages are probably very out of date, but kept for posterity.
 
-Runtime environment
-===================
-
-* [[Requirements for a RTE used with Open MPI|RTERequirements]]
-* Current state of the runtime
-  * [[List of current frameworks and what they do, and diagram of how they interact|OrteFrameworks]]
-  * [[Sample use cases showing how frameworks are used|OrteUseCases]]
-* [[ORTE Scalability Plan and Measurements|ORTEScalabilityTesting]]
+* [[Archived wiki pages|Archived Wiki pages]]
