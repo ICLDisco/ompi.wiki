@@ -37,7 +37,8 @@ Setting up the environment on the **BuildNode**
 touch $PATH_TO_OMPI_TESTS/log/your-log.md
 # Push this file to the Gist site
 # Make sure to note the URL returned, as you will need the ID for later
-$PATH_TO_OMPI_TESTS/jenkins/bin/gist.pl --tokenfile $TOKENFILE -cmd create $PATH_TO_OMPI_TESTS/log/your-log.md
+# --public makes it publicly available, remove that option if you want it private
+$PATH_TO_OMPI_TESTS/jenkins/bin/gist.pl --tokenfile $TOKENFILE -cmd create --public $PATH_TO_OMPI_TESTS/log/your-log.md
 
 # Setup the configuration for the relay system. Start with the template.
 cp $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc.sample $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
