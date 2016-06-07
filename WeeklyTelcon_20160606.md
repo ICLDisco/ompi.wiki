@@ -47,7 +47,14 @@
       * Howard not okay merging yet, want better explanation of why it's hanging.
       * Was on 2.x before Request fallout happened.
       * on master hanging in Finalize waiting for disconnect. 1758.
-  
+   * RDMACM has been low priority for a long time (not default), so possibly not a blocker for v2.0, could go into 2.0.1
+      * How could it be off for IWARP?  It's low priority, but still works.
+      * should ping with Chelcio, and ask if they have an issue.
+   * With these issues don't want to be pushing 1180 in to v2.x
+      * Todd asked to put into v2.0.0
+      * Howard put the comment in not to put into v2.0.0, but we'd agreed to let Todd put in earlier, and it's isolated, and low risk.  Jeff deleted howards comment since he's changed his mind and is okay with v.2.0.0
+   * 1174 - asked Nathan to put changes to error out if not power of two.
+      * needs one more commit.  to clean up warnings about dropping volatile keyword.
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
