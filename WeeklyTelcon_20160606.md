@@ -55,6 +55,7 @@
       * Howard put the comment in not to put into v2.0.0, but we'd agreed to let Todd put in earlier, and it's isolated, and low risk.  Jeff deleted howards comment since he's changed his mind and is okay with v.2.0.0
    * 1174 - asked Nathan to put changes to error out if not power of two.
       * needs one more commit.  to clean up warnings about dropping volatile keyword.
+   * Looking at SCIF IP interface - BTL TCP IP exclude list.
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
