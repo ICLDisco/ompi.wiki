@@ -35,6 +35,8 @@
    * Threaded tests that we 
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    * Nysal - File Open and a couple others not Multi-thread safe.  Because we do lazy open of framework
+      * Should put a big warning in readme that File operations are not thread safe.
+      * No workaround since there are no locks around those calls.
    * PR 1199 - we are expecting more commits?
       * Yes a couple more George and Nathan going back and forth.  Gone into Master and fixed hang on Master.
       * OB1 failures.
@@ -59,16 +61,22 @@
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
+* MTT is continuing to improve, but lots of failure on master.
+* All Wait Any's failed on Master - Request Any.
+* Cisco will add a series with TCP Async enabled.
+
+
+### Update from MPI Forum
+* Lots of decisions on  MPI_Comm_Info in working group.
+   * not all issues resolved, but many main issues.
+   * Once this is done we can revisit MPI_Comm_Info implementation approach we began over a year ago.
+
+### MTT Dev status:
 * 
 
 
-### MTT Dev status:
-*
-
 ### Status Updates:
-* LANL
-* Houston
-* IBM
+*
 
 ---
 ### Status Update Rotation
