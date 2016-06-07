@@ -44,9 +44,10 @@
    * PR 1218 MPOOL - rcache.  Timeout.  RDMACM test.
       * platform file revert on 1.10 around RDMACM.
       * Iwarp people aren't complaining, and this is their only connection method.
-      * Howard not okay merging, want better explaination of why it's hanging.
+      * Howard not okay merging yet, want better explanation of why it's hanging.
       * Was on 2.x before Request fallout happened.
-   
+      * on master hanging in Finalize waiting for disconnect. 1758.
+  
 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
@@ -57,7 +58,9 @@
 *
 
 ### Status Updates:
-*
+* LANL
+* Houston
+* IBM
 
 ---
 ### Status Update Rotation
