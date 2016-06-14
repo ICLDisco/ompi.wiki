@@ -20,6 +20,9 @@
 
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+   * Appears to be ready to go, but there is this PSM signal issue, we'll discuss in new item,
+   * Comm Spawn issue that came up.
+      * On disconnect, child is trying to send signal to parent and is getting an unreachable error.
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
@@ -33,6 +36,11 @@
     * coordination of NEWS bullets
 
 * PSM/PSM2 signal hijacking: fix for v1.10.x and v2.0.0
+   * Jeff filed PR - note to Mathias, Ralph, etc.  Make sure wording is good (mentioned vendor).
+   * For debugging in PSM and PSM2 libraries, getenv (var) register sigtraps for various handlers.
+      * In PSM2 they handled correctly to chain the signal handers, and put the old handlers back when they're done.
+         * Only reason need protection here for HFI - PSM2 library.  Discovered a type-o in there at finalize it was resetting the signal handler for random point in memory.
+         * Pushing fixes back, aiming for latest Fedora 25 (small windows) to eventually get picked up by RHEL 7.3?
 
 * next developer’s meeting
 
