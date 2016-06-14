@@ -79,10 +79,13 @@
    * Asking to get tests to do testing.  Seems great, but haven't yet given access to non-members.
    * This case they are working on contributors agreement.
 
-
+* Open MPI - 2.0 testing down to about 0.2% of error rate on Jeff's runs.
+* Group Proc Count errors
+   * it'd be nice to group MTTs that are not common, sparce groups going into 2.1.
+* Some of known issues that Edgar has fixed 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* 
+* Almost complete failure on Cray last night on Master.
 
 
 ### MTT Dev status:
