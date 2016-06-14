@@ -39,6 +39,9 @@
    * People, look over NEWS PR for 2.0.0
       * Split it into new sections.
       * 
+   * README is a bit behind of NEWS.
+   * Jeff generated a nightly tarball NOW, and could start MTT tests today.
+
 
 
 ### NEW Agenda for this week:
