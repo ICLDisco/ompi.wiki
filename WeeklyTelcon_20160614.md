@@ -21,7 +21,7 @@
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
    * Appears to be ready to go, but there is this PSM signal issue, we'll discuss in new item,
-   * Comm Spawn issue that came up.
+   * Dynamic Comm Spawn disconnecting.  Maybe you need Free and disconnect.
       * On disconnect, child is trying to send signal to parent and is getting an unreachable error.
 
 ### Review 2.0.x
@@ -30,6 +30,16 @@
    *
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
+* Status:
+   * Merged "everything" in.
+      * Nathan was cherry picking them out of Master, and looks like we got everything.
+      * Will know in tonight's MTT.
+   * Issue with Propagation of Error code for persistant requests.
+   * Want to give Intel time to look at PSM PR to fix signal Handler chaining.
+   * People, look over NEWS PR for 2.0.0
+      * Split it into new sections.
+      * 
+
 
 ### NEW Agenda for this week:
 * Timing of v1.10.3 vs v2.0.0 releases
