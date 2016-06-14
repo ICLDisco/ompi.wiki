@@ -3,9 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Arm Patinyasakdikul
+* Edgar Gabriel
+* Howard
+* Joshua Ladd
+* Nathan Hjelm
+* Ralph
+* Ryan Grant
+* Sylvain Jeaugey
+* Todd Kordenbrock
 
 ---
 ## Agenda
@@ -36,7 +44,7 @@
 
 * non-member access to ompi-tests 
 
-* MTT community database (Broadcom)
+* MTT community database
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
