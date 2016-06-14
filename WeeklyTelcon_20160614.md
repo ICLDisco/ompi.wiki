@@ -82,10 +82,12 @@
 * Open MPI - 2.0 testing down to about 0.2% of error rate on Jeff's runs.
 * Group Proc Count errors
    * it'd be nice to group MTTs that are not common, sparce groups going into 2.1.
-* Some of known issues that Edgar has fixed 
+* Would be nice to have a Known_Failure file of some sort.
+* Also would be nice to "group" certain tests (like via a tag) such that when all of them fail, it's easier to know "That's all of the MPI_Group_create tests".
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* Almost complete failure on Cray last night on Master.
+* Still a lot of failures on master.  
+* Cray failures may be cluster issue, howard needs to look at.
 
 
 ### MTT Dev status:
