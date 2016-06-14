@@ -59,17 +59,27 @@
          * Only reason need protection here for HFI - PSM2 library.  Discovered a type-o in there at finalize it was resetting the signal handler for random point in memory.
          * Intel Pushing fixes back, aiming for latest Fedora 25 (small windows) to eventually get picked up by RHEL 7.3?
    
-* next developer’s meeting
 
-* begin planning for 3.0 branch
+* Next developer’s meeting - Will create a doodle for time.
+   * Cisco Chicago by Ohare
+   * IBM DFW
+   * Cisco San Jose
 
-* MTT development
+* Begin planning for 3.0 branch - There is a LOT of change in the master.  Several pages of changes for 2.1.
+   * Perhaps in August timeframe branch for 3.0 since master and 2.x has diverged alot?
+      * well, maybe don't need to 
+   * No known ABI break for 3.0, so we won't yet fork for 3.0.
+   * We need to figure out procedural issue to get code changes in, duel checkins to master and 2.x will be painful.
+      * Should look into possibly moving much of 2.x branch up to date with master???  That is a lot of risk!
+   
+* MTT development - A lot of development 
+   * Do we need an MTT telecon for awhile (biweekly?)  Ralph will do a doodle setup.
 
-* do we need an MTT telecon for awhile (biweekly?)
+* non-member access to ompi-tests - 
+   * Asking to get tests to do testing.  Seems great, but haven't yet given access to non-members.
+   * This case they are working on contributors agreement.
 
-* non-member access to ompi-tests 
 
-* MTT community database
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
