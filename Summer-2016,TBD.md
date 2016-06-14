@@ -1,0 +1,1 @@
+Doodle for the meeting : http://doodle.com/poll/xvutqr78gmzd4dmb
