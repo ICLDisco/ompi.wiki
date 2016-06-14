@@ -41,7 +41,7 @@
       * 
    * README is a bit behind of NEWS.
    * Jeff generated a nightly tarball NOW, and could start MTT tests today.
-
+   * Nathan asked to accept PR for SKIF to reduce priority. 
 
 
 ### NEW Agenda for this week:
