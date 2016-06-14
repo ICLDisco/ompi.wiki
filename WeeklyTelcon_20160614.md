@@ -11,6 +11,11 @@
 ## Agenda
 
 ### NEW Agenda for this week:
+* Timing of v1.10.3 vs v2.0.0 releases
+    * coordination of NEWS bullets
+
+* PSM/PSM2 signal hijacking: fix for v1.10.x and v2.0.0
+
 * next developer’s meeting
 
 * begin planning for 3.0 branch
