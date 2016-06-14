@@ -38,7 +38,7 @@
 * PSM/PSM2 signal hijacking: fix for v1.10.x and v2.0.0
    * Jeff filed PR - note to Mathias, Ralph, etc.  Make sure wording is good (mentioned vendor).
       * PR looks in env, for either PSM or PSM2 variable.  If env var is NOT set, it sets it to disabled.
-         * Default is don't do backtrace files unless user asks for it.
+         * Default is don't do PSM backtrace files unless user asks for it via env var.
       * in JNI onload they dlopen libmpi, so do it for this.
       * Open MPI has always had a backtrace handler in Open MPI, and never understood where the signalhandler was failing.
    * For debugging in PSM and PSM2 libraries, getenv (var) register sigtraps for various handlers.
