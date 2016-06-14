@@ -36,7 +36,7 @@
     * coordination of NEWS bullets
 
 * PSM/PSM2 signal hijacking: fix for v1.10.x and v2.0.0
-   * Jeff filed PR - note to Mathias, Ralph, etc.  Make sure wording is good (mentioned vendor).
+   * Jeff filed PR - fixs SEGV.  Make sure wording is good (mentioned vendor).
       * PR looks in env, for either PSM or PSM2 variable.  If env var is NOT set, it sets it to disabled.
          * Default is don't do PSM backtrace files unless user asks for it via env var.
       * in JNI onload they dlopen libmpi, so do it for this.
@@ -44,7 +44,7 @@
    * For debugging in PSM and PSM2 libraries, getenv (var) register sigtraps for various handlers.
       * In PSM2 they handled correctly to chain the signal handers, and put the old handlers back when they're done.
          * Only reason need protection here for HFI - PSM2 library.  Discovered a type-o in there at finalize it was resetting the signal handler for random point in memory.
-         * Pushing fixes back, aiming for latest Fedora 25 (small windows) to eventually get picked up by RHEL 7.3?
+         * Intel Pushing fixes back, aiming for latest Fedora 25 (small windows) to eventually get picked up by RHEL 7.3?
    
 * next developer’s meeting
 
