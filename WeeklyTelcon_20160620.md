@@ -21,7 +21,7 @@
 
 ### New Items
 * Contributor agreement for Broadcom received.
-
+* Idea for new (Linux) memory component: `mlockall(MCL_FUTURE)` (idea from "Alex A. Granovsky" and "Audet, Martin" on users list)
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
