@@ -54,7 +54,7 @@
 * Jeff+Nathan: Idea for new (Linux) memory component: `mlockall(MCL_FUTURE)` (idea from "Alex A. Granovsky" and "Audet, Martin" on users list)
    * On users mailling list - mlockall - any time I add memory to process, lock it.  Size of process will never shrink.
       * seems like a trivial thing to add to a new patcher component.
-* Please go fill out doodle for Summer Meeting:
+* Please go fill out doodle for Summer Meeting: (https://github.com/open-mpi/ompi/wiki/Summer-2016%2CTBD)
    * Right now looks like 2nd week of August.
 
 
