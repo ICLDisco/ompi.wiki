@@ -39,7 +39,7 @@
       * thread_test 1.1 - running overlap test.  Not great, but good at finding bugs.
 * PR1821 - additional performance improvements for MPI_Waitsome() Not regression.
    * George and Nathan need to look at.
-* If we get PR1821 and PR1246 
+* If we get PR1821 and PR1246 in today and Jenkins runs okay:
    * Roll RC4 tomorrow, and diagnose Mellanox issue.
    * if we could release next Tuesday, that would be fantastic!
 
@@ -57,10 +57,10 @@
       * Jenkins would go away.
    * Jeff and Howard has Google doc, will transition to Wiki
    * IU also is holder of legal docs.  All data is now electronic, so should be okay to archive in a community space.
-
-
-* Please go fill out doodle for Summer Meeting: (https://github.com/open-mpi/ompi/wiki/Summer-2016%2CTBD)
-   * Right now looks like 2nd week of August.
+   * Need to consider how to pay for services we were getting from IU for free.
+      * Member dues, or Face to face registration costs or something.
+* Summer Meeting: (https://github.com/open-mpi/ompi/wiki/Summer-2016%2CTBD)
+   * Decided to meet August 16-19 at IBM site in Dallas. 
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
