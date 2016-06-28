@@ -26,3 +26,7 @@ Logistics:
   * Only if there are no backwards compatibility issues (!)
   * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
   * Alternatively, we might want to fork and create a new 3.x branch.
+* Present information about Spectrum MPI, processes, etc.
+   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
+* MTT updates / future direction
+* New Cloud services update for website, database, etc.
