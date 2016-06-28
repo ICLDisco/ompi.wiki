@@ -1,0 +1,54 @@
+# Open MPI Weekly Telcon
+---
+* Dialup Info: (Do not post to public mailing list or public wiki)
+
+## Attendees
+
+
+---
+## Agenda
+### Review 1.10
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* 1.10.3 has been released  June 15th.
+* Would like to start transitioning folks to use 2.0.0  as soon as we release.
+
+
+### Review 2.0.x
+* Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
+* Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
+
+* Last week still waiting on:
+   * PR1237 on ompi-release - PR1794 and PR1795
+   * and Jenkin's failure on Mellanox cluster.
+      * thread_test 1.1 - running overlap test.  Not great, but good at finding bugs.
+   * Nysal brought up MACRO issue with new request work that is deciding usage of mutexs and atomics based on how it was build, not param passed into MPI_Init.
+      * OPAL_ENABLE_MULTITHREADS - for v2.x (only) OMPI_ENABLE_THREAD_MULTIPLE (specific to OMPI layer)
+      * Nysal will get everything in tonight.
+   * Roll RC4 tomorrow, and diagnose Mellanox issue.
+   * if we could release next Tuesday, that would be fantastic!
+
+
+### New Items
+* Please go fill out doodle for Summer Meeting: (https://github.com/open-mpi/ompi/wiki/Summer-2016%2CTBD)
+   * Right now looks like 2nd week of August.
+
+
+### Review Master MTT testing (https://mtt.open-mpi.org/)
+* 
+
+
+### MTT Dev status:
+*
+
+### Status Updates:
+*
+
+---
+### Status Update Rotation
+1. Cisco, ORNL, UTK, NVIDIA
+1. Mellanox, Sandia, Intel
+1. LANL, Houston, IBM
+
+---
+### Back to 2016 [[WeeklyTelcon-2016]]
