@@ -14,6 +14,7 @@ Logistics:
 # Attendees
 
 * Jeff Squyres, Cisco
+* Howard Pritchard, LANL
 * ...please fill in your name here if you're going to attend...
 
 # Topics
