@@ -2,7 +2,7 @@
 
 Logistics:
 
-* Start: 9am, Tue Aug 15, 2016
+* Start: 9am, Tue Aug 16, 2016
 * Finish: 1pm, Thu Aug 18, 2016
   * Doodle to pick the dates: http://doodle.com/poll/xvutqr78gmzd4dmb
 * Location: IBM facility, Dallas, TX
