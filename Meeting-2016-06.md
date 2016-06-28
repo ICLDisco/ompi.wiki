@@ -7,6 +7,7 @@ Logistics:
   * Doodle to pick the dates: http://doodle.com/poll/xvutqr78gmzd4dmb
 * Location: IBM facility, Dallas, TX
   * Doodle to pick the location: http://doodle.com/poll/kgaqumg5xmv38cvw
+* Attendance fee: there will likely be an attendance fee (similar to the MPI Forum).  Details TBD.
 
 [[Until IBM fills in more logistics details, you can see the wiki page for the prior meeting at the IBM Facility -- it'll likely be similar|Meeting-2016-02]]
 
