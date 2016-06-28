@@ -3,7 +3,7 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-
+* 
 
 ---
 ## Agenda
@@ -17,6 +17,10 @@
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
+* Master PR1817 - does this need to go to 2.0.0 or 2.0.1?
+   * Master PR that Pasha @ Mellanox says needs to go to v2.x
+   * need more info about reproducer of bug this fixes.  Maybe UCX / Add procs non-default issue?
+
 
 * Last week still waiting on:
    * PR1237 on ompi-release - PR1794 and PR1795
