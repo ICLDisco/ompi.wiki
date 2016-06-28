@@ -1,11 +1,14 @@
-# Jun 2016 Open MPI Developer's Meeting
+# June 2016 Open MPI Developer's Meeting
 
 Logistics:
 
-* Dates: 9am, Tue Aug 15 - 2pm Thu Aug 18, 2016
+* Start: 9am, Tue Aug 15, 2016
+* Finish: 1pm, Thu Aug 18, 2016
   * Doodle to pick the dates: http://doodle.com/poll/xvutqr78gmzd4dmb
 * Location: IBM facility, Dallas, TX
   * Doodle to pick the location: http://doodle.com/poll/kgaqumg5xmv38cvw
+
+[[Until IBM fills in more logistics details, you can see the wiki page for the prior meeting at the IBM Facility -- it'll likely be similar|Meeting-2016-02]]
 
 # Attendees
 
