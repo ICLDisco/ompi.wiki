@@ -1,4 +1,4 @@
-# June 2016 Open MPI Developer's Meeting
+# August 2016 Open MPI Developer's Meeting
 
 Logistics:
 
