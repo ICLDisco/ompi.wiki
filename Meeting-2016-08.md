@@ -18,6 +18,7 @@ Logistics:
 * Jeff Squyres, Cisco
 * Howard Pritchard, LANL
 * Geoffrey Paulsen, IBM
+* Stan Graves, IBM
 * ...please fill in your name here if you're going to attend...
 
 # Topics
