@@ -1,16 +1,16 @@
 # Summer 2016 Open MPI developer meeting
 
-Dates:
+Logistics:
 
-* Doodle to pick the dates: http://doodle.com/poll/xvutqr78gmzd4dmb
-
-Location:
-
-* Doodle to pick the location: http://doodle.com/poll/kgaqumg5xmv38cvw
+* Dates: 9am, Tue Aug 15 - 2pm Thu Aug 18, 2016
+  * Doodle to pick the dates: http://doodle.com/poll/xvutqr78gmzd4dmb
+* Location: IBM facility, Dallas, TX
+  * Doodle to pick the location: http://doodle.com/poll/kgaqumg5xmv38cvw
 
 # Attendees
 
-* ...
+* Jeff Squyres
+* ...please fill in your name here if you're going to attend...
 
 # Topics
 
