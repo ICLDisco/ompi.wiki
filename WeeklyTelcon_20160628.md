@@ -2,7 +2,8 @@
 ---
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
-## Attendees (from memory this week, may not be accurate)
+## Attendees
+* (from memory this week, may not be accurate)
 * Geoff Paulsen
 * Jeff Squyres
 * Howard
