@@ -13,7 +13,7 @@ Logistics:
 
 # Attendees
 
-* Jeff Squyres
+* Jeff Squyres, Cisco
 * ...please fill in your name here if you're going to attend...
 
 # Topics
