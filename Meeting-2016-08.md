@@ -19,6 +19,7 @@ Logistics:
 * Howard Pritchard, LANL
 * Geoffrey Paulsen, IBM
 * Stan Graves, IBM
+* Ralph Castain, Intel
 * ...please fill in your name here if you're going to attend...
 
 # Topics
@@ -34,3 +35,5 @@ Logistics:
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
+  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
+* PMIx roadmap discussions
