@@ -31,3 +31,6 @@ Logistics:
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 * MTT updates / future direction
 * New Cloud services update for website, database, etc.
+* How to help alleviate "drowning in CI data" syndrome?
+  * One example: https://github.com/open-mpi/ompi/pull/1801
+  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
