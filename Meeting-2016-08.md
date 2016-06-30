@@ -21,6 +21,7 @@ Logistics:
 * Stan Graves, IBM
 * Ralph Castain, Intel
 * George Bosilca, UTK (17 and 18)
+* Josh Hursey, IBM (tentative)
 * ...please fill in your name here if you're going to attend...
 
 # Topics
