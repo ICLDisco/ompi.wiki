@@ -24,6 +24,7 @@ Logistics:
 * Josh Hursey, IBM (tentative)
 * Edgar Gabriel, UHouston
 * Takahiro Kawashima, Fujitsu (tentative)
+* Shinji Sumimoto, Fujitsu
 * ...please fill in your name here if you're going to attend...
 
 # Topics
