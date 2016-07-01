@@ -69,7 +69,7 @@ crontab -e
   -> "GitHub Pull Request Builder"
      -> Define "Admin list" (add at least your bot account)
      -> "Advanced"
-        -> Trigger phrase: .*bot:retest.*
+        -> Trigger phrase (replace 'ibm' with your org): .*bot:(ibm:)?retest.*
         -> Skip build phrase: .*\[skip\W+ci\].*
         -> Crontab line: H/5 * * * *
         -> White list: open-mpi
