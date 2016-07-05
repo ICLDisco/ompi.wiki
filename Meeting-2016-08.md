@@ -15,17 +15,17 @@ Logistics:
 
 # Attendees
 
-* Jeff Squyres, Cisco
-* Howard Pritchard, LANL
-* Geoffrey Paulsen, IBM
-* Stan Graves, IBM
-* Ralph Castain, Intel
-* George Bosilca, UTK (17 and 18)
-* Josh Hursey, IBM (tentative)
-* Edgar Gabriel, UHouston
-* Takahiro Kawashima, Fujitsu (tentative)
-* Shinji Sumimoto, Fujitsu
-* ...please fill in your name here if you're going to attend...
+1. Jeff Squyres, Cisco
+1. Howard Pritchard, LANL
+1. Geoffrey Paulsen, IBM
+1. Stan Graves, IBM
+1. Ralph Castain, Intel
+1. George Bosilca, UTK (17 and 18)
+1. Josh Hursey, IBM (tentative)
+1. Edgar Gabriel, UHouston
+1. Takahiro Kawashima, Fujitsu (tentative)
+1. Shinji Sumimoto, Fujitsu
+1. ...please fill in your name here if you're going to attend...
 
 # Topics
 
