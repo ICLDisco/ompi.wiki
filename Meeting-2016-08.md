@@ -10,7 +10,7 @@ Logistics:
 * Attendance fee: there will likely be an attendance fee (similar to the MPI Forum).  Details TBD.
 
 [[Until IBM fills in more logistics details, you can see the wiki page for the prior meeting at the IBM Facility -- it'll likely be similar|Meeting-2016-02]]
-   * Yes, Geoff is filling out paperwork, etc now.
+   * Yes, Geoff/IBM is filling out paperwork, etc now.
       * The paperwork asked if we're charging a fee to hold the event.  I'm unsure of the ramifications, for now I said 'no', since we're not certain.
 
 # Attendees
