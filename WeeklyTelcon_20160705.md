@@ -57,7 +57,17 @@
 
 
 ### MTT Dev status:
-*
+* 
+
+### New Items:
+* Face to face coming up
+* Need to discuss ways to take payments.
+* WebSite transitions
+   * Website itself
+   * Nightly tarballs
+   * Archives of mailing lists entries.
+   * Have mbox archives of all of the lists also.  But as soon as we move stuff, where do NEW posts get archived?
+   * 
 
 ### Status Updates:
 *
