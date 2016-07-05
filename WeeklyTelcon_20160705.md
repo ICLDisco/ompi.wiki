@@ -67,16 +67,24 @@
    * Nightly tarballs
    * Archives of mailing lists entries.
    * Have mbox archives of all of the lists also.  But as soon as we move stuff, where do NEW posts get archived?
-   * 
+* Travis was hung over the weekend.  Not sure why.
+* ibm jenkins was off over the weekend, should be fixed now.
+
 
 ### Status Updates:
-*
+* Cisco
+   * Have Arm, got usNIC BTL thread multiple in master
+   * lots of minor bug fixing and 2.x items.
+   * been more focused on libfabric stuff.
+* NVIDIA
+   * Watching MTT
+   * when have 2 cpus and IB card on node, might want to use IB card to do transfers between GPUs.
 
 ---
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM
+1. Cisco, ORNL, UTK, NVIDIA
 
 ---
 ### Back to 2016 [[WeeklyTelcon-2016]]
