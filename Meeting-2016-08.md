@@ -34,10 +34,21 @@ Logistics:
   * Only if there are no backwards compatibility issues (!)
   * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
   * Alternatively, we might want to fork and create a new 3.x branch.
-* Present information about Spectrum MPI, processes, etc.
+* Present information about IBM Spectrum MPI, processes, etc.
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 * MTT updates / future direction
-* New Cloud services update for website, database, etc.
+* Migration to new cloud services update for website, database, etc.
+  * HostGator: web site, mailman lists, mailman archives
+    * 3 year donation by Ralph Castain.  ***THANK YOU RALPH!***
+  * GoDaddy:
+    * All 6 domains have been transferred (open[-]mpi.[org|com|net])
+    * DNS now hosted at GoDaddy (instead of IU)
+  * ompiteam gmail account:
+    * PDFs of 3rd party contribution agreements
+    * email destination for contribution agreements (v1.6 of the agreements) -- ***OK TO POST?***
+    * eventual site of Google Domains for all 6 domains (when their registrations run out at GoDaddy)
+  * Money: currently: registration fees collected and bills paid by Jeff Squyres (need a better solution!)
+  * Possible umbrella organization
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
