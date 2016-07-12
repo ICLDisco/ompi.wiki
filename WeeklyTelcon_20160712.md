@@ -98,11 +98,20 @@
             * Pipermail may be able to do this also, but don't know.
       * Hostgator would accept our old configurations, not sure if they'll take our mbox / pipermail for archives.
          * Ralph will dig into Hostgator.
-
-
+   * Token amount (about $50)
+      * Need a legal entity (individual or company) to open an account with.
+      * Mellanox already does this for MPI Forum, so might be easy for them to do for this too.
+      * weird to be under an individual.  Want an online storefront that will provide a receipt.
+      * First bill about $300 in September for github.
+      * Ralph has agreed to pay first 3 years of Hostgator (around $400/3 years, may go up a bit).
+      * Domain name re-registration coming up in March 2017.
+  
 
 ### Status Updates:
-
+1. Mellanox
+   * Artem sent out message rate email.
+1. Sandia
+1. Intel
 ---
 ### Status Update Rotation
 1. Mellanox, Sandia, Intel
