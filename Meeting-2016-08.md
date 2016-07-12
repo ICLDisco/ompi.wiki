@@ -54,3 +54,4 @@ Logistics:
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
 * PMIx roadmap discussions
+* Need some good multi-threaded performance tests (per Nathan and Artem discussion)
