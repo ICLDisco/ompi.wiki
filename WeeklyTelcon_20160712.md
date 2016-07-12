@@ -87,7 +87,16 @@
       * Searchable
    * Discussion - why move legal docs to google drive?  Fracturing information a bit.
       * familiar with google toolset, and possibly better sharing.  Also long term plan to possibly host domains at google.
-      * Could consolidate DNS and docs to godaddy also.
+      * Could consolidate DNS and docs to godaddy / hostgator also.
+      * can hostgater give us different passwords to different people?   It'd be nice to consolidate to one solution for everything (and single authentication for members).
+   * Updating Legal agreement to reflect to contributions@openmpi.org, and remove snail mail.
+   * Mailing lists have some nice integrations that we can't move forward?   Why are we doing this anyway.
+      * Jeff looked at a couple, and liked mailarchive.com - long lived, and 2 nice features:
+         * Will take old archives and recreate on their servers.
+         * Remove a bit of burden from our website.
+      * Hostgator would accept our old configurations, not sure if they'll take our mbox / pipermail for archives.
+         * Ralph will dig into Hostgator.
+
 
 
 ### Status Updates:
