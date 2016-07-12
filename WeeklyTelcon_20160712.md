@@ -85,7 +85,9 @@
       * Stable platform: been running since 1998
       * Free!
       * Searchable
-
+   * Discussion - why move legal docs to google drive?  Fracturing information a bit.
+      * familiar with google toolset, and possibly better sharing.  Also long term plan to possibly host domains at google.
+      * Could consolidate DNS and docs to godaddy also.
 
 
 ### Status Updates:
