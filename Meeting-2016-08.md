@@ -21,7 +21,7 @@ Logistics:
 1. Stan Graves, IBM
 1. Ralph Castain, Intel
 1. George Bosilca, UTK (17 and 18)
-1. Josh Hursey, IBM (tentative)
+1. Josh Hursey, IBM
 1. Edgar Gabriel, UHouston
 1. Takahiro Kawashima, Fujitsu (tentative)
 1. Shinji Sumimoto, Fujitsu
