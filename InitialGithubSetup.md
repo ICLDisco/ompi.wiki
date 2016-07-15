@@ -377,7 +377,7 @@ The above example shows simple cherry-picks that have no conflicts.  If your che
 
 Continuing with the example...
 
-```
+```sh
 #####################################################
 # Step 4: Push your topic branch to your Github fork
 #####################################################
