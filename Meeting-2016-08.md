@@ -23,7 +23,7 @@ Logistics:
 1. Edgar Gabriel, UHouston
 1. Takahiro Kawashima, Fujitsu (tentative)
 1. Shinji Sumimoto, Fujitsu
-1. Brian Barrett, Amazon
+1. Brian Barrett, Amazon Web Services
 1. ...please fill in your name here if you're going to attend...
 
 # Topics
