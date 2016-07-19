@@ -8,7 +8,7 @@
 ---
 ## Agenda
 ### Review 1.10
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
 * Still no news / Good news.
 
 ### Review 2.0.x
