@@ -85,7 +85,12 @@
       * Or could run 1 process per node, and run 16 threads, and do the same thing.
       * would expect this to be similar, but in reality, it is very different (16 threads is much worse).
       * So this is one of the questions to discuss?
- 
+   * Not talking about oversubscribing.
+   * Are each thread pair using seperate communicator or same?
+      * Can do both, no difference.
+   * Are you preposting the buffers?  If not, and everything is using different tags, then the receive list gets quite large (OB1).
+   * Each thread using different tag, but different messages using the same tag.
+   
    
 
 ### Status Updates:
