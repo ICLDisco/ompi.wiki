@@ -21,7 +21,7 @@ Logistics:
 1. George Bosilca, UTK (17 and 18)
 1. Josh Hursey, IBM
 1. Edgar Gabriel, UHouston
-1. Takahiro Kawashima, Fujitsu (tentative)
+1. Takahiro Kawashima, Fujitsu
 1. Shinji Sumimoto, Fujitsu
 1. Brian Barrett, Amazon Web Services
 1. ...please fill in your name here if you're going to attend...
@@ -54,3 +54,6 @@ Logistics:
 * PMIx roadmap discussions
 * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
   * Do we need to write them ourselves?
+* Fujitsu status
+  * PMIx
+  * MTT
