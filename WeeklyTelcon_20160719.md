@@ -9,7 +9,9 @@
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
-* Still no news / Good news.
+* A couple of things sitting against 1.10.4
+
+
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
@@ -18,7 +20,16 @@
 * [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker]]
    *
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.0]]
-   * Pathsacale version issue
+* We release last Tuesday.  Now taking in PRs.
+* A lot of 2.0.1 PRs that did not get reviewed yet, so please get reviews.
+* Howard and Jeff merging in low risk ones.
+* nvidia failures with OFED install (false failures)
+* cisco failures - still some failures here.  Have to do with sparse groups.  One of the PRs we haven't pulled in yet.
+* IBM seem to do with spawn an intercomm interconnect - Don't think regressions from latest PR pulls.
+* Cray - all associated with SPAWN, but CRAY PMI doesn't support it.
+* Applaunch with Master doesn't work
+* MPI_Info keys are weird.
+
    * SLURM direct launch wont work with Yalla (due to PMIx-Fence issue (it was changed to nonblocking)).
       * It's okay, since it will be fixed in 2.0.1 soon after.
 
