@@ -12,27 +12,15 @@
 * Still no news / Good news.
 
 ### Review 2.0.x
-* Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
-* Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
+* [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
+* [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
+   * v2.0.1 PRs are open.  Need to get PRs reviewed!
+* [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker]]
    *
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.0]]
    * Pathsacale version issue
    * SLURM direct launch wont work with Yalla (due to PMIx-Fence issue (it was changed to nonblocking)).
       * It's okay, since it will be fixed in 2.0.1 soon after.
-* Plan for 2.0.1?  If we ship 2.0.0 today.
-   * First delay a bit.
-   * Next cherry pick fixes into 2.0.1, and try to release about a month after 2.0.0.
-   * Concern that we're releasing a 2.0.0 release, and then turn around another month with a 2.0.1
-      * Some customers don't like this.
-      * Other customers are waiting for 2.0.0.
-   * Put a Known issues section for fixes coming into 2.0.1.
-      * Don't have a section for this in NEWS, because in the past we've held the release, and tried for perfection.
-      * will merge Howard's README for PCI, and if Paul provides better compiler versions, we'll merge that in too.
-   * Don't anticipate reving PMIx versions for 2.0.1
-   * Don't have a timeline for 2.1.0
-      * A couple of months.  Schedule decided by what we discuss in Dallas.
-* Merge ompi and ompi-release repos - now taking a 2ndary priority, because we need to transition other webstuff to new provider.
-
 
 
 
