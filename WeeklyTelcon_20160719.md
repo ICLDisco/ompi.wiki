@@ -90,8 +90,18 @@
       * Can do both, no difference.
    * Are you preposting the buffers?  If not, and everything is using different tags, then the receive list gets quite large (OB1).
    * Each thread using different tag, but different messages using the same tag.
-   
-   
+   * Unclear if Yalla has a way to distinguish based on Comms (just tags?) so possibly no gain in parallelism.
+      * Artem was thinking about this.
+  * Artem can include link to sources.
+     * Would like community to work with Artem on them.
+     * can do the fine binding (if you have 16 procs per node).
+        * Do allow you to bind a process to 4 cores.  Bind to core, map by core:ppe=4.
+        * Artem has benchmark do fine binding.
+     * Doing non-overlapping fine binding based on MPI_Exchanging.
+     * Can run 4 multi-threaded process.  OSU can only run 1 proc/node.
+  * Now can reproduce OSU results with 1 process per node.
+  * Can reproduce ARM's results with OSU, having each thread doing seperate Send/Recvs.
+  * Artem will send out link to his personal public github repo for for others to try, and provide PRs against, etc.
 
 ### Status Updates:
 1. Mellanox
