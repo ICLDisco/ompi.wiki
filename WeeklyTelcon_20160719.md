@@ -42,14 +42,10 @@
 * Cray - all associated with SPAWN, but CRAY PMI doesn't support it.
 * Applaunch with Master doesn't work
 * MPI_Info keys are weird. OMPI_NUM_APPS?  what is that?
-
-   * SLURM direct launch wont work with Yalla (due to PMIx-Fence issue (it was changed to nonblocking)).
-      * It's okay, since it will be fixed in 2.0.1 soon after.
-
-
+* Mellanox will host EventBright (vendor process fees).  Thank you Mellanox.
+  
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-
 
 
 ### MTT Dev status:
@@ -83,6 +79,14 @@
    * Howard pointed out yesterday.  Jeff did a bot-retest of old 2.0.1 PRs, because he thought they'd be done in serial.  But Mellanox config says it will run 10 in parallel
    * Artem - discuss benchmarks.
 
+### Artem new benchmarking.
+   * Test blocking versus non-blocking MPI_Send/Recv - 
+      * could run 16 processes per node, and pair processes on two nodes to send back and forth.
+      * Or could run 1 process per node, and run 16 threads, and do the same thing.
+      * would expect this to be similar, but in reality, it is very different (16 threads is much worse).
+      * So this is one of the questions to discuss?
+ 
+   
 
 ### Status Updates:
 1. Mellanox
