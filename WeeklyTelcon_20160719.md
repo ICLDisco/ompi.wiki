@@ -44,6 +44,9 @@
 * 
 
 ### New Items:
+* Gentle reminder that lots of 2.0.1 PRs haven't been reviewed yet.
+
+
 * Migration ongoing, nothing's moved yet, just testing:
    * 6 domains (open[-]mpi.[org|com|net]) and their DNS servers transferred to new account on GoDaddy
    * ompiteam@gmail.com account created
