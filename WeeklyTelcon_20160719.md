@@ -3,7 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Artem Polyakov
+* Brian
+* Edgar Gabriel
+* Howard
+* Josh Hursey
+* Nathan Hjelm
+* Ralph
+* Ryan Grant
+* Todd Kordenbrock
 
 ---
 ## Agenda
@@ -25,10 +35,13 @@
 * Howard and Jeff merging in low risk ones.
 * nvidia failures with OFED install (false failures)
 * cisco failures - still some failures here.  Have to do with sparse groups.  One of the PRs we haven't pulled in yet.
-* IBM seem to do with spawn an intercomm interconnect - Don't think regressions from latest PR pulls.
+* IBM seem to do with spawn an intercomm interconnect
+   * Might call Connect / Accept - when we create key, we use PMIx to communicate between leaders.
+   * PMIX needs to support Exchange.
+   * Aborts but Hangs. - PMIx error code is coming up.
 * Cray - all associated with SPAWN, but CRAY PMI doesn't support it.
 * Applaunch with Master doesn't work
-* MPI_Info keys are weird.
+* MPI_Info keys are weird. OMPI_NUM_APPS?  what is that?
 
    * SLURM direct launch wont work with Yalla (due to PMIx-Fence issue (it was changed to nonblocking)).
       * It's okay, since it will be fixed in 2.0.1 soon after.
@@ -45,59 +58,31 @@
 ### New Items:
 * Gentle reminder that lots of 2.0.1 PRs haven't been reviewed yet.
 
+* Merging github master and ompi_release is taking a backseat to migraion.
 
 * Migration ongoing, nothing's moved yet, just testing:
-   * 6 domains (open[-]mpi.[org|com|net]) and their DNS servers transferred to new account on GoDaddy
-   * ompiteam@gmail.com account created
-      * all contribution paper work stored in Google Drive
-      * want to release new version of contribution agreements (v1.6) with that email address for submissions
-   * github web hooks
-      * ompi-release-bot: not yet migrated
-      * gitdub (commit emails): not yet migrated
-   * HostGator plan purchased (thank you for the donation, Ralph!)
-   * legacy @open-mpi.org email addresses
-      * setup at HostGator
-   * Main web site is 3 parts:
-      * ompi-www repo: done (had to fix some PHP)
-      * nightly tarballs: done (now being generated on Ralph's home server and scp'ed)
-      * mailing list archives: ...see proposal below...
-   * Mailing list
-      * Hostgator support mailman (yay!); they can supposedly import our existing config
-   * Trac (historical/read-only)
-      * Still planning the migration
-   * MTT:
-      * Still planning the migration
-   * Mailing list archives proposal:
-      * Important to keep the old web archives around for all the commit messages and bug/issues that point to them
-      * Also, huge amount of google-able answers to user questions
-      * ...but why are we hosting our own mail archives?
-   * Proposal: freeze the old pages and do all new archiving on mail-archive.com
-      * Trivial to setup (subscribe them to our lists)
-      * They can take old mbox archives to seed all the old messages
-      * Stable platform: been running since 1998
-      * Free!
-      * Searchable
-   * Discussion - why move legal docs to google drive?  Fracturing information a bit.
-      * familiar with google toolset, and possibly better sharing.  Also long term plan to possibly host domains at google.
-      * Could consolidate DNS and docs to godaddy / hostgator also.
-      * can hostgater give us different passwords to different people?   It'd be nice to consolidate to one solution for everything (and single authentication for members).
-   * Updating Legal agreement to reflect to contributions@openmpi.org, and remove snail mail.
-   * Mailing lists have some nice integrations that we can't move forward?   Why are we doing this anyway.
-      * Jeff looked at a couple, and liked mailarchive.com - long lived, and 3 nice features:
-         * Will take old archives and recreate on their servers.
-         * Remove a bit of burden from our website.
-         * A way to configure GNU mailmain to precompute URL of where mail will be before it sends out.
-            * Pipermail may be able to do this also, but don't know.
-      * Hostgator would accept our old configurations, not sure if they'll take our mbox / pipermail for archives.
-         * Ralph will dig into Hostgator.
-   * Token amount (about $50)
-      * Need a legal entity (individual or company) to open an account with.
-      * Mellanox already does this for MPI Forum, so might be easy for them to do for this too.
-      * weird to be under an individual.  Want an online storefront that will provide a receipt.
-      * First bill about $300 in September for github.
-      * Ralph has agreed to pay first 3 years of Hostgator (around $400/3 years, may go up a bit).
-      * Domain name re-registration coming up in March 2017.
-  
+   * Mailman lists - sanity check of list of lists that we are migrating, and not-migrating.
+      * if Community is good with list of lists, then give everyone a heads up that it's moving.
+      * new aliases will be <list>@lists.openmpi-org.
+   * Transfer MTT to Ralph's machine to address PostGRES issue, before transitioning.
+      * MTT code is somewhat POSTGRES specific.  But Hostgator support MYSQL, but not POSTGRES.
+      * So need to modify code from POSTGRES to MYSQL.
+      * So Intel is temporarily migrating MTT Sever until we can migrate to MYSQL.
+      * meeting with MTT to guestimate the time... few months of realistic effort.
+      * Mostly API issue, though some POSTGRES specific tables.  That will need to change.  Database structure won't have to change.
+   * moving main website.  Mostly a solved issue.  Want to do mailing list stuff first.
+   * PDFs for 3rd party agreements.  Ralph talked to Hostgator, they have a file sharing that increases price dramatically.
+      * If only one or two people have access, and have permission on HostGator, perhaps this is acceptable.
+
+### New discussion.
+   * Mellanox Jenkin's - Some jenkin's testing that was failling in MPI_Init, not sure if new MELLANOX Seed.
+      * Will look into.  Server was rebooted, they are doing some maintenance.  Perhaps this is causing issues.
+      * Jeff tagged Artem in PR in last few hours.
+   * Possible to put a :bot-mellanox-retest: on Mellanox Jenkins
+      * Artem will try.
+   * Howard pointed out yesterday.  Jeff did a bot-retest of old 2.0.1 PRs, because he thought they'd be done in serial.  But Mellanox config says it will run 10 in parallel
+   * Artem - discuss benchmarks.
+
 
 ### Status Updates:
 1. Mellanox
