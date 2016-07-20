@@ -13,6 +13,8 @@ Logistics:
 
 # Attendees
 
+Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:
+
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
 1. Geoffrey Paulsen, IBM
