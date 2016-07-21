@@ -38,17 +38,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 * MTT updates / future direction
 * Migration to new cloud services update for website, database, etc.
-  * HostGator: web site, mailman lists, mailman archives
-    * 3 year donation by Ralph Castain.  ***THANK YOU RALPH!***
-  * GoDaddy:
-    * All 6 domains have been transferred (open[-]mpi.[org|com|net])
-    * DNS now hosted at GoDaddy (instead of IU)
-  * ompiteam gmail account:
-    * PDFs of 3rd party contribution agreements
-    * email destination for contribution agreements (v1.6 of the agreements) -- ***OK TO POST?***
-    * eventual site of Google Domains for all 6 domains (when their registrations run out at GoDaddy)
-  * Money: currently: registration fees collected and bills paid by Jeff Squyres (need a better solution!)
-  * Possible umbrella organization
+  * Possible umbrella non-profit organization
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
@@ -62,3 +52,4 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * MCA support as a separate package?
   * Now that we have multiple projects (PMIx, Warewulf) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
   * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
+* Plans for folding `ompi-release` Github repo back into `ompi` Github repo
