@@ -94,6 +94,8 @@ bot:retest
 Some organizations also have a site-specific request to re-trigger just their Jenkins setup. These are in addition to the `bot:retest` global trigger above. Below is a list of those additional re-trigger options:
 
  * IBM: `bot:ibm:retest`
+ * LANL: `bot:lanl:retest`
+ * Mellanox: `bot:mellanox:retest`
 
 ## TODO
 
