@@ -1,6 +1,6 @@
 Hello,
 
-Per the discussion on weekly meeting today (26 Aug), we decided to test several aspect of request refactoring. Before we hop on and run the test, it is better for us to agree upon which test we should be using and here is my proposal.
+Per the discussion on weekly meeting today (26 Jul), we decided to test several aspect of request refactoring. Before we hop on and run the test, it is better for us to agree upon which test we should be using and here is my proposal.
 
 ##1. Single threaded case
 ####Benchmark : OSU message rate (osu_mbw_mr)
