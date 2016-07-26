@@ -5,7 +5,7 @@ Below is a proposal for running various tests / collecting data to evaluate the 
 ## 1. Single threaded performance
 ### Benchmark: OSU benchmarks v5.3, message rate test (osu_mbw_mr)
 
-Run the `osu_mbw_mr` benchmark to measure the effect on single threaded performance from before all the threaded improvements / request refactor `(*)`.
+Run the `osu_mbw_mr` benchmark (using the `vader` BTL) to measure the effect on single threaded performance from before all the threaded improvements / request refactor `(*)`.
 
 `(*)` **NOTE:** Per https://github.com/open-mpi/ompi/issues/1902, we expect there to be *some* performance degradation.  Once this issue is fixed, there should be no performance degradation.  If there is, we should investigate/fix.
 
