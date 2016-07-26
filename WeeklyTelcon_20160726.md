@@ -44,16 +44,24 @@
 
 ### Open MPI Developer's Meeting
 * [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
+* If you are coming then make sure to register for the event, and put name on wiki
+* Keep accumulating items on the wiki
 
 ### New Items:
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
     - See [PR 1262](https://github.com/open-mpi/ompi-release/pull/1262)
 * Assessment of the refactoring request handling
-  - Atem provided summary of results
+  - Artem provided summary of results
   - 1.10 vs. master
+  - We need to run the benchmark more broadly, and some deeper analysis on the results.
+  - Action items
+    1. Arm to provide a 2.0 version of the benchmark for the community
+    1. Artem to setup a wiki page with details on how to run, as a place to coordinate results
+    1. Folks please run the benchmarks
+    1. **Make sure this item stays on the agenda until resolved**
 
-### Status Updates:
+### Status Updates: (_skipped this week_)
 1. LANL
 1. Houston
 1. IBM
