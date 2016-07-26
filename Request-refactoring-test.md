@@ -14,8 +14,8 @@ GOAL : Single thread performance impact should be none/minimal.
 - Master head
 
 ##2. Multithreaded case
-####Benchmark : Pingpong
-This test should spawn an even number of processes that do pingpong to each other.
+####Benchmark : Message Rate
+This test should spawn an even number of processes that does pingpong between its pair and measure message rate/bw. (Maybe modified osu_mbw_mr)
 
 - a. 16 processes/1 process per core : THREAD_SINGLE
 - b. 16 processes/1 process per core : THREAD_MULTIPLE
@@ -44,8 +44,9 @@ GOAL : The FLOPS should increase significantly with the new request.
 - Master head
 - 2.0.0
 
-Feel free to comment, suggest or discuss. Once every one agree on the test, we can move forward. I should be able to carry the test on UTK machine.
+Feel free to comment, suggest or discuss. Once every one agree on the test, we can move forward. I should be able to carry the test on UTK machine and some of you might want to run the test on your hardware as well.
 
+Regards,
 Arm
 
 
