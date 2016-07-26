@@ -1,4 +1,4 @@
-Per the discussion on the 2016-07-26 webex, we decided to test several aspect of request refactoring.
+Per the discussion on the 2016-07-26 webex, we decided to test several aspects of request refactoring.
 
 Below is a proposal for running various tests / collecting data to evaluate the performance of OMPI with and without threading, and to evaluate the performance after the request code refactoring.  The idea is that several organizations would run these tests and collect the data specified.
 
