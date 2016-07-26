@@ -52,7 +52,7 @@ If the performance difference between the 2nd and 3rd tests and the baseline is 
 The goals of the request refactoring were to:
 
 1. Decrease lock contention when multiple threads are blocking in `MPI_WAIT*`
-1. Better allow non-MPI threads to progress when multiple threads are blocking in `MPI_WAIT*`
+1. Decrease CPU cycle / scheduling contention between threads that are blocking in `MPI_WAIT*` and threads that are *not* blocking in `MPI_WAIT*`
 
 ### Benchmark : 2 threads/process. 
 - Thread A, doing matrix multiplication and measuring flops. 
@@ -65,4 +65,3 @@ GOAL : The FLOPS should increase significantly with the new request.
 - Master, commit before request refactoring.
 - Master head
 - 2.0.0
-
