@@ -1,6 +1,6 @@
-Hello,
+Per the discussion on the 2016-07-26 webex, we decided to test several aspect of request refactoring.
 
-Per the discussion on weekly meeting today (26 Jul), we decided to test several aspect of request refactoring. Before we hop on and run the test, it is better for us to agree upon which test we should be using and here is my proposal.
+Below is a proposal for running various tests / collecting data to evaluate the performance of OMPI with and without threading, and to evaluate the performance after the request code refactoring.
 
 ##1. Single threaded case
 ####Benchmark : OSU message rate (osu_mbw_mr)
