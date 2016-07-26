@@ -18,7 +18,7 @@
 * [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
 * [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.0]]
-
+* Discuss the 2.0.1 and 2.1.0 roadmap (e.g., features, dates)
   
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
@@ -27,7 +27,8 @@
 * 
 
 ### New Items:
-* 
+* Updates to the `ibm-mpi` test suite
+  - v.10 has a bunch of new errors/hangs (See PR 1261)
 
 ### Status Updates:
 1. LANL
