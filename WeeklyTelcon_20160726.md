@@ -3,32 +3,55 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
+* Josh Hursey
+* Jeff Squyres
+* Arm Patinyasakdikul
+* Artem Polyakov
+* Howard Pritchard
+* Joshua Ladd
+* Nathan Hjelm
+* Nysal
+* Ralph Castain
+* Ryan Grant
+* Todd Kordenbrock
 
 ---
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
-* 
-
-
+* 1.10.4
+  - No intention of releasing
+  - A few PRs to pull in.
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
 * [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
-* [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker]]
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.0]]
+* [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
 * Discuss the 2.0.1 and 2.1.0 roadmap (e.g., features, dates)
-  
+  - 2.0.1 : Mid-August target
+  - 2.1.0 : No date at the moment.
+    - Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
+    - What do people want to see for 2.1.0?
+    - Finalize the list in Dallas meeting
+    - Hopefully target Sept./Oct. release
+
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
 
 ### MTT Dev status:
 * 
 
+### Open MPI Developer's Meeting
+* [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
+
 ### New Items:
 * Updates to the `ibm-mpi` test suite
-  - v1.10 has a bunch of new errors/hangs (See https://github.com/open-mpi/ompi-release/pull/1262)
+  - v.10 has a bunch of new errors/hangs
+    - See [PR 1262](https://github.com/open-mpi/ompi-release/pull/1262)
+* Assessment of the refactoring request handling
+  - Atem provided summary of results
+  - 1.10 vs. master
 
 ### Status Updates:
 1. LANL
