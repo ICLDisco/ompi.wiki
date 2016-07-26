@@ -57,3 +57,6 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
 * Plans for folding `ompi-release` Github repo back into `ompi` Github repo
   * https://github.com/open-mpi/ompi/issues/1512
+* (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
+  * @nysal said he would look at this.
+  * See https://github.com/open-mpi/ompi/issues/1902.
