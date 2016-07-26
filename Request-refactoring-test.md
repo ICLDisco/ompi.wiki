@@ -2,6 +2,14 @@ Per the discussion on the 2016-07-26 webex, we decided to test several aspects o
 
 Below is a proposal for running various tests / collecting data to evaluate the performance of OMPI with and without threading, and to evaluate the performance after the request code refactoring.  The idea is that several organizations would run these tests and collect the data specified.
 
+We suggest that everyone run these tests with the `vader` BTL:
+
+1. Shared memory is the lowest latency, and should easily show any performance differences / problems
+1. We can all run with `vader` on all of our different platforms
+1. There is a big difference between various BTLs and MTLs in v1.10, v2.0.x, and v2.1.x -- making it difficult to get apples-to-apples comparisons.
+
+Other networks can be run, but `vader` can be the baseline.
+
 ## 1. Single threaded performance
 ### Benchmark: OSU benchmarks v5.3, message rate test (osu_mbw_mr)
 
