@@ -28,7 +28,7 @@
 
 ### New Items:
 * Updates to the `ibm-mpi` test suite
-  - v.10 has a bunch of new errors/hangs (See PR 1261)
+  - v1.10 has a bunch of new errors/hangs (See https://github.com/open-mpi/ompi-release/pull/1262)
 
 ### Status Updates:
 1. LANL
