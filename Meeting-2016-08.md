@@ -26,7 +26,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. Takahiro Kawashima, Fujitsu
 1. Shinji Sumimoto, Fujitsu
 1. Brian Barrett, Amazon Web Services
-1. Nathan Hjelmn, LANL
+1. Nathan Hjelm, LANL
 1. ...please fill in your name here if you're going to attend...
 
 # Topics
