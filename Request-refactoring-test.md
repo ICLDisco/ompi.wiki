@@ -61,15 +61,19 @@ The goals of the request refactoring were to:
 1. Decrease lock contention when multiple threads are blocking in `MPI_WAIT*`
 2. Decrease CPU cycle / scheduling contention between threads that are blocking in `MPI_WAIT*` and threads that are *not* blocking in `MPI_WAIT*`
 
-The traditional way of writing THREAD_MULTIPLE program by binding 1 thread/core will not show the performance improvement from the new request. Here is the example.
+Traditional MPI applications are written/executed as one MPI process (and thread) per CPU core.  The request refactoring will not show any improvement to such applications.  The request refactoring intended to reduce lock contention between threads, specifically targeted at enabling new forms of `MPI_THREAD_MULTIPLE`-enabled programming models and applications.
 
-We have 16 threads, bind 1 thread per core and every core reached MPI_Wait*. Every core will be actively trying to get the lock. The winner will take the lock, run 1 opal_progress and release the lock and so on. In this case, every single core is wasting their CPU time trying to take the lock and there will be 1 lock/unlock per opal_progress() called.
+With the old request code, if there are N threads blocking in an `MPI_WAIT*` in a single MPI process, each thread will be vying for the lock to enter the progression loop for a single iteration.  Upon exit from the progress loop, if a thread still has requests to wait for, it will repeat the process again: vie for the lock, enter for a single progression iteration, ...etc.  Meaning: there are N threads all actively contending for a lock, and each of the N threads are continually entering/exiting the progress loop.  There is much overhead in this approach.
 
-With the new request, The winner will take care of opal_progress() until his request is fulfilled. The rest will be passively waited in pthread_cond_wait() and won't be consuming much CPU time. That grants the CPU time to do something else.
+With the new request code, the thread that succeeds in entering the progress loop will *stay* in the progress loop until all of its requests have completed (vs. just performing a single progression iteration).  All other threads will remain blocked/asleep.  Additionally, the thread in the progress loop will selectively wake individual threads as their requests complete (vs. waking *all* blocking threads to check and see if their requests have completed).  Once the thread in the progress loop completes all of its own requests, it will wake a single thread to take its place inside the progress loop and then exit.
 
-Request refactoring will allow user to use their CPU time more efficiently, i.e, user computation thread while waiting for MPI communication to be completed.
+Why is this useful?
 
-Normal benchmark will not show any improvement because there is nothing to exploit the extra CPU time we get back from the new request. So we have to add something to address that.
+The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to N cores, and M threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside progress.  This means *that there are still (N-1) cores available for other threads:* threads that could be computing, or threads that could be performing non-blocking operations in MPI.
+
+Meaning: this enables the "Got a long MPI operation to perform? Spawn a thread and let it block while performing that MPI operation (and then let the thread die)" programming model.
+
+Existing benchmarks will therefore tend to not show any improvement because they do not have code that will execute during `MPI_WAIT`.  We need to create a new benchmark to show the programming model and performance benefits from this approach.
 
 ### Benchmark : 2 Processes on 2 different Numa nodes, 1 server. 
 Each process spawns 2 * (numcore/numa) threads (bind 2 threads/core)
