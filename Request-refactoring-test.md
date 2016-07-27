@@ -86,6 +86,7 @@ We need to write a new benchmark that does the following:
   * Test 1: measure the bandwidth by continually `MPI_WAITALL`ing on a large number of sends/receives of large messages.
   * Test 2: measure the message rate by continually `MPI_WAITALL`ing on a large number of sends/receives of small messages.
 * Have the other half of the threads perform CPU-based computations (e.g., DGEMM)
+* We might need/want to experiment with binding the various threads in different ways within the NUMA core...?  TBD.
 
 The performance of both types of metrics (MPI performance and non-MPI performance) should be greatly improved after the request refactoring.
 
