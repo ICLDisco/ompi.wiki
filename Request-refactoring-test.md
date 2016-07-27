@@ -10,6 +10,11 @@ We suggest that everyone run these tests with the `vader` BTL:
 
 Other networks can be run, but `vader` can be the baseline.
 
+The goal of this testing is twofold:
+
+1. Tests 1 and 2 verify that all the threading work / request revamp has not harmed performance (and if it has, these tests will help us identify performance issues and fix them).
+1. Test 3 shows that the request revamp work enables a new mode of writing MPI applications (based on good `MPI_THREAD_MULTIPLE` support).
+
 ## 1. Single threaded performance
 ### Benchmark: OSU benchmarks v5.3, message rate test (osu_mbw_mr)
 
