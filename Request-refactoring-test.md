@@ -83,7 +83,7 @@ We need to write a new benchmark that does the following:
 * Each process is bound to a NUMA domain
 * Each process creates 2*(num_cores in the NUMA domain) threads (i.e., twice the number of cores that are in the NUMA domain)
 * Half the threads continually perform blocking MPI operations, in two ways (i.e., run these as two separate tests -- not both at the same time):
-  * Test 1: measure the bandwidth by continually perform blocking sends/receives of large messages.
+  * Test 1: measure the bandwidth by continually `MPI_WAITALL`ing on a large number of sends/receives of large messages.
   * Test 2: measure the message rate by continually performing blocking sends/receives of small messages.
 * The other half of the threads perform CPU-based computations (e.g., DGEMM)
 
