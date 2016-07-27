@@ -82,10 +82,10 @@ We need to write a new benchmark that does the following:
 * Launches 2 MPI processes on a single server (using the `vader` BTL between the two)
 * Each process is bound to a NUMA domain
 * Each process creates 2*(num_cores in the NUMA domain) threads (i.e., twice the number of cores that are in the NUMA domain)
-* Half the threads continually waiting on non-blocking MPI operations, in two ways (i.e., run these as two separate tests -- not both at the same time):
+* Have half the threads continually waiting on non-blocking MPI operations, in two ways (i.e., run these as two separate tests -- not both at the same time):
   * Test 1: measure the bandwidth by continually `MPI_WAITALL`ing on a large number of sends/receives of large messages.
   * Test 2: measure the message rate by continually `MPI_WAITALL`ing on a large number of sends/receives of small messages.
-* The other half of the threads perform CPU-based computations (e.g., DGEMM)
+* Have the other half of the threads perform CPU-based computations (e.g., DGEMM)
 
 The performance of both types of metrics (MPI performance and non-MPI performance) should be greatly improved after the request refactoring.
 
