@@ -1,54 +1,62 @@
 Per the discussion on the 2016-07-26 webex, we decided to test several aspects of request refactoring.
 
-Below is a proposal for running various tests / collecting data to evaluate the performance of OMPI with and without threading, and to evaluate the performance after the request code refactoring.  The idea is that several organizations would run these tests and collect the data specified.
-
-We suggest that everyone run these tests with the `vader` BTL:
-
-1. Shared memory is the lowest latency, and should easily show any performance differences / problems
-1. We can all run with `vader` on all of our different platforms
-1. There is a big difference between various BTLs and MTLs in v1.10, v2.0.x, and v2.1.x -- making it difficult to get apples-to-apples comparisons.
-
-Other networks can be run, but `vader` can be the baseline.
+Below is a proposal for running various tests / collecting data to evaluate the performance of OMPI with and without threading, and to evaluate the performance after the request code refactoring.  Once we all agree on the plan, the idea is that several organizations would run these tests and collect the data specified.   It would be great if running these tests could be scripted up to make it easy to gather all this data on a variety of platforms at different organizations.
 
 ## Testing goals
 
-The goal of this testing is twofold:
+1. Verify that all the threading work / request revamp has not harmed baseline / single-threaded performance.  If it has, fix it.
+   * Tests 1 and 2 (below) support this goal.
+1. Verify for what cases that the request revamp improves performance.
+   * Test 3 (below) supports this goal.
 
-1. Tests 1 and 2 verify that all the threading work / request revamp has not harmed performance (and if it has, these tests will help us identify performance issues and fix them).
-1. Test 3 shows that the request revamp work enables a new mode of writing MPI applications (based on good `MPI_THREAD_MULTIPLE` support).
+## Testing methodology
+
+All the tests below should be run with the `vader` BTL.  Rationale:
+
+1. Shared memory is the lowest latency transport, and should easily show any performance differences / problems
+1. `vader` can be run on any platform
+1. There are large differences between the other BTLs and MTLs in v1.10, v2.0.x, and v2.1.x, making it difficult performance comparisons that solely highlight threading improvements and/or the request refactor
+
+The tests can be run on other networks of course, but `vader` results can be the baseline.
 
 ## 1. Single threaded performance
+
+The intent of this test is to compare single-threaded performance over several Open MPI versions to ensure that performance has not degraded since v1.10.x.
+
 ### Benchmark: OSU benchmarks v5.3, message rate test (osu_mbw_mr)
 
-Run the `osu_mbw_mr` benchmark (using the `vader` BTL) to measure the effect on single threaded performance from before all the threaded improvements / request refactor `(*)`.
-
-`(*)` **NOTE:** Per https://github.com/open-mpi/ompi/issues/1902, we expect there to be *some* performance degradation.  Once this issue is fixed, there should be no performance degradation.  If there is, we should investigate/fix.
+Run the `osu_mbw_mr` benchmark within a single NUMA domain on a single server (using the `vader` BTL).
 
 ### Open MPI versions to be tested
+
 - 1.10.3
 - 2.0.0
 - Master, commit before request refactoring (need to find a suitable git hash here, so that we all test the same thing)
   - **Make sure to disable debugging!** (this is likely from before we switched master to always build optimized)
 - Master head (need to agree on a specific git hash to test, so that we all test the same thing)
 
+**NOTE:**  Per https://github.com/open-mpi/ompi/issues/1902, we currently expect there to be some performance degradation.  This will be fixed.
+
 ## 2. Multithreaded performance
+
+The intent of this test is to compare single-threaded performance with `MPI_THREAD_MULTIPLE` performance over several Open MPI versions in order to evaluate the cost of locking/atomics/etc. in the `MPI_THREAD_MULTIPLE` code paths.
+
 ### Benchmark: OSU benchmarks v5.3, message rate test (osu_mbw_mr)
 
-This test should spawn an even number of processes on a single server (using the `vader` BTL).  Each thread should do a ping-pong with another thread in the same NUMA domain.
+Spawn an even number of threads on a single server (using the `vader` BTL).  Each thread runs the message rate benchmark with another thread in the same NUMA domain.
 
-1. 16 processes/1 process per core, each process uses `MPI_THREAD_SINGLE`
-   * Use the stock `osu_mbw_mr` benchmark
+1. N processes/1 process per core, each process uses `MPI_THREAD_SINGLE`
+   * Use the stock `osu_mbw_mr` benchmark.
    * This is the baseline performance measurement.
-1. 16 processes/1 process per core, each process uses `MPI_THREAD_MULTIPLE`
-   * Use the stock `osu_mbw_mr` benchmark, but set `OMPI_MPI_THREAD_LEVEL` to 3, thereby setting `MPI_THREAD_MULTIPLE`
-   * The intent of this test is to measure the performance delta between this test and the baseline.  We expect the performance delta to be nonzero (because we are now using locking/atomics -- especially once https://github.com/open-mpi/ompi/issues/1902 is fixed).
-1. 1 process/16 threads/1 thread per core (obviously using `MPI_THREAD_MULTIPLE`).
-   * Use Arm's test for this (which essentially runs `osu_mbw_mr` in each thread).
-   * The intent of this test is to measure the performance delta between this test and the baseline.  We expect the performance delta to be nonzero (because we are now using locking/atomics -- especially once https://github.com/open-mpi/ompi/issues/1902 is fixed).
-
-If the performance difference between the 2nd and 3rd tests and the baseline is large, we will need to investigate why.
+1. N processes/1 process per core, each process uses `MPI_THREAD_MULTIPLE`
+   * Use the stock `osu_mbw_mr` benchmark, but set the environment variable `OMPI_MPI_THREAD_LEVEL` to 3, thereby setting `MPI_THREAD_MULTIPLE`
+   * The intent of this test is to measure the performance delta between this test and the baseline.  We expect the performance delta to be nonzero (because of https://github.com/open-mpi/ompi/issues/1902).
+1. 1 process/N threads/1 thread per core (obviously using `MPI_THREAD_MULTIPLE`).
+   * Use Arm's test (which essentially creates N threads and runs `osu_mbw_mr` in each).
+   * The intent of this test is to measure the performance delta between this test and the baseline.  We expect the performance delta to be nonzero (because of https://github.com/open-mpi/ompi/issues/1902).
 
 ### Open MPI versions to be tested
+
 - 2.0.0
 - Master, commit before request refactoring (need to find a suitable git hash here, so that we all test the same thing)
   - **Make sure to disable debugging!** (this is likely from before we switched master to always build optimized)
@@ -61,21 +69,21 @@ The goals of the request refactoring were to:
 1. Decrease lock contention when multiple threads are blocking in `MPI_WAIT*`
 2. Decrease CPU cycle / scheduling contention between threads that are blocking in `MPI_WAIT*` and threads that are *not* blocking in `MPI_WAIT*`
 
-Traditional MPI applications are written/executed as one MPI process (and thread) per CPU core.  The request refactoring intended to reduce lock contention between threads, specifically targeted at enabling new forms of `MPI_THREAD_MULTIPLE`-enabled programming models and applications.  It is unlikely that the request refactoring will show much improvement in "traditional" MPI applications (i.e., one process/thread per CPU core).
+Traditional MPI applications are written/executed as one MPI process (and thread) per CPU core.  The request refactoring intended to reduce lock contention between threads, specifically targeted at enabling new forms of `MPI_THREAD_MULTIPLE`-enabled programming models and applications.  It is therefore unlikely that the request refactoring will show much improvement in "traditional" MPI applications (i.e., one process/thread per CPU core).
 
-With the old request code, if there are N threads blocking in `MPI_WAIT*` in a single MPI process (that is bound to N cores), each thread will be vying for the lock to enter the progression loop for a single iteration.  Upon exit from the progress loop, if a thread still has requests to wait for, it will repeat the process again: vie for the lock, enter for a single progression iteration, ...etc.  Meaning: there are N threads all actively contending for a lock, and each of the N threads are continually entering/exiting the progress loop.  There is much overhead in this approach.
+With the old request code, if there are N threads blocking in `MPI_WAIT*` in a single MPI process (even if the process is bound to N cores), each thread will be vying for the lock to enter the progression loop for a single iteration.  Upon exit from the progress loop, if a thread still has requests to wait for, it will repeat the process again: vie for the lock, enter for a single progression iteration, ...etc.  Meaning: there are N threads all actively contending for a lock, and each of the N threads are continually entering/exiting the progress loop.  There is much overhead in this approach.
 
 With the new request code, the thread that succeeds in entering the progress loop will *stay* in the progress loop until all of its requests have completed (vs. just performing a single progression iteration).  All other threads will remain blocked/asleep.  Additionally, the thread in the progress loop will selectively wake individual threads as their requests complete (vs. waking *all* blocked threads to check and see if their requests have completed).  Once the thread in the progress loop completes all of its own requests, it will wake a single thread to take its place inside the progress loop and then exit.
 
 Why is this useful?
 
-The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to **N** cores, and **M** threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside the progress loop.  This means *that there are still* **(N-1)** *cores available for other threads* (regardless of the value of **M**!): threads that could be computing, or threads that could be performing non-blocking operations in MPI.
+The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to **N** cores, and **M** threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside the progress loop.  This means *that there are still* ***(N-1)*** *cores available for other threads* (regardless of the value of **M**!): threads that could be computing, or threads that could be performing non-blocking operations in MPI.
 
-Meaning: the request refactor is intended to enable the "Got a long MPI operation to perform? Spawn a thread and let it block while performing that MPI operation (and then let the thread die)" programming model.
+Meaning: the request refactor is intended to enable the "Got a long MPI operation to perform?  Let it block in a progress thread" types of programming models.
 
-Existing benchmarks will therefore tend to not show any improvement because they do not have code that will execute during `MPI_WAIT`.  We need to create a new benchmark to show the programming model and performance benefits from this approach.
+Existing benchmarks will therefore tend to not show any improvement because they do not have code that will execute during `MPI_WAIT*`.  We need to create a new benchmark to show the programming model and performance benefits from this approach.
 
-### Benchmark : Newly created benchmark.
+### Benchmark: Newly created benchmark.
 
 We need to write a new benchmark that does the following:
 
@@ -91,9 +99,8 @@ We need to write a new benchmark that does the following:
 The performance of both types of metrics (MPI performance and non-MPI performance) should be greatly improved after the request refactoring.
 
 ### Version to be tested
+
 - 2.0.0
 - Master, commit before request refactoring (need to find a suitable git hash here, so that we all test the same thing)
   - **Make sure to disable debugging!** (this is likely from before we switched master to always build optimized)
 - Master head (need to agree on a specific git hash to test, so that we all test the same thing)
-
-
