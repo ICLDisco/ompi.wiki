@@ -60,6 +60,7 @@
     1. Artem to setup a wiki page with details on how to run, as a place to coordinate results
     1. Folks please run the benchmarks
     1. **Make sure this item stays on the agenda until resolved**
+    1. Wiki is here: https://github.com/open-mpi/ompi/wiki/Request-refactoring-test
 
 ### Status Updates: (_skipped this week_)
 1. LANL
