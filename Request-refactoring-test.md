@@ -69,7 +69,7 @@ With the new request code, the thread that succeeds in entering the progress loo
 
 Why is this useful?
 
-The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to N cores, and M threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside progress.  This means *that there are still (N-1) cores available for other threads:* threads that could be computing, or threads that could be performing non-blocking operations in MPI.
+The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to N cores, and M threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside the progress loop.  This means *that there are still (N-1) cores available for other threads:* threads that could be computing, or threads that could be performing non-blocking operations in MPI.
 
 Meaning: this enables the "Got a long MPI operation to perform? Spawn a thread and let it block while performing that MPI operation (and then let the thread die)" programming model.
 
