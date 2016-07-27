@@ -10,6 +10,8 @@ We suggest that everyone run these tests with the `vader` BTL:
 
 Other networks can be run, but `vader` can be the baseline.
 
+## Testing goals
+
 The goal of this testing is twofold:
 
 1. Tests 1 and 2 verify that all the threading work / request revamp has not harmed performance (and if it has, these tests will help us identify performance issues and fix them).
