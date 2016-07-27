@@ -71,7 +71,7 @@ Why is this useful?
 
 The goal is to enable `MPI_THREAD_MULTIPLE`-enabled applications that are bound to multiple cores (e.g., an entire NUMA domain), and who have more threads than cores.  Consider: if an MPI process is bound to N cores, and M threads are blocking in `MPI_WAIT*`, only *one* of those threads will be active inside the progress loop.  This means *that there are still (N-1) cores available for other threads:* threads that could be computing, or threads that could be performing non-blocking operations in MPI.
 
-Meaning: this enables the "Got a long MPI operation to perform? Spawn a thread and let it block while performing that MPI operation (and then let the thread die)" programming model.
+Meaning: the request refactor is intended to enable the "Got a long MPI operation to perform? Spawn a thread and let it block while performing that MPI operation (and then let the thread die)" programming model.
 
 Existing benchmarks will therefore tend to not show any improvement because they do not have code that will execute during `MPI_WAIT`.  We need to create a new benchmark to show the programming model and performance benefits from this approach.
 
