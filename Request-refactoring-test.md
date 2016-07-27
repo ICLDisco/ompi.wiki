@@ -75,16 +75,19 @@ Meaning: the request refactor is intended to enable the "Got a long MPI operatio
 
 Existing benchmarks will therefore tend to not show any improvement because they do not have code that will execute during `MPI_WAIT`.  We need to create a new benchmark to show the programming model and performance benefits from this approach.
 
-### Benchmark : 2 Processes on 2 different Numa nodes, 1 server. 
+### Benchmark : Newly created benchmark.
+The benchmark should spawn 2 processes on 2 different Numa nodes, single server. 
 Each process spawns 2 * (numcore/numa) threads (bind 2 threads/core)
-Each core will have 2 type of thread bond to 
+Each core will have 2 type of thread bound to 
 - Type A, doing some calculation, measuring FLOPS, runtime.
 - Type B, doing MPI communication with other process. (MPI_Waitall with x requests). Measuring msg rate, bw. 
 
 GOAL : We should see the better performance on the new request.
 
 ### Version to be tested
-- Master, commit before request refactoring.
-- Master head
 - 2.0.0
+- Master, commit before request refactoring (need to find a suitable git hash here, so that we all test the same thing)
+  - **Make sure to disable debugging!** (this is likely from before we switched master to always build optimized)
+- Master head (need to agree on a specific git hash to test, so that we all test the same thing)
+
 
