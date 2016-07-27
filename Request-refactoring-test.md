@@ -52,16 +52,28 @@ If the performance difference between the 2nd and 3rd tests and the baseline is 
 The goals of the request refactoring were to:
 
 1. Decrease lock contention when multiple threads are blocking in `MPI_WAIT*`
-1. Decrease CPU cycle / scheduling contention between threads that are blocking in `MPI_WAIT*` and threads that are *not* blocking in `MPI_WAIT*`
+2. Decrease CPU cycle / scheduling contention between threads that are blocking in `MPI_WAIT*` and threads that are *not* blocking in `MPI_WAIT*`
 
-### Benchmark : 2 threads/process. 
-- Thread A, doing matrix multiplication and measuring flops. 
-- Thread B, doing MPI_Wait of n requests. 
-- Total of 16 processes.
+The traditional way of writing THREAD_MULTIPLE program by binding 1 thread/core will not show the performance improvement from the new request. Here is the example.
 
-GOAL : The FLOPS should increase significantly with the new request.
+We have 16 threads, bind 1 thread per core and every core reached MPI_Wait*. Every core will be actively trying to get the lock. The winner will take the lock, run 1 opal_progress and release the lock and so on. In this case, every single core is wasting their CPU time trying to take the lock and there will be 1 lock/unlock per opal_progress() called.
+
+With the new request, The winner will take care of opal_progress() until his request is fulfilled. The rest will be passively waited in pthread_cond_wait() and won't be consuming much CPU time. That grants the CPU time to do something else.
+
+Request refactoring will allow user to use their CPU time more efficiently, i.e, user computation thread while waiting for MPI communication to be completed.
+
+Normal benchmark will not show any improvement because there is nothing to exploit the extra CPU time we get back from the new request. So we have to add something to address that.
+
+### Benchmark : 2 Processes on 2 different Numa nodes, 1 server. 
+Each process spawns 2 * (numcore/numa) threads (bind 2 threads/core)
+Each core will have 2 type of thread bond to 
+- Type A, doing some calculation, measuring FLOPS, runtime.
+- Type B, doing MPI communication with other process. (MPI_Waitall with x requests). Measuring msg rate, bw. 
+
+GOAL : We should see the better performance on the new request.
 
 ### Version to be tested
 - Master, commit before request refactoring.
 - Master head
 - 2.0.0
+
