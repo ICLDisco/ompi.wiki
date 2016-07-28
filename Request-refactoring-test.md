@@ -98,6 +98,47 @@ We need to write a new benchmark that does the following:
 
 The performance of both types of metrics (MPI performance and non-MPI performance) should be greatly improved after the request refactoring.
 
+### Benchmark: prototype
+* The prototype proposed by Mellanox (derived from OSU and [threaded-test](http://www.mcs.anl.gov/~thakur/thread-tests/)) is located at https://github.com/artpol84/poc/tree/master/benchmarks/message_rate (should we put it somewhere else?).
+* Help message:
+```
+./mr_th_nb -h
+Options: ./mr_th_nb
+        -h      Display this help
+Test description:
+        -s      Message size (default: 0)
+        -n      Number of measured iterations (default: 100)
+        -w      Number of warmup iterations (default: 10)
+        -W      Window size - number of send/recvs between sync (default: 256)
+Test options:
+        -Dthrds Disable threaded support (call MPI_Init) (default: MPI_Init_thread)
+        -t      Number of threads (default: 1)
+        -B      Blocking send (default: non-blocking)
+        -S      SMP mode - intra-node performance - pairwise exchanges (default: disabled)
+        -d      Use separate communicator for each thread (default: disabled)
+        -b      Enable fine-grained binding of the threads inside the set provided by MPI
+                benchmark is able to discover node-local ranks and exchange existing binding
+                (default: disabled)
+```
+* Benchmark capabilities:
+  * The default values of `-n`, `-w` and `-W` correspond to OSU message rate test defaults.
+  * `-B` option provides ablity to switch between OSU (non-blocking MPI_Isend/MPI_Irecv) and [threaded-test](http://www.mcs.anl.gov/~thakur/thread-tests/) (blocking MPI_Send/MPI_Recv) versions of message rate test.
+  * `-Dthrds` is a "hacky" option that is pre-scanned in the `argv` before calling MPI_Init. We need this because we want the way to select between `MPI_Init` and `MPI_Init_threads` on the fly. As alternative this can be solved using preprocessor and 2 separate binaries. FWIW this approach works fine with Open MPI and Intel MPI.
+  * `-d` option provides ability to create a separate communicator for each pair of communicating ranks (some implementations may benefit from.
+  * `-S` switch tells the benchmark what process placement you expect to evaluate. To avoid unnoticed configuration errors benchmark performs verification (double check) of the process placement.
+    * By default (no `-S` option) benchmark expects **2-node** configuration with equal number of processes on each node, regardless to rank mapping benchmark will create it's own pairing of ranks on those two nodes.
+    * If `-S` option was given benchmark expects to find even number of processes on **one** node, those procs will be splitted onto 2 sets: senders and receivers.
+  * `-b` option tells the benchmark to perform additional "fine-binding" of threads, since it already knows the information about process placement it performs additional exchange of cpusets for procs located on the same node. Based on this information non-overlapping binding of threads to individual cores is performed.
+
+* **Examples**:
+  * A 2-proc case of OSU: `mpirun -np 2 --map-by node ./mr_th_nb`
+  * A 2 proc per node OSU: `mpirun -np 4 --map-by node ./mr_th_nb`
+  * A 2-proc per node, 2-thread case: `mpirun -np 4 --map-by node ./mr_th_nb -t 2`
+  * A 2-proc per node, 2-thread with fine-binding : `mpirun -np 4 --map-by node --bind-to socket ./mr_th_nb -t 2 -b`
+  * 2-proc SMP case described in the previous paragraph: `mpirun -np 2 --map-by socket --bind-to socket ./mr_th_nb -t 2 -b -S`
+  * 4-proc SMP case: `mpirun -np 4 --map-by ppr:2:socket --bind-to socket ./mr_th_nb -t 2 -b -S`
+  * A 2 2-threaded procs per node with fine-binding and comm dup: `mpirun -np 4 --map-by node --bind-to socket ./mr_th_nb -t 2 -b -d`
+
 ### Version to be tested
 
 - 2.0.0
