@@ -39,6 +39,13 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 * MTT updates / future direction
 * Migration to new cloud services update for website, database, etc.
+  * Spend time migrating Jenkins: IU -> Ralph's server
+  * Spend time migrating MTT: IU -> Ralph's server
+  * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
+    * infrastructure
+    * build server
+    * nightly
+  * Spend time documenting where everything is / how it is setup
   * Possible umbrella non-profit organization
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
