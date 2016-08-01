@@ -67,3 +67,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
   * @nysal said he would look at this.
   * See https://github.com/open-mpi/ompi/issues/1902.
+* Continue `--net` `mpirun` CLI option discussion from Feb 2016 meeting
+  * Originally an IBM proposal.
+  * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
+  * We didn't come to any firm conclusions in August.
