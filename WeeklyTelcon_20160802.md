@@ -25,8 +25,7 @@
 * [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
 * A bunch of 2.0.1 PRs, that are outstanding, but not reviewed yet.
-   * Shaming: Nathan, Todd (working on today), Giles
-   * a couple to go in today.
+   * Need Reviews from: Nathan, Todd (working on today), Giles
    * want to freeze next Tuesday 8/9, and release 2.0.1 the following Tuesday.
 * 2.0.1 issues:
    * Mellanox needs PMIx 2.0 in 2.1.0
