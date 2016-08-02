@@ -31,6 +31,9 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 
 # Topics
 
+* Plans for v2.1.0 release
+  * Need community to contribute what they want in v2.1.0
+  * Want to release by end of 2016 at the latest
 * After v2.1.0 release, should we merge from master to the v2.x branch?
   * Only if there are no backwards compatibility issues (!)
   * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
