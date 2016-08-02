@@ -45,7 +45,8 @@
    * when moved website over, the 2.x directory disappeared (Thanks Jeff).
    * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
    * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
-   * SSL is all settled as well 
+   * We could use http for MTT and Jenkins if we don't want to spend the $ on certificates for those sites.
+      * For now we have 3 month certificates so we will continue discussing at Face2face.
 * Do not merge until we update the MX records to point to HostGator (status?)
 
 ### Open MPI Developer's Meeting
