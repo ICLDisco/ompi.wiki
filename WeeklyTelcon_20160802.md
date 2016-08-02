@@ -38,6 +38,10 @@
 * Keep accumulating items on the wiki
 
 ### New Items:
+* Open MPI Non-Profit (Ralph)
+* Update to Facetoface wiki
+   - Same as last year, Geoff will update wiki today.
+
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
     - See [PR 1262](https://github.com/open-mpi/ompi-release/pull/1262)
