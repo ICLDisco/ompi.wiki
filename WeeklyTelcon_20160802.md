@@ -9,6 +9,7 @@
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
+* Update on regenerated Nightly Snapshots?
 * 1.10.4
   - No intention of releasing
   - A few PRs to pull in.
