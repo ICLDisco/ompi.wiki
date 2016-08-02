@@ -36,12 +36,11 @@
 * [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
 * If you are coming then make sure to register for the event, and put name on wiki
 * Keep accumulating items on the wiki
+* Facilities are the same as last year, (but possible different room the first day) Geoff will update wiki today.
 
 ### New Items:
 * Open MPI Non-Profit (Ralph)
-* Please update FacetoFace Agenda with items to discuss.
-* Update to Facetoface wiki
-   - Same as last year, Geoff will update wiki today.
+
 
 
 * Updates to the `ibm-mpi` test suite
