@@ -9,14 +9,8 @@
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
-* Update on regenerated Nightly Snapshots?
-   * when moved website over, the 2.x directory disappeared (Thanks Jeff).
-   * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
-   * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
-   * SSL is all settled as well 
 * 1.10.4
-  - No intention of releasing
-  - A few PRs to pull in.  want folks to focus on 2.0.  Once 2.0.1 is out, might work on 1.10.4.
+  - A few PRs to pull in.  want folks to focus on 2.0.  Once 2.0.1 is out, might begin work on 1.10.4.
 
 
 ### Review 2.0.x
@@ -47,6 +41,11 @@
 
 
 ### Website migration
+* Update on regenerated Nightly Snapshots?
+   * when moved website over, the 2.x directory disappeared (Thanks Jeff).
+   * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
+   * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
+   * SSL is all settled as well 
 * Do not merge until we update the MX records to point to HostGator (status?)
 
 ### Open MPI Developer's Meeting
