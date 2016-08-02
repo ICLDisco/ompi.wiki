@@ -10,23 +10,36 @@
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
 * Update on regenerated Nightly Snapshots?
+   * when moved website over, the 2.x directory disappeared (Thanks Jeff).
+   * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
+   * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
+   * SSL is all settled as well 
 * 1.10.4
   - No intention of releasing
-  - A few PRs to pull in.
+  - A few PRs to pull in.  want folks to focus on 2.0.  Once 2.0.1 is out, might work on 1.10.4.
+
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
 * [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
 * [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
-* Discuss the 2.0.1 and 2.1.0 roadmap (e.g., features, dates)
-  - 2.0.1 : Mid-August target
-  - 2.1.0 : No date at the moment.
-    - Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
+* A bunch of 2.0.1 PRs, that are outstanding, but not reviewed yet.
+   * Shaming: Nathan, Todd (working on today), Giles
+   * a couple to go in today.
+   * want to freeze next Tuesday 8/9, and release 2.0.1 the following Tuesday.
+* 2.0.1 issues:
+   * Mellanox needs PMIx 2.0 in 2.1.0
+   * Would like PMIx 1.1.5 in OMPI 2.0.1 - 
+      * Created issue 1930 on Master
+   * Just closed blocker Issue SHMEM.
+   * OpenSHMEM in 2.0 is DOA?
+* 2.1.0 : No date at the moment.
+   * Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
     - What do people want to see for 2.1.0?
     - Finalize the list in Dallas meeting
-    - Hopefully target Sept./Oct. release
-
+    - Hopefully target Sept./Oct. release, not Super Computing Goal.
+   * 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
 
