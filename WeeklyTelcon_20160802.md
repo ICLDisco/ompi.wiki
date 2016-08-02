@@ -39,8 +39,10 @@
 
 ### New Items:
 * Open MPI Non-Profit (Ralph)
+* Please update FacetoFace Agenda with items to discuss.
 * Update to Facetoface wiki
    - Same as last year, Geoff will update wiki today.
+
 
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
