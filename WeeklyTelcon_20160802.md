@@ -32,6 +32,10 @@
 ### MTT Dev status:
 * 
 
+
+### Website migration
+* Do not merge until we update the MX records to point to HostGator (status?)
+
 ### Open MPI Developer's Meeting
 * [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
 * If you are coming then make sure to register for the event, and put name on wiki
@@ -40,8 +44,6 @@
 
 ### New Items:
 * Open MPI Non-Profit (Ralph)
-
-
 
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
