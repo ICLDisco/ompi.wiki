@@ -60,6 +60,10 @@
 
 ### New Items:
 * Open MPI Non-Profit (Ralph)
+   * Right now in Jeff and Ralph's names.
+   * Would be easier for Brian and others to give money.
+   * Need to discuss joining other Non-Profit org.
+   * 
 
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
