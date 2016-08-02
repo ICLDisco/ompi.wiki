@@ -78,3 +78,5 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
   * We didn't come to any firm conclusions in August.
 * OpenMPI non-profit?
+* MPI_Reduce_Local - move into coll framework.
+
