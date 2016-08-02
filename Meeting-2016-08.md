@@ -5,7 +5,7 @@ Logistics:
 * Start: 9am, Tue Aug 16, 2016
 * Finish: 1pm, Thu Aug 18, 2016
 * Location: IBM facility, Dallas, TX
-* Attendance fee: there will likely be an attendance fee (similar to the MPI Forum).  Details TBD.
+* Attendance fee: $50/person, see registration link below
 
 [[Until IBM fills in more logistics details, you can see the wiki page for the prior meeting at the IBM Facility -- it'll likely be similar|Meeting-2016-02]]
    * Yes, Geoff/IBM is filling out paperwork, etc now.
