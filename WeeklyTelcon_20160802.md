@@ -47,7 +47,10 @@
    * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
    * We could use http for MTT and Jenkins if we don't want to spend the $ on certificates for those sites.
       * For now we have 3 month certificates so we will continue discussing at Face2face.
-* Do not merge until we update the MX records to point to HostGator (status?)
+* sending email on commits will be solved soon.
+* Missed window for email migration this coming weekend.
+* New Mexico - put SSL on open-mpi.org
+
 
 ### Open MPI Developer's Meeting
 * [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
