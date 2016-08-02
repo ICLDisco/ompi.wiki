@@ -44,6 +44,9 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * Migration to new cloud services update for website, database, etc.
   * Spend time migrating Jenkins: IU -> Ralph's server
   * Spend time migrating MTT: IU -> Ralph's server
+  * What do we want to do *after* Ralph's server for Jenkins and MTT?
+    * MTT: new server / cherrypy
+    * Jenkins: Java
   * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
     * infrastructure
     * build server
