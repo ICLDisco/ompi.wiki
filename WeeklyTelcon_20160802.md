@@ -1,0 +1,67 @@
+# Open MPI Weekly Telcon
+---
+* Dialup Info: (Do not post to public mailing list or public wiki)
+
+## Attendees
+
+
+---
+## Agenda
+### Review 1.10
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
+* 1.10.4
+  - No intention of releasing
+  - A few PRs to pull in.
+
+### Review 2.0.x
+* [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
+* [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
+* [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
+* Discuss the 2.0.1 and 2.1.0 roadmap (e.g., features, dates)
+  - 2.0.1 : Mid-August target
+  - 2.1.0 : No date at the moment.
+    - Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
+    - What do people want to see for 2.1.0?
+    - Finalize the list in Dallas meeting
+    - Hopefully target Sept./Oct. release
+
+### Review Master MTT testing (https://mtt.open-mpi.org/)
+* 
+
+### MTT Dev status:
+* 
+
+### Open MPI Developer's Meeting
+* [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
+* If you are coming then make sure to register for the event, and put name on wiki
+* Keep accumulating items on the wiki
+
+### New Items:
+* Updates to the `ibm-mpi` test suite
+  - v.10 has a bunch of new errors/hangs
+    - See [PR 1262](https://github.com/open-mpi/ompi-release/pull/1262)
+* Assessment of the refactoring request handling
+  - Artem provided summary of results
+  - 1.10 vs. master
+  - We need to run the benchmark more broadly, and some deeper analysis on the results.
+  - Action items
+    1. Arm to provide a 2.0 version of the benchmark for the community
+    1. Artem to setup a wiki page with details on how to run, as a place to coordinate results
+    1. Folks please run the benchmarks
+    1. **Make sure this item stays on the agenda until resolved**
+    1. Wiki is here: https://github.com/open-mpi/ompi/wiki/Request-refactoring-test
+
+### Status Updates: (_skipped this week_)
+1. LANL
+1. Houston
+1. IBM
+
+---
+### Status Update Rotation
+1. LANL, Houston, IBM
+1. Cisco, ORNL, UTK, NVIDIA
+1. Mellanox, Sandia, Intel
+
+---
+### Back to 2016 [[WeeklyTelcon-2016]]
