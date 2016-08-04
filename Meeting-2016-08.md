@@ -62,8 +62,9 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
     * Do we need to write them ourselves?
   * Review/define the path forward
 * Fujitsu status
-  * PMIx
-  * MTT
+  * Memory consumption evaluation
+  * MTT status
+  * PMIx status
 * MCA support as a separate package?
   * Now that we have multiple projects (PMIx, Warewulf) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
   * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
