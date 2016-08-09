@@ -48,30 +48,45 @@
       * Disable Atomics during thread single path (20-30% message rate cost)
          * just needs to be closed.  If datatype or communicator are intrinsic, don't use atomics.
             * IBM was going to do this, but probably a 2.0.2.
+   * Need Reviews: 6 of 15 need to be reviewed.
+      * Nathan on one (waiting for howard for fix for this).
+      * Ryan has 3.  Jeff has a few.
    * Would like PMIx 1.1.5 in OMPI 2.0.1 - 
       * Created issue 1930 on Master
       * Howard would like to see the impact of NOT merging in PMIX 1.1.5.
-      * Q. Why do we want to upgrade?
+         * Ralph - SLURM support for 2.0 would be broken without this.
+         * Ralph - Some other reason to do this upgrade.  Requested because of a problem.
       * Artem would need to review.
    * OpenSHMEM in 2.0 is DOA??? From last week.
       * is this still an issue? https://www.mail-archive.com/users@lists.open-mpi.org/msg00052.html
    * Howard mentioned, Would like to add a performance regression test, especially for OB1, perf.
    * Old Issue 194, non-uniform BTL usage.
+      * There is a performance regression test in MTT.   Today we output a number and no one manages.  
+      * Want some historical knowledge.  Ralph will take as an action to put into Python client.
 * 2.1.0 : No date at the moment.
    * Mellanox needs PMIx 2.0 in 2.1.0
+   * PMIx will relase a 2.0 that just has shared memory data as an addition, 
+        * but doesn't have everything else they were targeting for 2.0.0.  
+        * This should come out Early September.
+        * This is the piece that Mellanox and IBM are interested in.
    * Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
     - What do people want to see for 2.1.0?
     - Finalize the list in Dallas meeting
     - Hopefully target Sept./Oct. release, not Super Computing Goal.
    * 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* 
+* May not have been updated to go to the lists.  Haven't seen this in a while.
+   * Josh can update this.
 
 ### MTT Dev status:
 * 
 
 
 ### Website migration
+* most of it's migrated now.
+   * Jeff switched over the GITHUB webhooks now going through hostgator.
+   * Onlything left to migrate now are: MTT and Jenkin's master.
+   * Brian has gotten the permission to host MTT and Jenkin's master, if community is okay with this.
 * Update on regenerated Nightly Snapshots?
    * when moved website over, the 2.x directory disappeared (Thanks Jeff).
    * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
