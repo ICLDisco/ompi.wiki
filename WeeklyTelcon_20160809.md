@@ -103,9 +103,7 @@
 * If you are coming then make sure to register for the event, and put name on wiki
 * Facilities are the same as last year, (but possible different room the first day)
 
-* Updates to the `ibm-mpi` test suite
-  - v.10 has a bunch of new errors/hangs
-    - See [PR 1262](https://github.com/open-mpi/ompi-release/pull/1262)
+
 * Assessment of the refactoring request handling
   - Artem provided summary of results
   - 1.10 vs. master
