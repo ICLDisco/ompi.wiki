@@ -54,6 +54,7 @@
    * OpenSHMEM in 2.0 is DOA??? From last week.
       * is this still an issue? https://www.mail-archive.com/users@lists.open-mpi.org/msg00052.html
    * Howard mentioned, Would like to add a performance regression test, especially for OB1, perf.
+   * Old Issue 194, non-uniform BTL usage.
 * 2.1.0 : No date at the moment.
    * Mellanox needs PMIx 2.0 in 2.1.0
    * Put items requested on the wiki (e.g., PMIx direct modex, OpenSHMEM, stability improvements)
