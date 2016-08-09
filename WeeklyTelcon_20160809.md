@@ -77,6 +77,12 @@
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * May not have been updated to go to the lists.  Haven't seen this in a while.
    * Josh can update this.
+   * Ick!  lots and lots of failures.  A bunch from Cisco, because upgrade to RH7.  Maybe driver issues.
+   * over 1200 failures on Master on PowerPC.
+   * IBM running both MTT and Jenkins.  but wanted to run with XL compiler.  Nysal has a patch.
+      * only 42 tests ran on master.
+      * ppc64 with XL compiler segv in OB1_send.
+      * on 2.x Josh playing with configuration.  Hoping to ramp this up, but starting slowly.
 
 ### MTT Dev status:
 * 
