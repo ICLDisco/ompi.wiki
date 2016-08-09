@@ -11,6 +11,7 @@
    * Nathan Hjelm
    * Todd Kordenbrock
    * Josh Hursey
+   * Artem Polyakov
 
 ---
 ## Agenda
@@ -31,7 +32,20 @@
 * 2.0.1 issues:
    * Performance issues on devel list ([[Issue 1943???|https://github.com/open-mpi/ompi/issues/1943]])
       * Howard said Nathan said he had a fix, but didn't see it yesterday.
-   * One issue is labeled a blocker.
+         * Issue is adding all RDMA end points, for use by one-sided, but OB1 will try to stripe across ALL RDMA endpoints (slowing things down).
+         * Nathan working on patch, but it's crashing for Fujitsu.  On some systems Open IB is terrible for on-node.   CMA or XPM you never want to use openib BTL for on-node.
+      * Nathan should have something for this today.  Working on Fujitsu system.
+      * disqualifying OpenIB component, but not falling back to Send/eciv.
+      * PML_OB1_ALL_RDMA - if this is true, will use all RDMA, but defaults to false (same as 1.10, ignores BTLs in the RDMA list, but not on EAGER list) for send/recv.
+   * Two blocker issues:
+      * MPI_Req_free - listed as a blocker.  
+         * Looks like we're stuck.
+         * Nathan is hitting this in OSC pt2pt.
+         * Design Flaw: Use the request callback to call start, which calls request callback which calls start.
+            * instead put it on a list, put it in progress loop, process list.
+      * Disable Atomics during thread single path (20-30% message rate cost)
+         * just needs to be closed.  If datatype or communicator are intrinsic, don't use atomics.
+            * IBM was going to do this, but probably a 2.0.2.
    * Would like PMIx 1.1.5 in OMPI 2.0.1 - 
       * Created issue 1930 on Master
       * Howard would like to see the impact of NOT merging in PMIX 1.1.5.
