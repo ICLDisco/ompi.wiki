@@ -38,7 +38,9 @@
       * disqualifying OpenIB component, but not falling back to Send/eciv.
       * PML_OB1_ALL_RDMA - if this is true, will use all RDMA, but defaults to false (same as 1.10, ignores BTLs in the RDMA list, but not on EAGER list) for send/recv.
    * Two blocker issues:
-      * MPI_Req_free - listed as a blocker.  
+      * Petsc MPI_Req_free - listed as a blocker.
+         * Need a reproducer.  Something is doing an Obj_release on a datatype.
+         * Nathan can look until thursday.  
          * Looks like we're stuck.
          * Nathan is hitting this in OSC pt2pt.
          * Design Flaw: Use the request callback to call start, which calls request callback which calls start.
