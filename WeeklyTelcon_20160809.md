@@ -3,7 +3,13 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-
+   * Geoff Paulsen
+   * Ralph
+   * Arm Patinyasakdikul
+   * Brian
+   * Edgar Gabriel
+   * Nathan Hjelm
+   * Todd Kordenbrock
 
 ---
 ## Agenda
