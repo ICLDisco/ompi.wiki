@@ -10,6 +10,7 @@
    * Edgar Gabriel
    * Nathan Hjelm
    * Todd Kordenbrock
+   * Josh Hursey
 
 ---
 ## Agenda
