@@ -59,6 +59,7 @@
       * Artem would need to review.
    * OpenSHMEM in 2.0 is DOA??? From last week.
       * is this still an issue? https://www.mail-archive.com/users@lists.open-mpi.org/msg00052.html
+         * this has been fixed already in 2.0.1
    * Howard mentioned, Would like to add a performance regression test, especially for OB1, perf.
    * Old Issue 194, non-uniform BTL usage.
       * There is a performance regression test in MTT.   Today we output a number and no one manages.  
