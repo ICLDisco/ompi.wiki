@@ -76,7 +76,7 @@
    * 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * May not have been updated to go to the lists.  Haven't seen this in a while.
-   * Josh can update this.
+   * Josh can update MTT new email list names.
    * Ick!  lots and lots of failures.  A bunch from Cisco, because upgrade to RH7.  Maybe driver issues.
    * over 1200 failures on Master on PowerPC.
    * IBM running both MTT and Jenkins.  but wanted to run with XL compiler.  Nysal has a patch.
@@ -85,37 +85,23 @@
       * on 2.x Josh playing with configuration.  Hoping to ramp this up, but starting slowly.
 
 ### MTT Dev status:
-* 
+* Meet every week, a lot of progress has been made.
+* Python client is ready to go for non-combinitorial runs.  (Howard's intern working on combinitorial)
+   * Standard list of tests should work.  Ralph is testing today.  Intel can run against their version of MTT database.
+   * Should be done in next month.  
+   * Ralph is adding provisioning plugin.
 
 
 ### Website migration
-* most of it's migrated now.
+* Most of it's migrated now.
    * Jeff switched over the GITHUB webhooks now going through hostgator.
    * Onlything left to migrate now are: MTT and Jenkin's master.
-   * Brian has gotten the permission to host MTT and Jenkin's master, if community is okay with this.
-* Update on regenerated Nightly Snapshots?
-   * when moved website over, the 2.x directory disappeared (Thanks Jeff).
-   * The branches tried to generate as 2.x, not 2.0 (based on branch name).  When the scripts tried to 
-   * Builds Master, 2.x, and 1.10.  2.x failed, so whole script failed.  Quickly fixed, and running correctly.
-   * We could use http for MTT and Jenkins if we don't want to spend the $ on certificates for those sites.
-      * For now we have 3 month certificates so we will continue discussing at Face2face.
-* sending email on commits will be solved soon.
-* Missed window for email migration this coming weekend.
-* New Mexico - put SSL on open-mpi.org
-
+   * Brian has gotten the permission to host MTT and Jenkin's master, if community would like.  Discuss at face2face.
 
 ### Open MPI Developer's Meeting
 * [August 2016](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08)
 * If you are coming then make sure to register for the event, and put name on wiki
-* Keep accumulating items on the wiki
-* Facilities are the same as last year, (but possible different room the first day) Geoff will update wiki today.
-
-### New Items:
-* Open MPI Non-Profit (Ralph)
-   * Right now in Jeff and Ralph's names.
-   * Would be easier for Brian and others to give money.
-   * Need to discuss joining other Non-Profit org.
-   * 
+* Facilities are the same as last year, (but possible different room the first day)
 
 * Updates to the `ibm-mpi` test suite
   - v.10 has a bunch of new errors/hangs
