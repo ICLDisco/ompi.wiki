@@ -16,7 +16,6 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
 1. Geoffrey Paulsen, IBM
-1. Stan Graves, IBM
 1. Ralph Castain, Intel
 1. George Bosilca, UTK (17 and 18)
 1. Josh Hursey, IBM
