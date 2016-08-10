@@ -82,4 +82,6 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * OpenMPI non-profit?
 * MPI_Reduce_Local - move into coll framework.
 * Revive btl/openib memalign hooks?
-
+* Discuss appropriate default settings for openib BTL
+  * Email thread on performance conflicts between RMA/openib and SM/Vader
+* Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
