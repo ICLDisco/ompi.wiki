@@ -51,6 +51,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
     * build server
     * nightly
   * Spend time documenting where everything is / how it is setup
+  * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
   * Possible umbrella non-profit organization
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
