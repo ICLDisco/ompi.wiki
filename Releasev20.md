@@ -39,7 +39,7 @@ Must-have Features for 2.0.0
 Must-have Features for the 2.X Series
 -----
 
-* PMIx integration
+* PMIx (2.0) integration for 2.1.X
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? WONT FIX</del>
 * TCP latency went up.  What happened?  Maybe in 2.x series sometime... (IBM)
