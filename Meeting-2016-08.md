@@ -87,3 +87,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * Email thread on performance conflicts between RMA/openib and SM/Vader
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
 * Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
+* Performance Regression tracking
+  - What do we want to track, and how are we going to do that.
+  - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
+  - https://github.com/open-mpi/mtt/issues/445
