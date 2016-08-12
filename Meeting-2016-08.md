@@ -57,6 +57,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
+  * How do we stabilize Jenkins to alleviate all these false positives?
 * PMIx roadmap discussions
 * Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
@@ -85,4 +86,4 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * Discuss appropriate default settings for openib BTL
   * Email thread on performance conflicts between RMA/openib and SM/Vader
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
-* Cleanup of exposed internal symbols (see PR#1955)
+* Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
