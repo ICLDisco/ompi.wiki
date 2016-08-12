@@ -85,3 +85,4 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * Discuss appropriate default settings for openib BTL
   * Email thread on performance conflicts between RMA/openib and SM/Vader
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
+* Cleanup of exposed internal symbols (see PR#1955)
