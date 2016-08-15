@@ -30,6 +30,10 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 
 # Topics
 
+* Annual git committer audit
+  * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
+* Status of v2.0.1 release
+  * Lots of PRs still... 😦 
 * Plans for v2.1.0 release
   * Need community to contribute what they want in v2.1.0
   * Want to release by end of 2016 at the latest
