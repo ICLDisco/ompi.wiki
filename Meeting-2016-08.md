@@ -1,14 +1,12 @@
 # August 2016 Open MPI Developer's Meeting
 
 # Logistics:
-
 * Start: 9am, Tue Aug 16, 2016
 * Finish: 1pm, Thu Aug 18, 2016
 * Location: IBM facility, Dallas, TX
 * Attendance fee: $50/person, see registration link below
 
 # Location:
-
 * [[Exactly the same setup as in February|Meeting-2016-02]]
    * [[IBM Dallas Innovation Center web site|https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview]]
    * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
@@ -20,9 +18,7 @@
       * No need to escort visitors in this area.
 
 # Attendees
-
 Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:
-
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
 1. Geoffrey Paulsen, IBM
@@ -39,7 +35,6 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. ...please fill in your name here if you're going to attend...
 
 # Topics
-
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
 * Status of v2.0.1 release
