@@ -42,30 +42,44 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 * MTT updates / future direction
 * Migration to new cloud services update for website, database, etc.
   * DONE:
-    * Migrate www.open-mpi.org to HostGator
-    * Install initial LetsEncrypt SSL certificates on www.open-mpi.oreg
-    * Submit CSR to U Michigan for 3-year SSL certificates on www.open-mpi.org (thank you, U. Michigan!)
-    * Migrate mailing lists to NMC
-    * Freeze old mailing list archives, add to ompi-www git
-    * Add old mailing list archives to mail-archive.com
-    * Setup
-    * Setup 2 email legacy addresses: rhc@ and jjhursey@
-  * Spend time migrating Jenkins: IU -> Ralph's server
-  * Spend time migrating MTT: IU -> Ralph's server
-  * What do we want to do *after* Ralph's server for Jenkins and MTT?
-    * MTT: new server / cherrypy
-    * Jenkins: Java
-  * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
-    * infrastructure
-    * build server
-    * nightly
-  * Spend time documenting where everything is / how it is setup
-  * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
-    * Gilles submitted a PR: https://github.com/open-mpi/ompi-www/pull/14
-  * Possible umbrella non-profit organization
-  * Update Open MPI contrib agreements
-    * Possibly depending on whether we join an umbrella org
-    * Probably should create a new contributions@ email address
+    * DNS:
+      * All 6 domains transferred to Jeff's GoDaddy account
+    * Web site:
+      * Migrate www.open-mpi.org to HostGator
+      * Install initial LetsEncrypt SSL certificates on www.open-mpi.oreg
+      * Submit CSR to U Michigan for 3-year SSL certificates on www.open-mpi.org (thank you, U. Michigan!)
+      * rsync web mirroring method shut down
+    * Mailing lists:
+      * Migrate mailman lists to NMC
+      * Freeze old mailing list archives, add to ompi-www git
+      * Add old mailing list archives to mail-archive.com
+      * Setup new mails to archive to mail-archive.com
+    * Email
+      * Setup 2 email legacy addresses: rhc@ and jjhursey@
+    * Infrastructure
+      * Nightly snapshot tarballs being created on RHC's machine and SCPed to www.open-mpi.org
+    * Github push notification emails (i.e., "gitdub")
+      * Converted Ruby gitdub to PHP
+      * Works for all repos... except ompi-www (due to memory constraints)
+    * Contribution agreements
+      * Stored in Google Drive under ompiteam@gmail.com (and shared to a few others)
+  * Still to-do:
+    * Spend time migrating Jenkins: IU -> Ralph's server
+    * Spend time migrating MTT: IU -> Ralph's server
+    * What do we want to do *after* Ralph's server for Jenkins and MTT?
+      * MTT: new server / cherrypy
+      * Jenkins: Java
+    * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
+      * infrastructure
+      * build server
+      * nightly
+    * Spend time documenting where everything is / how it is setup
+    * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
+      * Gilles submitted a PR: https://github.com/open-mpi/ompi-www/pull/14
+    * Possible umbrella non-profit organization
+    * Update Open MPI contrib agreements
+      * Possibly depending on whether we join an umbrella org
+      * Probably should create a new contributions@ email address
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
