@@ -7,7 +7,7 @@ Logistics:
 * Location: IBM facility, Dallas, TX
 * Attendance fee: $50/person, see registration link below
 
-[[Until IBM fills in more logistics details, you can see the wiki page for the prior meeting at the IBM Facility -- it'll likely be similar|Meeting-2016-02]]
+[[Exactly the same setup as in February|Meeting-2016-02]]
 
 # Attendees
 
