@@ -1,13 +1,23 @@
 # August 2016 Open MPI Developer's Meeting
 
-Logistics:
+# Logistics:
 
 * Start: 9am, Tue Aug 16, 2016
 * Finish: 1pm, Thu Aug 18, 2016
 * Location: IBM facility, Dallas, TX
 * Attendance fee: $50/person, see registration link below
 
-[[Exactly the same setup as in February|Meeting-2016-02]]
+# Location:
+
+* [[Exactly the same setup as in February|Meeting-2016-02]]
+   * [[IBM Dallas Innovation Center web site|https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview]]
+   * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
+   * Street address: 1177 South Beltline Road, Coppell, Texas 75019 USA
+   * Enter on the East entrance (closest to Beltline Road)
+      * **Hollerith Room** - On left after you walk in.  (Now All 3 days, in the same room!)
+      * Receptionist should have nametags for everyone.
+      * Foreign Nationals welcome.
+      * No need to escort visitors in this area.
 
 # Attendees
 
