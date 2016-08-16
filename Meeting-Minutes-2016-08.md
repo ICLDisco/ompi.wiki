@@ -26,8 +26,9 @@
          * Omnipath - want to stripe across all BTLs, faster than vader.
       * [[PR 1321|https://github.com/open-mpi/ompi-release/pull/1321]] - v2.x osc/pt2pt fixes
          * Was posting request from callback, which was going heavily recursive under load.
-      * [[PR 1966|https://github.com/open-mpi/ompi-release/pull/1966]] - OSHMEM fails without pml/yalla.
+      * [[Issue 1966|https://github.com/open-mpi/ompi-release/pull/1966]] - OSHMEM fails without pml/yalla.
          * Need to have members add OSHMEM testing to MTT.  Ralph has it in his .ini, but he turns it off.
+      * [[Issue 1875|https://github.com/open-mpi/ompi/issues/1875]] - Pepsc testing MPI_REQUEST_FREE issue.
 
 # Future Days - Minutes stop here.
  
