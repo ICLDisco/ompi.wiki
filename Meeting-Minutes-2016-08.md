@@ -10,10 +10,10 @@
 1. Brian Barrett, Amazon Web Services
 1. Nathan Hjelm, LANL
 1. Mark Allen, IBM
+1. Edgar Gabriel, UHouston
 
 ----
 1. George Bosilca, UTK (17 and 18)
-1. Edgar Gabriel, UHouston
 1. Sameh Sharkawi, IBM (17 and 18)
 
 # Tuesday 9am
@@ -27,12 +27,39 @@
          * Omnipath - want to stripe across all BTLs, faster than vader.
       * [[PR 1321|https://github.com/open-mpi/ompi-release/pull/1321]] - v2.x osc/pt2pt fixes
          * Was posting request from callback, which was going heavily recursive under load.
-      * [[Issue 1966|https://github.com/open-mpi/ompi-release/pull/1966]] - OSHMEM fails without pml/yalla.
+      * [[Issue 1966|https://github.com/open-mpi/ompi-release/issue/1966]] - OSHMEM fails without pml/yalla.
          * Need to have members add OSHMEM testing to MTT.  Ralph has it in his .ini, but he turns it off.
          * looks like dynamic add procs broken in yalla?
       * [[Issue 1875|https://github.com/open-mpi/ompi/issues/1875]] - Pepsc testing MPI_REQUEST_FREE issue.
-* These fixes if they go in this week, on track for shipping next Tuesday.
-
+      * [[PR 1306|https://github.com/open-mpi/ompi-release/pull/1306]] - improve Linux CMA detection
+         * Why was this pushed to 2.1.0?  Adding detection.  Agreed to have this in 2.0, but didn't get PRed.
+         * Change in behavior.  If glibc doesn't expose, we have to add syscall #s.
+         * 
+   * These fixes if they go in this week, on track for shipping next Tuesday.
+* AFTER 2.0.1 - Merging ompi and ompi-release into single
+   * What to do with 2.1.0 PRs?  - They are mostly stale.
+   * currently 23 open PRs on ompi-release.  Would replicate these in ompi repo.  Leave ompi-release repo around for referencing.
+* Branching for 2.0.1, and 2.1.0 - 
+   * Right now we just v2.x branch.
+   * Talking about 2.0.1.  Also there almost certainly will be a 2.0.2 on v2.0.x branch.
+   * Will create a v2.0.x branch (from 2.0.1 tag)
+* What to do about Master and v2.x getting out of sync?
+   * Two issues - What do we call fork off of master?  2.2, or 3.0?
+      * To answer this we need to UNDERSTAND differences on master.
+   * If Master is meeting our compatibility requirement, we can do merge.
+   * Will want PMIx 2.0 in 2.1.0 - for PMIx shared memory.
+      * PMIX - just decided to put JUST shared memory in PMIX 2.0.0, put the rest in future PMIX versions.
+      * PMIX 3.0 will need to be off OMPI master.
+   * No on really wants to do merge... So probably
+   * Another idea - do 'faster releases'
+   * TIMELINE
+      1) 2.0.1
+      1) merge repos
+      1) branch for 2.0.2
+      1) 2.1.0
+      1) fork or merge master for v2.2.x or v3.0.0?  - Need to UNDERSTAND diff of master.
+         * Are there things in master needed for Coral?
+         * Debugger held a meeting to go with PMIX for nex-gen debuggers.
 
 # Future Days - Minutes stop here.
  
