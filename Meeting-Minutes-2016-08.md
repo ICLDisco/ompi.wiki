@@ -158,7 +158,6 @@
    * Interest in separating MCA out, as a separate library, since PMIx has renamed variables.
       * One thing that would be nice, is MCA naming scheme doesn't include project name.
       * PMIx is now using MCA, had to rename MCA symbols to pull it in.  But still some work to complete fix of MCA project naming.
-
    
 
 # Future Days - Minutes stop here.
