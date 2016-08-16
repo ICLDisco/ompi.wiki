@@ -52,21 +52,19 @@ Must-have Features for the 2.1 Series
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
 
-Desirable-to-have Features for 2.1 (vendor specific)
+Desirable-to-have Features for 2.1
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
-* switch to using OFI MTL on Cray XC/KNL
+* platform file for using OFI MTL on Cray XC/KNL
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
+  * usNIC BTL thread safety[PR #1233]
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
-* Mellanox features
-* ...whatever else others add here...
-
-
-Nice-to-have Features for 2.1
------
-
+* Mellanox stuff
+   * HCOLL datatypes
+* BTL/OpenIB across different subnets [PR #1043]
+* Open SHMEM 1.3 compliance [PR #1042, #1041]
 * OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
   * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file`
 * Score-P integration (won't hit 2.0.0, but will get in 2.x)
