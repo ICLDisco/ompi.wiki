@@ -14,7 +14,7 @@ The following pages are very old and likely completely out of date.  They are re
 * [[Error Messages|ErrorMessages]] How to handle error messages in the Open MPI stack. Also known as OPAL_SOS
 * [[Network Failover Support for IB Networks|HCAFailover]]
 * [[Hierarchical Topology Framework|HiTopo]]
-* [[Cray XE Port|CrayXEPort]]
+* [[Cray XE Port|CrayXEPort_obsolete]]
 * [[Cray XT|CrayXT3_obsolete]]
 * [[Runtime Interposition Project|Runtime_Interposition]] (Code named: Pineapple)
 * [[ORTE Out-of-Band v2.0|OOBv2.0]]
