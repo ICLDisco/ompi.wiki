@@ -94,7 +94,7 @@
          * May want mirroring of tarballs.  Amazon might be able to help, move them to S3.
          * Stutguard still runs their own mirrors, and they bought the .de domains, etc.
     * Mailing lists:
-      * Migrate mailman lists to NMC
+      * Migrate mailman lists to New Mexico Consorcium (NMC)  Also will put on SSL.
       * Freeze old mailing list archives, add to ompi-www git
       * Add old mailing list archives to mail-archive.com
       * Setup new mails to archive to mail-archive.com
