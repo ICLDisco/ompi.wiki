@@ -112,7 +112,7 @@ Generic Git information:
   * [[Release Manager management of bugs|RMManagementOfBugs]] (in general, may be superseded by individual release managers/series requirements)
   * [[How to submit Pull Requests|InitialGitSetup#workflow-for-cherry-pick-model]]
 * [[v1.7 series|Releasev17]]
-* [[v2.0 series|Releasev20]]
+* [[v2.x series|Releasev2x]]
 
 ## Administrative documents
 
