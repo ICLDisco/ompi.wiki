@@ -28,7 +28,7 @@ Must-have Features for 2.0.X
   - [Ticket #419](https://github.com/open-mpi/ompi/issues/419) - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
   - <del> [Ticket #424](https://github.com/open-mpi/ompi/issues/424) - check fortran9X/F08 interface for MPI_IMPROBE (DONE) </del>
   - [Ticket #415](https://github.com/open-mpi/ompi/issues/415), [Ticket #345](https://github.com/open-mpi/ompi/issues/345), [Ticket #388](https://github.com/open-mpi/ompi/issues/388), [Ticket #390](https://github.com/open-mpi/ompi/issues/390) more fortran interface stuff
-* Coverity cleanup (IN PROGRESS, down to ~260)
+* <del> Coverity cleanup (IN PROGRESS, down to ~260) (never ending) </del>
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
