@@ -176,6 +176,16 @@
   * In Jan last year, decided for 1.10, we didn't want this.  but left it open, since we haddn't decided how to handle threads in 2.0.  Nathan did work to remove for 1.10, and then disappeared for 2 months.
   * So cherry picked from 1.10 to master, and then back to 2.x.
   * Current situation is this is done in 1.10, master and 2.x 
+* Continue `--net` `mpirun` CLI option discussion from Feb 2016 meeting
+  * Originally an IBM proposal.
+  * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
+  * We didn't come to any firm conclusions in Feb.
+  * Get rid of BTL/sm, but create an alias to vader.
+  * BTL self should not be possible to compile out, must be staticly linked in.  MCA component required.
+     * removes flexibility in btl code.  PR on master.  coll/self, coll/basic is necessary in most cases.
+     * IBM using it.
+  * Refer to #20 in Feb minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
+  
 
 # Future Days - Minutes stop here.
 
@@ -199,11 +209,6 @@
   * Memory consumption evaluation
   * MTT status
   * PMIx status
-
-* Continue `--net` `mpirun` CLI option discussion from Feb 2016 meeting
-  * Originally an IBM proposal.
-  * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
-  * We didn't come to any firm conclusions in August.
 * OpenMPI non-profit?
 * MPI_Reduce_Local - move into coll framework.
 * Revive btl/openib memalign hooks?
