@@ -116,12 +116,12 @@
       * MTT: new server / cherrypy - doesn't work on hostgator (no longer than 90 sec processes)
       * Jenkins: Java 
       * Amazon's T2 (never sleep the VM, don't oversubscribe many resources, just network and cpu).
-      * needs a aws@lists.open-mpi.org.
+      * needs a aws@lists.open-mpi.org - not archived for username / password.
     * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
       * infrastructure
       * build server
       * nightly
-    * Spend time documenting where everything is / how it is setup
+    * Spend time documenting where everything is / how it is setup - wiki page or google doc, etc.
     * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
       * Gilles submitted a PR: https://github.com/open-mpi/ompi-www/pull/14
     * Possible umbrella non-profit organization
