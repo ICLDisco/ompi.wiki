@@ -29,7 +29,10 @@
          * Was posting request from callback, which was going heavily recursive under load.
       * [[Issue 1966|https://github.com/open-mpi/ompi-release/pull/1966]] - OSHMEM fails without pml/yalla.
          * Need to have members add OSHMEM testing to MTT.  Ralph has it in his .ini, but he turns it off.
+         * looks like dynamic add procs broken in yalla?
       * [[Issue 1875|https://github.com/open-mpi/ompi/issues/1875]] - Pepsc testing MPI_REQUEST_FREE issue.
+* These fixes if they go in this week, on track for shipping next Tuesday.
+
 
 # Future Days - Minutes stop here.
  
