@@ -186,12 +186,19 @@
      * IBM using it.
   * Refer to #20 in Feb minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
      * MPI_T folks want to know what protocol each rank is using.
+  * Some consensus:  Do this in iterations.
+     * Do this in MCA Base Framework.
+     * Each MCA component provides a char ** of "tags"
+     * Each MCA component provides a char ** of qualifier tags also, but all NULL at first iteration.
+     * Each above are const strings using C99 initializers
+     * Example tags discussed are:  infiniband, mxm, verbs, libfabric, shared-memory, xpmem, knem, cma, cico, mach, tcp, usnic, libfabric, ethernet, tofu, gni, portals, ugni, libfabric.
 * MPI_Reduce_local - any reason not in coll framework?
    * No reason.  IBM will PR that transition, and update the man pages also.
 
 
 # Future Days - Minutes stop here.
 
+* Talk about OSHMEM
 * MTT updates / future direction
 * Plans for v2.1.0 release
   * Need community to contribute what they want in v2.1.0
