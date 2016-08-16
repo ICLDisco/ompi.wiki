@@ -108,11 +108,15 @@
     * Contribution agreements
       * Stored in Google Drive under ompiteam@gmail.com (and shared to a few others)
   * Still to-do:
-    * Spend time migrating Jenkins: IU -> Ralph's server
-    * Spend time migrating MTT: IU -> Ralph's server
+    * Spend time migrating Jenkins: IU -> Ralph's server.  Jenkin's is a java process, can run at hostgator.
+    * Spend time migrating MTT: IU -> Ralph's server.
+       * Amazon could help run a server to run this on here.
+       * Amazon has 1 year of funding, for support of a 2x2 'small'.
     * What do we want to do *after* Ralph's server for Jenkins and MTT?
-      * MTT: new server / cherrypy
-      * Jenkins: Java
+      * MTT: new server / cherrypy - doesn't work on hostgator (no longer than 90 sec processes)
+      * Jenkins: Java 
+      * Amazon's T2 (never sleep the VM, don't oversubscribe many resources, just network and cpu).
+      * needs a aws@lists.open-mpi.org.
     * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
       * infrastructure
       * build server
