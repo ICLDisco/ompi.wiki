@@ -145,6 +145,12 @@
       * Probably should create a new contributions@ email address
       * Get rid of snail mail address.
 
+# Tuesday After Lunch
+   * Travis - taking 6 hours to run for each PR.  Is it worth it?
+      * We could check pricing to see if we could get better turn around, but we should take a hard look and see if it's valuable to keep doing.  Perhaps it's not valuable.  Travis is TOO expensive price wise.
+      * Not clear we're getting any value out of it.  Many Devs not even waiting on it.
+         * We get Apple coverage.
+   
 
 # Future Days - Minutes stop here.
 
@@ -154,10 +160,6 @@
 * Plans for v2.1.0 release
   * Need community to contribute what they want in v2.1.0
   * Want to release by end of 2016 at the latest
-* After v2.1.0 release, should we merge from master to the v2.x branch?
-  * Only if there are no backwards compatibility issues (!)
-  * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
-  * Alternatively, we might want to fork and create a new 3.x branch.
 * Present information about IBM Spectrum MPI, processes, etc.
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 
