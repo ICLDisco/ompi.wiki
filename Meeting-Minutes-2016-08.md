@@ -73,6 +73,9 @@
          * when you submit a change, there is no feedback signal that you caused someone problems.
          * We don't test command line options.  Many bugs are combo of command line flags are broken.
          * automate portable tests is difficult.
+   * Setting aside the logistics, do we want the ability to release from master at any time?
+      * A lot less churn if we say " A commit to master is expected NOT to cause a break".
+
 
 # Future Days - Minutes stop here.
  
