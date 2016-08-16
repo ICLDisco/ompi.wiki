@@ -186,6 +186,9 @@
      * IBM using it.
   * Refer to #20 in Feb minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
      * MPI_T folks want to know what protocol each rank is using.
+* MPI_Reduce_local - any reason not in coll framework?
+   * No reason.  IBM will PR that transition, and update the man pages also.
+
 
 # Future Days - Minutes stop here.
 
@@ -209,8 +212,6 @@
   * Memory consumption evaluation
   * MTT status
   * PMIx status
-* OpenMPI non-profit?
-* MPI_Reduce_Local - move into coll framework.
 * Revive btl/openib memalign hooks?
 * Request completion callback and thread safety
 * Discuss appropriate default settings for openib BTL
