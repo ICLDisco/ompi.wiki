@@ -5,7 +5,7 @@ The following pages are very old and likely completely out of date.  They are re
 * [[SVN to Git / GitHub migration notes|GithubMigration]]
 * Specific ports:
   * [[Microsoft Windows|WindowsPort]]
-  * [[Cray XT-3/XT-4|CrayXT3]]
+  * [[Cray XT-3/XT-4|CrayXT3_obsolete]]
 
 # Design Documents
 
