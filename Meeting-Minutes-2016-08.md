@@ -185,7 +185,7 @@
      * removes flexibility in btl code.  PR on master.  coll/self, coll/basic is necessary in most cases.
      * IBM using it.
   * Refer to #20 in Feb minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
-  
+     * MPI_T folks want to know what protocol each rank is using.
 
 # Future Days - Minutes stop here.
 
