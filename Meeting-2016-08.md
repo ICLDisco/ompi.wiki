@@ -18,7 +18,8 @@
       * No need to escort visitors in this area.
 
 # Attendees
-Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:
+Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:  
+
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
 1. Geoffrey Paulsen, IBM
@@ -104,7 +105,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * MTT status
   * PMIx status
 * MCA support as a separate package?
-  * Now that we have multiple projects (PMIx, Warewulf) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
+  * Now that we have multiple projects (PMIx) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
   * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
 * Plans for folding `ompi-release` Github repo back into `ompi` Github repo
   * https://github.com/open-mpi/ompi/issues/1512
@@ -128,3 +129,5 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   - What do we want to track, and how are we going to do that.
   - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
   - https://github.com/open-mpi/mtt/issues/445
+* Symbol versioning
+  - Per request from Debian
