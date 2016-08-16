@@ -167,7 +167,7 @@
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
   * How do we stabilize Jenkins to alleviate all these false positives?
 * PMIx roadmap discussions
-* Thread-safety design
+* Wed - Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
   * Review/define the path forward
