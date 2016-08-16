@@ -158,7 +158,24 @@
    * Interest in separating MCA out, as a separate library, since PMIx has renamed variables.
       * One thing that would be nice, is MCA naming scheme doesn't include project name.
       * PMIx is now using MCA, had to rename MCA symbols to pull it in.  But still some work to complete fix of MCA project naming.
-   
+   * If you have 2 frameworks that are the same name, and two components of the same name, and the same variable.
+      * Right now, if we implement this, it would provide 2 versions of the same value PMIx and OPAL.
+   * MCA parameters, scoping issues, setting locally or globally.
+      * IBM wrote some code to propagate env vars.  orthogonality to MCA_base_envlist and -x.  There's no -gx.
+         * This only works for ssh, not for SLURM, or LSF because those are system setting.
+            * No way to propagate env vars to orteds, but after those are up, then mpirun can send these env vars to remote orteds (launch message, not PMIx).
+         * if read env from file, it will read in MPI_Init. 
+         * srun --export
+      * Would there be any value of having mpirun and orted's being PMIx clients (they are), and PMIX_Set and get the launch messages, and env.
+* Plans for folding `ompi-release` Github repo back into `ompi` Github repo
+  * https://github.com/open-mpi/ompi/issues/1512
+  * Should be 30 minutes of work.
+* (Done) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
+  * See https://github.com/open-mpi/ompi/issues/1902.
+    * The part that Nysal is still looking at is if obj retain/release on intrinsics is worth doing for thread single, since atomic is needed for thread multiple.
+  * In Jan last year, decided for 1.10, we didn't want this.  but left it open, since we haddn't decided how to handle threads in 2.0.  Nathan did work to remove for 1.10, and then disappeared for 2 months.
+  * So cherry picked from 1.10 to master, and then back to 2.x.
+  * Current situation is this is done in 1.10, master and 2.x 
 
 # Future Days - Minutes stop here.
 
@@ -173,7 +190,7 @@
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
   * How do we stabilize Jenkins to alleviate all these false positives?
-* PMIx roadmap discussions
+* Wed - PMIx roadmap discussions
 * Wed - Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
@@ -182,12 +199,7 @@
   * Memory consumption evaluation
   * MTT status
   * PMIx status
-* Plans for folding `ompi-release` Github repo back into `ompi` Github repo
-  * https://github.com/open-mpi/ompi/issues/1512
-* (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
-  * @nysal said he would look at this.
-  * See https://github.com/open-mpi/ompi/issues/1902.
-  * NTH: Already done. We did this in 1.8.x/1.10.x but never committed to updating master.
+
 * Continue `--net` `mpirun` CLI option discussion from Feb 2016 meeting
   * Originally an IBM proposal.
   * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
