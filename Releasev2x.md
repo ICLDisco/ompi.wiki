@@ -59,7 +59,7 @@ Desirable-to-have Features for 2.1
 * platform file for using OFI MTL on Cray XC/KNL
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
-  * usNIC BTL thread safety[PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
+  * usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
 * Mellanox stuff
    * HCOLL datatypes
