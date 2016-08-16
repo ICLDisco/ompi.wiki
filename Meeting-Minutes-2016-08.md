@@ -72,7 +72,7 @@
          * results of testing is unclear.
          * when you submit a change, there is no feedback signal that you caused someone problems.
          * We don't test command line options.  Many bugs are combo of command line flags are broken.
-
+         * automate portable tests is difficult.
 
 # Future Days - Minutes stop here.
  
