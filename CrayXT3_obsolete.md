@@ -1,3 +1,5 @@
+This page is obsolete.  Cray XT systems are no longer supported
+starting with the 2.0.0 release
 
 Open MPI Port to the Cray XT-3 / Cray XT-4 / Sandia Red Storm platform
 =====
