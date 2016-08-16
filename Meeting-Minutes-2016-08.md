@@ -74,7 +74,9 @@
          * We don't test command line options.  Many bugs are combo of command line flags are broken.
          * automate portable tests is difficult.
    * Setting aside the logistics, do we want the ability to release from master at any time?
-      * A lot less churn if we say " A commit to master is expected NOT to cause a break".
+      * A lot less churn if we say "A commit to master is expected NOT to cause a break".
+      * breaking isn't a bad, but breaking without a plan is bad - Brian
+   
 
 
 # Future Days - Minutes stop here.
