@@ -79,7 +79,7 @@ Nice-to-have Features for 2.1
 * OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
 * OFI OSC component (probably will not happen)
 
-Features that are already in master
+Features that are already in master that made it in to v2.0
 -----
 
 * Switch to using OMPI I/O as default
