@@ -91,6 +91,8 @@
       * Install initial LetsEncrypt SSL certificates on www.open-mpi.oreg ($10 each, and last 3 months)
       * Submit CSR to U Michigan for 3-year SSL certificates on www.open-mpi.org (thank you, U. Michigan!)
       * rsync web mirroring method shut down.  Do we need website mirroring anymore?
+         * May want mirroring of tarballs.  Amazon might be able to help, move them to S3.
+         * Stutguard still runs their own mirrors, and they bought the .de domains, etc.
     * Mailing lists:
       * Migrate mailman lists to NMC
       * Freeze old mailing list archives, add to ompi-www git
