@@ -139,6 +139,7 @@
             * Collect money for us, credit card fees are taking out, plus 5% overhead for them.
             * They could own hostgator account or SPI account.
          * They don't want source code or licensing, etc.
+         * Lets Decide in 1month tops.  - Send email in devel-core
     * Update Open MPI contrib agreements
       * Possibly depending on whether we join an umbrella org
       * Probably should create a new contributions@ email address
