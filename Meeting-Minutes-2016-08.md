@@ -21,9 +21,10 @@
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
   * Also update your Schedule A - "people who are approved by your organization to commit".  We can provide the current schedule A if needed.
 * Discussion of Open MPI 2.0.1
-   * Open Items - OB1 striping across BTLs.
-      * Omnipath - want to stripe across all BTLs, faster than vader.
-      * 
+   * Open Items - 
+      * PR 1321 - OB1 striping across BTLs.
+         * Omnipath - want to stripe across all BTLs, faster than vader.
+      * [[PR 1321|https://github.com/open-mpi/ompi-release/pull/1321]]
 
 
 # Future Days - Minutes stop here.
