@@ -33,6 +33,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. Nathan Hjelm, LANL
 1. Sameh Sharkawi, IBM (17 and 18)
 1. Mark Allen, IBM
+1. Josh Ladd, Mellanox
 1. ...please fill in your name here if you're going to attend...
 
 # Topics
