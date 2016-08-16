@@ -82,31 +82,15 @@
    * Can Jenkins trigger post commit instead of after commit?
       * Yes but then it causes others to have to go figure out who caused the issue, and ping them.
 
-
-
-# Future Days - Minutes stop here.
- 
-* Status of v2.0.1 release
-  * Lots of PRs still... 😦 
-* Plans for v2.1.0 release
-  * Need community to contribute what they want in v2.1.0
-  * Want to release by end of 2016 at the latest
-* After v2.1.0 release, should we merge from master to the v2.x branch?
-  * Only if there are no backwards compatibility issues (!)
-  * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
-  * Alternatively, we might want to fork and create a new 3.x branch.
-* Present information about IBM Spectrum MPI, processes, etc.
-   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-* MTT updates / future direction
 * Migration to new cloud services update for website, database, etc.
   * DONE:
     * DNS:
       * All 6 domains transferred to Jeff's GoDaddy account
     * Web site:
       * Migrate www.open-mpi.org to HostGator
-      * Install initial LetsEncrypt SSL certificates on www.open-mpi.oreg
+      * Install initial LetsEncrypt SSL certificates on www.open-mpi.oreg ($10 each, and last 3 months)
       * Submit CSR to U Michigan for 3-year SSL certificates on www.open-mpi.org (thank you, U. Michigan!)
-      * rsync web mirroring method shut down
+      * rsync web mirroring method shut down.  Do we need website mirroring anymore?
     * Mailing lists:
       * Migrate mailman lists to NMC
       * Freeze old mailing list archives, add to ompi-www git
@@ -138,6 +122,23 @@
     * Update Open MPI contrib agreements
       * Possibly depending on whether we join an umbrella org
       * Probably should create a new contributions@ email address
+
+
+# Future Days - Minutes stop here.
+
+* MTT updates / future direction
+* Status of v2.0.1 release
+  * Lots of PRs still... 😦 
+* Plans for v2.1.0 release
+  * Need community to contribute what they want in v2.1.0
+  * Want to release by end of 2016 at the latest
+* After v2.1.0 release, should we merge from master to the v2.x branch?
+  * Only if there are no backwards compatibility issues (!)
+  * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
+  * Alternatively, we might want to fork and create a new 3.x branch.
+* Present information about IBM Spectrum MPI, processes, etc.
+   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
+
 * How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
