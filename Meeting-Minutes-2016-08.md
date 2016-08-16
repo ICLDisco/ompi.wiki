@@ -125,9 +125,24 @@
     * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
       * Gilles submitted a PR: https://github.com/open-mpi/ompi-www/pull/14
     * Possible umbrella non-profit organization
+      * RHC is looking into how to do it.
+      * Not too hard to do under US Law.  Problem is that it has to file quarterly, not hard, but criminal if fails.
+         * Looked at framework organizations that serve open source projects.
+         * SPI [[spi-inc.org/projects/]] contacted RHC back.
+         * They do this at no cost, or meeting costs.
+         * Ask if they'll consider, they have a meeting, and decide if we fit their interests.
+         * then they invite, and we have to accept.
+         * We would name a lead rep to their non-profit company, attend their board, but not a member.
+         * Certain things come up that they need help with.
+            * Could transfer domains to them, they they "own" them. 
+            * Soft assets like that (domain registrations) they will take, but they prefer NO hard assets.
+            * Collect money for us, credit card fees are taking out, plus 5% overhead for them.
+            * They could own hostgator account or SPI account.
+         * They don't want source code or licensing, etc.
     * Update Open MPI contrib agreements
       * Possibly depending on whether we join an umbrella org
       * Probably should create a new contributions@ email address
+      * Get rid of snail mail address.
 
 
 # Future Days - Minutes stop here.
