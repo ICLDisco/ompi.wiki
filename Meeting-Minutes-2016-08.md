@@ -60,6 +60,9 @@
       1. fork or merge master for v2.2.x or v3.0.0?  - Need to UNDERSTAND diff of master.
          * Are there things in master needed for Coral?
          * Debugger held a meeting to go with PMIX for nex-gen debuggers.
+   * Timing - if we had predictable 6 month branches from master, could keep master from diverging too much.
+      * More feature branches so other community members could get access to this.
+
 
 # Future Days - Minutes stop here.
  
