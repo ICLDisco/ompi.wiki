@@ -146,11 +146,19 @@
       * Get rid of snail mail address.
 
 # Tuesday After Lunch
-   * Travis - taking 6 hours to run for each PR.  Is it worth it?
-      * We could check pricing to see if we could get better turn around, but we should take a hard look and see if it's valuable to keep doing.  Perhaps it's not valuable.  Travis is TOO expensive price wise.
-      * Not clear we're getting any value out of it.  Many Devs not even waiting on it.
-         * We get Apple coverage, but perhaps can get that elsewhere?
-   
+* Travis - taking 6 hours to run for each PR.  Is it worth it?
+   * We could check pricing to see if we could get better turn around, but we should take a hard look and see if it's valuable to keep doing.  Perhaps it's not valuable.  Travis is TOO expensive price wise.
+   * Not clear we're getting any value out of it.  Many Devs not even waiting on it.
+      * We get Apple coverage, but perhaps can get that elsewhere?
+* MCA support as a separate package?
+  * Now that we have multiple projects (PMIx) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
+  * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx.
+   * What if there are different libraries?  What if at different versions?
+      * Need to GNu library version them.
+   * Interest in separating MCA out, as a separate library, since PMIx has renamed variables.
+      * One thing that would be nice, is MCA naming scheme doesn't include project name.
+      * PMIx is now using MCA, had to rename MCA symbols to pull it in.  But still some work to complete fix of MCA project naming.
+
    
 
 # Future Days - Minutes stop here.
@@ -175,9 +183,6 @@
   * Memory consumption evaluation
   * MTT status
   * PMIx status
-* MCA support as a separate package?
-  * Now that we have multiple projects (PMIx) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
-  * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
 * Plans for folding `ompi-release` Github repo back into `ompi` Github repo
   * https://github.com/open-mpi/ompi/issues/1512
 * (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
