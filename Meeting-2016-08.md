@@ -118,7 +118,6 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * Originally an IBM proposal.
   * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
   * We didn't come to any firm conclusions in August.
-* OpenMPI non-profit?
 * MPI_Reduce_Local - move into coll framework.
 * Revive btl/openib memalign hooks?
 * Request completion callback and thread safety
@@ -132,3 +131,4 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   - https://github.com/open-mpi/mtt/issues/445
 * Symbol versioning
   - Per request from Debian
+* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
