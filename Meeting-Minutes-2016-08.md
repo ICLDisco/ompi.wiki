@@ -53,11 +53,11 @@
    * No on really wants to do merge... So probably
    * Another idea - do 'faster releases'
    * TIMELINE
-      1) 2.0.1
-      1) merge repos
-      1) branch for 2.0.2
-      1) 2.1.0
-      1) fork or merge master for v2.2.x or v3.0.0?  - Need to UNDERSTAND diff of master.
+      1. 2.0.1
+      1. merge repos
+      1. branch for 2.0.2
+      1. 2.1.0
+      1. fork or merge master for v2.2.x or v3.0.0?  - Need to UNDERSTAND diff of master.
          * Are there things in master needed for Coral?
          * Debugger held a meeting to go with PMIX for nex-gen debuggers.
 
