@@ -128,7 +128,7 @@
       * RHC is looking into how to do it.
       * Not too hard to do under US Law.  Problem is that it has to file quarterly, not hard, but criminal if fails.
          * Looked at framework organizations that serve open source projects.
-         * SPI [[spi-inc.org/projects/]] contacted RHC back.
+         * SPI (spi-inc.org/projects/) contacted RHC back.
          * They do this at no cost, or meeting costs.
          * Ask if they'll consider, they have a meeting, and decide if we fit their interests.
          * then they invite, and we have to accept.
