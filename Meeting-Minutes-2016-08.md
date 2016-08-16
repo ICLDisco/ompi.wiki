@@ -66,6 +66,8 @@
       * Problems with this is that jenkins testing is that signal to noise ratio is difficult.
          * Anyone can add testing.  Much of this is coming out of "allowing anyone to test for us".
       * MTT report - a lot of failures is cluster issues, not source issues.
+      * Carrot and stick - Venders have interest in certain things working, but no pain if their cluster setup is failing.
+
 
 # Future Days - Minutes stop here.
  
