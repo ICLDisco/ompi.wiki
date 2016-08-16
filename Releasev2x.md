@@ -59,12 +59,12 @@ Desirable-to-have Features for 2.1
 * platform file for using OFI MTL on Cray XC/KNL
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
-  * usNIC BTL thread safety[PR #1233]
+  * usNIC BTL thread safety[PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
 * Mellanox stuff
    * HCOLL datatypes
-* BTL/OpenIB across different subnets [PR #1043]
-* Open SHMEM 1.3 compliance [PR #1042, #1041]
+* BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
+* Open SHMEM 1.3 compliance [PR #1041](https://github.com/open-mpi/ompi-release/pull/1041) and [PR #1042](https://github.com/open-mpi/ompi-release/pull/1042)
 * OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
   * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file`
 * Score-P integration (won't hit 2.0.0, but will get in 2.x)
