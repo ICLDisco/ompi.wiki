@@ -22,7 +22,8 @@
   * Also update your Schedule A - "people who are approved by your organization to commit".  We can provide the current schedule A if needed.
 * Discussion of Open MPI 2.0.1
    * Open Items - 
-      * [[PR 1318|https://github.com/open-mpi/ompi-release/pull/1318]] - OB1 striping across BTLs.
+      * [[PR 1318|https://github.com/open-mpi/ompi-release/pull/1318]] - if ssh agent hasn't been given, then check for qrsh and friends.
+         * OB1 striping across BTLs.
          * Omnipath - want to stripe across all BTLs, faster than vader.
       * [[PR 1321|https://github.com/open-mpi/ompi-release/pull/1321]] - v2.x osc/pt2pt fixes
          * Was posting request from callback, which was going heavily recursive under load.
