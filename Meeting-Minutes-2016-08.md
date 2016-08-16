@@ -27,6 +27,7 @@
       * [[PR 1321|https://github.com/open-mpi/ompi-release/pull/1321]] - v2.x osc/pt2pt fixes
          * Was posting request from callback, which was going heavily recursive under load.
       * [[PR 1966|https://github.com/open-mpi/ompi-release/pull/1966]] - OSHMEM fails without pml/yalla.
+         * Need to have members add OSHMEM testing to MTT.  Ralph has it in his .ini, but he turns it off.
 
 # Future Days - Minutes stop here.
  
