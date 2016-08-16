@@ -158,10 +158,9 @@
 * Plans for v2.1.0 release
   * Need community to contribute what they want in v2.1.0
   * Want to release by end of 2016 at the latest
-* Present information about IBM Spectrum MPI, processes, etc.
+* Wed - Present information about IBM Spectrum MPI, processes, etc.
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-
-* How to help alleviate "drowning in CI data" syndrome?
+* Wed - How to help alleviate "drowning in CI data" syndrome?
   * One example: https://github.com/open-mpi/ompi/pull/1801
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
