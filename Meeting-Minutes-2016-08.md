@@ -149,7 +149,8 @@
    * Travis - taking 6 hours to run for each PR.  Is it worth it?
       * We could check pricing to see if we could get better turn around, but we should take a hard look and see if it's valuable to keep doing.  Perhaps it's not valuable.  Travis is TOO expensive price wise.
       * Not clear we're getting any value out of it.  Many Devs not even waiting on it.
-         * We get Apple coverage.
+         * We get Apple coverage, but perhaps can get that elsewhere?
+   
    
 
 # Future Days - Minutes stop here.
