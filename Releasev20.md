@@ -1,3 +1,4 @@
+
 Notes for the v2.X series
 =====
 
@@ -6,53 +7,53 @@ Estimated timeline
 
 * June '15 master branched to 2.0.0
 
-Must-have Features for 2.0.0
+Must-have Features for 2.0.X
 -----
 
 * Thread safety (MPI_THREAD_MULTIPLE) support
-  - need to verify which BTLs are thread safe (via testing vs stating)
+  - <del> need to verify which BTLs are thread safe (via testing vs stating) (DONE) </del>
   - need more testing (non-blocking collectives, one-sided, MPI I/O, etc.)
-  - need to document what is not thread safe
+  - <del> need to document what is not thread safe (DONE) </del>
   - performance improvements when using MPI_THREAD_MULTIPLE (i.e., TEST/WAIT improvements) - may wait for a publication before committing
 * [MPI-3.1 Compliance](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - [Ticket #349](https://github.com/open-mpi/ompi/issues/349) (MPI_Aint_add) - 2.0.X candidate
-  - [Ticket #369](https://github.com/open-mpi/ompi/issues/369) (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe
-  - <del>[Ticket #273](https://github.com/open-mpi/ompi/issues/273) (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component. </del>
-  - [Ticket #404](https://github.com/open-mpi/ompi/issues/404) (MPI_Aint_diff) - 2.0.X candidate
-  - [Ticket #357](https://github.com/open-mpi/ompi/issues/357) (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models)
+  - <del>[Ticket #349](https://github.com/open-mpi/ompi/issues/349) (MPI_Aint_add) - 2.0.X candidate (DONE) </del>
+  - <del> [Ticket #369](https://github.com/open-mpi/ompi/issues/369) (same_disp_info key for MPI_Win_create) - 2.0.X candidate, maybe (DONE) </del>
+  - <del> [Ticket #273](https://github.com/open-mpi/ompi/issues/273) (non blocking coll I/O, non trivial). This is dependent on moving libnbc core out of libnbc component. (DONE) </del>
+  - <del> [Ticket #404](https://github.com/open-mpi/ompi/issues/404) (MPI_Aint_diff) - 2.0.X candidate (DONE) </del>
+  - <del> [Ticket #357](https://github.com/open-mpi/ompi/issues/357) (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models) (DONE) </del>
 * [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
   - [Ticket #438](https://github.com/open-mpi/ompi/issues/438),  MPI_WIN_BASE attribute for shared memory windows
   - [Ticket #437](https://github.com/open-mpi/ompi/issues/437), [Ticket #434](https://github.com/open-mpi/ompi/issues/434), [Ticket #435](https://github.com/open-mpi/ompi/issues/435) - active target sync for shared memory  - need to check that OMPI is okay with this one?
   - [Ticket #428](https://github.com/open-mpi/ompi/issues/428) - non-profile-able mpi routines
   - [Ticket #419](https://github.com/open-mpi/ompi/issues/419) - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
-  - <del> [Ticket #424](https://github.com/open-mpi/ompi/issues/424) - check fortran9X/F08 interface for MPI_IMPROBE</del>
+  - <del> [Ticket #424](https://github.com/open-mpi/ompi/issues/424) - check fortran9X/F08 interface for MPI_IMPROBE (DONE) </del>
   - [Ticket #415](https://github.com/open-mpi/ompi/issues/415), [Ticket #345](https://github.com/open-mpi/ompi/issues/345), [Ticket #388](https://github.com/open-mpi/ompi/issues/388), [Ticket #390](https://github.com/open-mpi/ompi/issues/390) more fortran interface stuff
 * Coverity cleanup (IN PROGRESS, down to ~260)
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
-* <del>Fix Java bindings garbage collection issues (DONE) </del>
-* Hwloc 1.11 final
+* <del> Fix Java bindings garbage collection issues (DONE) </del>
+* <del> Hwloc 1.11.3 final (DONE) </del>
 * CUDA extension (to add MPIX_CUDA_IS_AWESOME to `mpi.h`) and MPI_T Cvar for run-time query of whether CUDA is supported in this OMPI
+* <del> Add MPI 3 features to Java bindings (DONE) </del>
 
-Must-have Features for the 2.X Series
+Must-have Features for the 2.1 Series
 -----
 
-* PMIx (2.0) integration for 2.1.X
+* PMIx 2.0 integration
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
-* <del>Multi-rail performance in OB1?  What happened? WONT FIX</del>
-* TCP latency went up.  What happened?  Maybe in 2.x series sometime... (IBM)
+* <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
+* TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (IBM)
 * <del>Support for thread-based asynchronous progress for BTLs (anyone working on this now?) </del>
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
-* Consolidation of event-based progress threads to `opal_progress_thread`
 
-Desirable-to-have Features for 2.X (vendor specific)
+Desirable-to-have Features for 2.1 (vendor specific)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
-* switch to using libfabric MTL on Cray XC
+* switch to using OFI MTL on Cray XC/KNL
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
@@ -60,7 +61,7 @@ Desirable-to-have Features for 2.X (vendor specific)
 * ...whatever else others add here...
 
 
-Nice-to-have Features
+Nice-to-have Features for 2.1
 -----
 
 * OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
@@ -74,8 +75,9 @@ Nice-to-have Features
   - endpoints proposal
   - ULFM (as of June 2015, Ralph/George are coordinating so that ORTE can give ULFM what it needs)
   - MPI T extensions
-* Add MPI 3 features to Java bindings
-  * Some have been done; Howard/LANL is adding the rest
+* Better interop with OpenMP 4 placement - esp. for nested OMP parallelism
+* OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
+* OFI OSC component (probably will not happen)
 
 Features that are already in master
 -----
@@ -87,7 +89,7 @@ Features that are already in master
 Terminating support
 -----
 * <del>Cray XT legacy items (ESS alps component, etc.) (DONE - although new ess/alps for Cray XE/XC) </del>
-* <del>MX BTL </del>
+* <del>MX BTL (DONE) </del>
 * What other BTLs to delete? SCIF?
 * <del> Clean up README (DONE) </del>
 * <del>Delete coll hierarch component</del>
@@ -102,6 +104,21 @@ Testing
   - More thread safety tests - non blocking collectives, etc.
   - <del> OMPI I/O tests, refresh from HDF group? (DONE) </del>
 
+
+Stale code check - Opal
+-----
+
+!INCLUDE "opal_mca_owner.md"
+
+Stale code check - ORTE
+-----
+
+!INCLUDE "orte_mca_owner.md"
+
+Stale code check - OMPI
+-----
+
+!INCLUDE "ompi_mca_owner.md"
 
 Stale code check - Opal
 -----
