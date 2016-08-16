@@ -67,6 +67,7 @@
          * Anyone can add testing.  Much of this is coming out of "allowing anyone to test for us".
       * MTT report - a lot of failures is cluster issues, not source issues.
       * Carrot and stick - Venders have interest in certain things working, but no pain if their cluster setup is failing.
+      * Idea - Server side turn off vendor's failing jenkins due to cluster issues?
 
 
 # Future Days - Minutes stop here.
