@@ -79,7 +79,8 @@
    * Josh is willing to lead the discussion about future testing effort.
       * good to talk about what we want, and how do we get there.
       * everyone wants the large mastrix tested, but each member doesn't have to cover it all.
-
+   * Can jenkins trigger post commit instead of after commit?
+      * Yes but then it causes others to have to go figure out who caused the issue, and ping them.
 
 # Future Days - Minutes stop here.
  
