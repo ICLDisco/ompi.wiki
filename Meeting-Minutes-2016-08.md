@@ -62,7 +62,10 @@
          * Debugger held a meeting to go with PMIX for nex-gen debuggers.
    * Timing - if we had predictable 6 month branches from master, could keep master from diverging too much.
       * More feature branches so other community members could get access to this.
-
+   * Would like to get to place where can branch from master any day.
+      * Problems with this is that jenkins testing is that signal to noise ratio is difficult.
+         * Anyone can add testing.  Much of this is coming out of "allowing anyone to test for us".
+      * MTT report - a lot of failures is cluster issues, not source issues.
 
 # Future Days - Minutes stop here.
  
