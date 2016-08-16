@@ -9,12 +9,12 @@
 1. Shinji Sumimoto, Fujitsu
 1. Brian Barrett, Amazon Web Services
 1. Nathan Hjelm, LANL
+1. Mark Allen, IBM
+
 ----
 1. George Bosilca, UTK (17 and 18)
 1. Edgar Gabriel, UHouston
 1. Sameh Sharkawi, IBM (17 and 18)
-1. Mark Allen, IBM
-
 
 # Tuesday 9am
 * Annual git committer audit
