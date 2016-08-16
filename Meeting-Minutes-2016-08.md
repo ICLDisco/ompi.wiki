@@ -198,6 +198,7 @@
 
 # Future Days - Minutes stop here.
 
+* Slack for developer communication?
 * Talk about OSHMEM
 * MTT updates / future direction
 * Plans for v2.1.0 release
