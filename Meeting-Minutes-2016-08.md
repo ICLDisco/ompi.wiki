@@ -15,9 +15,17 @@
 1. Sameh Sharkawi, IBM (17 and 18)
 1. Mark Allen, IBM
 
-# Topics
+
+# Tuesday 9am
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
+  * Also update your Schedule A - "people who are approved by your organization to commit".  We can provide the current schedule A if needed.
+* Discussion of Open MPI 2.0.1
+   * Open Items - OB1 striping across BTLs.
+
+
+# Future Days - Minutes stop here.
+ 
 * Status of v2.0.1 release
   * Lots of PRs still... 😦 
 * Plans for v2.1.0 release
