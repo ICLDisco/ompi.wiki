@@ -76,7 +76,9 @@
    * Setting aside the logistics, do we want the ability to release from master at any time?
       * A lot less churn if we say "A commit to master is expected NOT to cause a break".
       * breaking isn't a bad, but breaking without a plan is bad - Brian
-   
+   * Josh is willing to lead the discussion about future testing effort.
+      * good to talk about what we want, and how do we get there.
+      * everyone wants the large mastrix tested, but each member doesn't have to cover it all.
 
 
 # Future Days - Minutes stop here.
