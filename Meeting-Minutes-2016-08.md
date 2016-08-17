@@ -194,7 +194,13 @@
      * Example tags discussed are:  infiniband, mxm, verbs, libfabric, shared-memory, xpmem, knem, cma, cico, mach, tcp, usnic, libfabric, ethernet, tofu, gni, portals, ugni, libfabric.
 * MPI_Reduce_local - any reason not in coll framework?
    * No reason.  IBM will PR that transition, and update the man pages also.
-
+Symbol versioning
+* Per request from Debian: https://github.com/open-mpi/ompi/pull/1955
+   1. Symbol visibility. Per his PR, it looks like we're leaking a lot of symbols that do not need to be public. .so version numberinf for MPI and OSHMEM libraries. We have made promises about this; we just need to honor those promises.
+   1. Symbol versioning can fix the visibility problem, but that's really a side effect. We should just fix the visibility issue with proper use of DECLSPEC.
+      * Per the MPI spec, we don't need to version the MPI API calls (because the MPI Forum will not break APIs)
+      * Will it help to version things like MPI_Comm? (e.g., if we grow the size of the communicator struct)
+        
 
 # Future Days - Minutes stop here.
 
@@ -236,23 +242,7 @@
     https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
     https://github.com/open-mpi/mtt/issues/445
 
-Symbol versioning
 
-    Per request from Debian: https://github.com/open-mpi/ompi/pull/1955
-    There's 3 issues:
-        Symbol visibility. Per his PR, it looks like we're leaking a lot of symbols that do not need to be public.
-        .so version numberinf for MPI and OSHMEM libraries. We have made promises about this; we just need to honor those promises.
-        Symbol versioning.
-            Symbol versioning can fix the visibility problem, but that's really a side effect. We should just fix the visibility issue with proper use of DECLSPEC.
-            Per the MPI spec, we don't need to version the MPI API calls (because the MPI Forum will not break APIs)
-            Will it help to version things like MPI_Comm? (e.g., if we grow the size of the communicator struct)
-    Fallout from this discussion: should we return to a single library so that the ORTE and OPAL symbols will not be exposed to users?
-        We have flip-flopped on 1 vs. 3 librarys multiple times.
-        From Feb 2016 meeting notes:
-            Beginning of the project: there was just libmpi. Later, it was split into projects, and then the project libraries. Later, the build was unified back into libmpi again.
-            In Dec 2012 (here's the commit), we split the build back into 3 libraries. The commit message cites discussion at the Dec 2012 Open MPI dev meeting -- but there's unfortunately no clues as to the rationale why this was done in the wiki notes. Was it just because we developers like having 3 smaller libraries? Or is there some deeper technical issue? Neither Ralph nor Jeff remembers. :frowning:
-            Rationale for bringing this up again: when upstream projects are trying to link against portions of our project, and then also support apps that link against all of it, we run into conflicts (e.g., the ORTE being used by the upstream project may be different than the one being used by the OMPI installation). Slurping it all up into one library -- and making only the MPI API be visible -- would resolve the problem. ...but we cannot recall if there are undesirable side-effects.
-            No issue with recombining libraries, need to look closer at whether ORTE/OPAL symbols still need to be public
 
 What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
 
