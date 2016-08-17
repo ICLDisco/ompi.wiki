@@ -21,7 +21,10 @@ On Wednesday and Thursday:
 # Tuesday 9am
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
+     * Asked everyone to update Wed afternoon.
   * Also update your Schedule A - "people who are approved by your organization to commit".  We can provide the current schedule A if needed.
+     * Discussed Wednesday Afternoon.
+     * In shared google doc, Jeff, Howard, and Ralph all have access.
 * Discussion of Open MPI 2.0.1
    * Open Items - 
       * [[PR 1318|https://github.com/open-mpi/ompi-release/pull/1318]] - if ssh agent hasn't been given, then check for qrsh and friends.
