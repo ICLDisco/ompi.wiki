@@ -197,10 +197,13 @@
 Symbol versioning
 * Per request from Debian: https://github.com/open-mpi/ompi/pull/1955
    1. Symbol visibility. Per his PR, it looks like we're leaking a lot of symbols that do not need to be public. .so version numberinf for MPI and OSHMEM libraries. We have made promises about this; we just need to honor those promises.
+      * Yes we should clean up our visible symbols to be properly prefixed.
    1. Symbol versioning can fix the visibility problem, but that's really a side effect. We should just fix the visibility issue with proper use of DECLSPEC.
       * Per the MPI spec, we don't need to version the MPI API calls (because the MPI Forum will not break APIs)
       * Will it help to version things like MPI_Comm? (e.g., if we grow the size of the communicator struct)
-        
+      * We decided NO for now, but will go back to fedora and other re-packagers and see if symbol versioning would HELP them alot, and reconsider if they say yes.
+   1. Combining libmpi liborte, libopal:
+      * dynamic you just want to link against libmpi, and static you MUST have all libs on link line.
 
 # Future Days - Minutes stop here.
 
