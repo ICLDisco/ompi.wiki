@@ -69,10 +69,10 @@ Desirable-to-have Features for 2.1
 * usNIC stuff
   * <del>conversion to libfabric (DONE)</del>
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
-* Mellanox stuff
+* Mellanox stuff (see above)
 * <del> OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
   * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file` (MOVED TO 3.x) </del>
-* Score-P integration (won't hit 2.0.0, but will get in 2.x)
+* <del> Score-P integration (won't hit 2.0.0, but will get in 2.x) (MOVED TO 3.x) </del>
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * Memkind support both for MPI_Alloc_mem and Open MPI internal
   * ***No current owner at Intel for Memkind***
@@ -85,6 +85,7 @@ Desirable-to-have Features for 2.1
 * OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
 * OFI OSC component (probably will not happen)
 * Issue with pipelined algorithms in collectives don't comply with MPI standard (placeholder) see [Issue #1763] (https://github.com/open-mpi/ompi/issues/1763)
+* Configury enhancements for modified library names, sonames, etc. (IBM)
 
 Features that are already in master that made it in to v2.0
 -----
