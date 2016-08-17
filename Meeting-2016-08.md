@@ -103,7 +103,13 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
   * Alternatively, we might want to fork and create a new 3.x branch.
   * **From the meeting:**
-    * Long discussion.  There seems to be two issues:
+    * Long discussion.  There seems to be two questions:
+      1. What to call the release after v2.1.x: v2.2.x or v3.x (i.e., whether there are backwards compatibility issues or not)
+      1. Whether to merge `master` into the `v2.x` branch or fork into a new branch (regardless of whether the next release is v2.2.x or v3.x)
+    * The consensus seems to be that we *think* (but we don't know for sure because no one has systematically analyzed) there is both:
+      1. A huge amount of code drift from master to v2.x such that a merge may generate tons of conflicts
+      1. A bunch of backwards-incompatible changes (e.g., MCA vars and CLI params)
+    * Meaning: we *think* the next release should be v3.x and it should be a fork from master
 
 * Migration to new cloud services update for website, database, etc.
   * DONE:
