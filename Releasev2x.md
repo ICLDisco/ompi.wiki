@@ -70,8 +70,8 @@ Desirable-to-have Features for 2.1
   * <del>conversion to libfabric (DONE)</del>
 * <del>simplified verbs BTL for iWarp? (NOT GOING TO HAPPEN)</del>
 * Mellanox stuff
-* OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
-  * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file`
+* <del> OMPI commands (mpirun, orte_info, etc.): deprecate all single-dash options except for the sacrosanct ones (-np, etc.).  Print a stderr warning for all the deprecated options.
+  * Note that MPI-3.1 8.8 `mpiexec` mentions: `-soft`, `-host`, `-arch`, `-wdir`, `-path`, `-file` (MOVED TO 3.x) </del>
 * Score-P integration (won't hit 2.0.0, but will get in 2.x)
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * Memkind support both for MPI_Alloc_mem and Open MPI internal
