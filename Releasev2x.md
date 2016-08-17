@@ -61,6 +61,7 @@ Must-have Features for the 2.1 Series
 * New coll tuned component (UTK)
 * Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM, UH)
+* Configury enhancements for modified library names, sonames, etc. (IBM)
 
 Desirable-to-have Features for 2.1
 ----
@@ -86,7 +87,6 @@ Desirable-to-have Features for 2.1
 * OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
 * OFI OSC component (probably will not happen)
 * Issue with pipelined algorithms in collectives don't comply with MPI standard (placeholder) see [Issue #1763] (https://github.com/open-mpi/ompi/issues/1763)
-* Configury enhancements for modified library names, sonames, etc. (IBM)
 * multi-target configury
   - install of both thread safe/thread single with a single configure option
 
