@@ -58,6 +58,8 @@ Must-have Features for the 2.1 Series
 * HCOLL datatypes
 * usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
 * Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
+* New coll tuned component (UTK)
+* Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 
 Desirable-to-have Features for 2.1
 ----
@@ -82,6 +84,7 @@ Desirable-to-have Features for 2.1
 * Better interop with OpenMP 4 placement - esp. for nested OMP parallelism
 * OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
 * OFI OSC component (probably will not happen)
+* Issue with pipelined algorithms in collectives don't comply with MPI standard (placeholder) see [Issue #1763] (https://github.com/open-mpi/ompi/issues/1763)
 
 Features that are already in master that made it in to v2.0
 -----
