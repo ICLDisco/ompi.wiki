@@ -52,7 +52,6 @@ Must-have Features for the 2.1 Series
 * Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
 * Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317)
-* Awesome bug fixes from IBM
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
 * <del>Support for thread-based asynchronous progress for BTLs (DONE) </del>
@@ -62,6 +61,7 @@ Must-have Features for the 2.1 Series
 Desirable-to-have Features for 2.1 (but may go in to a 2.2)
 ----
 
+* Awesome bug fixes from IBM
 * direct AMO support in OSC/RDMA (compartmentalized) - partially in master
 * TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
 * better CUDA support (UTK/Nvidia working on this, BTL, ob1 specific, follow-on for a collectives)
