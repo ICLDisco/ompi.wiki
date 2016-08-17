@@ -211,6 +211,39 @@ Symbol versioning
    * George used for a while, and fell off.
    * Community decided on No.  just use devel email list.
 * Wed - PMIx roadmap discussions
+   * Roadmap changed in last few weeks.
+   * 1.1.3 - 1/2016
+   * 1.1.4 - 6/2016
+   * 1.1.5 - 8/2016
+   * 2.0.0 - 10/2016 - Shared memory data-store enabled - footprint benefit, and speed in high PPN.
+      * Normally when you put data into PMIx and then do a PMIx_Fence, data gets pushed out to all Daemons.
+      * if want data from all data on other nodes, that's a message from each local process for every remote process, from each process on the node.
+      * Instead, now shared memory will check the shared memory, instead 
+      * Portals, TCP with static, no modex.
+      * Is the fence needed in Open MPI, now that we have dynamic add procs? 
+         * Today it's there by default, but MCA param to disable.
+         * with sparce connectivity, this is a benefit, but with full connectivity, it's horrible.
+      * If you set Direct Modex, we don't do a fence at all, just happens in the background.
+      * More work to be done.  Now we have the tools, but need to figure out how to use them.
+   * 3.0.0 - Tool support, debugger support, data logging, cross-version support.
+   * Launch scaling
+      * Input requested, where are we now at scale?  
+      * Open MPI still needs work.
+         * Pushing all info regardless - need to add logic to only push if needed.
+         * Investigate need for RTE barriers - MPI_Init, MPI_Finalize.
+         * Work with Networks to eliminate ModeX.
+   * Advanced tool support
+      * Debugger connect and initial spawn
+         * Support for co-located daemon spawn/wireup.
+      * Query proctable and stat info
+         * any supported info can be requested.
+      * Added partners
+         * MRNet - Totalview depends on.
+      * MPI Debugger WG.
+   * Data logging
+   * Why not standardize the key?  Like hostname.
+   * Any info on how much info we exchange?
+      * 2 process, just TCP - 45KB.  WOW!
 
 
 # Future Days - Minutes stop here.
