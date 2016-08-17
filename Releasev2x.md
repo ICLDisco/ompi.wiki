@@ -50,26 +50,20 @@ Must-have Features for the 2.1 Series
 * usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
 * Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
 * Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
+* direct AMO support in OSC/RDMA (compartmentalized) - partially in master
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
 * <del>Support for thread-based asynchronous progress for BTLs (DONE) </del>
 * <del> Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project) (kind of DONE, not otopo) </del>
 
-* TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
-
 Desirable-to-have Features for 2.1 (but may go in to a 2.2)
 ----
 
+* TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
 * better CUDA support (UTK/Nvidia working on this, BTL, ob1 specific, follow-on for a collectives)
-* direct AMO support in OSC/RDMA (compartmentalized) - partially in master
 * MPI I/O support MPI_THREAD_MULTIPLE (IBM, UH)
-* BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
-* HCOLL datatypes - already in master
-* usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
-* Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
 * New coll tuned component (UTK)
-* Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM, UH)
 * Configury enhancements for modified library names, sonames, etc. (IBM)
 
