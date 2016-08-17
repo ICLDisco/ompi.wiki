@@ -106,6 +106,8 @@
 
 --- Wednesday ----
 
+* What do we want / need in v2.1.0
+   * Taking minutes here [[Meeting-2016-02-Minutes-v2.1-Talk]]
 * PMI-x 
    * Two barriers to eliminate.  One at beggining of Finalize - can't get rid of now.
    * One at end of MPI_Init.
