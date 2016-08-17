@@ -209,6 +209,7 @@ Symbol versioning
 * Slack for developer communication?
    * Josh used, and kinda nice.
    * George used for a while, and fell off.
+   * Community decided on No.  just use devel email list.
 
 
 # Future Days - Minutes stop here.
