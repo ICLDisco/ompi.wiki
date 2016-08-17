@@ -79,9 +79,9 @@ Desirable-to-have Features for 2.1
   * ***No current owner at Intel for Memkind***
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
-  - endpoints proposal
-  - ULFM (as of June 2015, Ralph/George are coordinating so that ORTE can give ULFM what it needs)
-  - MPI T extensions
+  - <del> endpoints proposal (3.0 or later) </del>
+  - <del> ULFM (as of June 2015, Ralph/George are coordinating so that ORTE can give ULFM what it needs) (Not for 2.1) </del>
+  - <del> MPI T extensions - event stuff to replace Peruse (3.0) </del>
 * Better interop with OpenMP 4 placement - esp. for nested OMP parallelism
 * OFI MTL support MPI_THREAD_MULTIPLE - may already be thread safe
 * OFI OSC component (probably will not happen)
