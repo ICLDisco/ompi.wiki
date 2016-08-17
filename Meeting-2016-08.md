@@ -201,3 +201,8 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
     * The OMPI Way to do this is with a framework / component
     * Seems like overkill to have a new framework just for this one MPI function
     * So it seems ok to add it to the coll framework
+
+Presentation Material
+-----
+
+* [Fujitsu Status](https://github.com/open-mpi/ompi/wiki/Meeting-2016-08-attachments/Fujitsu-OMPI-Dev-Meeting-2016-Aug.pdf)
