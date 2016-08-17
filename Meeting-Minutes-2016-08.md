@@ -210,6 +210,7 @@ Symbol versioning
    * Josh used, and kinda nice.
    * George used for a while, and fell off.
    * Community decided on No.  just use devel email list.
+* Wed - PMIx roadmap discussions
 
 
 # Future Days - Minutes stop here.
@@ -217,9 +218,6 @@ Symbol versioning
 
 * Talk about OSHMEM
 * MTT updates / future direction
-* Plans for v2.1.0 release
-  * Need community to contribute what they want in v2.1.0
-  * Want to release by end of 2016 at the latest
 * Wed - Present information about IBM Spectrum MPI, processes, etc.
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
 * Wed - How to help alleviate "drowning in CI data" syndrome?
@@ -227,7 +225,6 @@ Symbol versioning
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
   * How do we stabilize Jenkins to alleviate all these false positives?
-* Wed - PMIx roadmap discussions
 * Wed - Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
