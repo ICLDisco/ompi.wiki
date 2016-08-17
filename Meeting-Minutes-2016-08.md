@@ -289,7 +289,12 @@ Symbol versioning
   * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
   * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
   * How do we stabilize Jenkins to alleviate all these false positives?
-
+* IBM gave demo on Spectrum MPI v10.1
+   * http://www-03.ibm.com/systems/spectrum-computing/products/mpi/
+* Fujitsu gave status presentation.
+  * Memory consumption evaluation
+  * MTT status
+  * PMIx status
 
 
 # Future Days - Minutes stop here.
@@ -303,27 +308,14 @@ Symbol versioning
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
   * Review/define the path forward
-* Fujitsu status
-  * Memory consumption evaluation
-  * MTT status
-  * PMIx status
 * Revive btl/openib memalign hooks?
 * Request completion callback and thread safety
 * Discuss appropriate default settings for openib BTL
   * Email thread on performance conflicts between RMA/openib and SM/Vader
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
-* Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
 * Performance Regression tracking
   - What do we want to track, and how are we going to do that.
   - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
   - https://github.com/open-mpi/mtt/issues/445
-* Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
-* Performance Regression tracking
-    What do we want to track, and how are we going to do that.
-    https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
-    https://github.com/open-mpi/mtt/issues/445
-
-
-
-What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
+* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
 
