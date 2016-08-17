@@ -60,7 +60,7 @@ Must-have Features for the 2.1 Series
 * Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
 * New coll tuned component (UTK)
 * Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
-* Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM)
+* Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM, UH)
 
 Desirable-to-have Features for 2.1
 ----
