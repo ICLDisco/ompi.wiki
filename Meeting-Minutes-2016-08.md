@@ -13,8 +13,10 @@
 1. Edgar Gabriel, UHouston
 
 ----
-1. George Bosilca, UTK (17 and 18)
-1. Sameh Sharkawi, IBM (17 and 18)
+On Wednesday and Thursday:
+1. Josh Ladd, Mellanox
+1. George Bosilca, UTK
+1. Sameh Sharkawi, IBM
 
 # Tuesday 9am
 * Annual git committer audit
