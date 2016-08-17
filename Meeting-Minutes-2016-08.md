@@ -272,7 +272,11 @@ Symbol versioning
          * Desired locations, and striping/replication patterns.
          * Persistence of files, shared memory regions across jobs, sessions.
          * ACL to generated data across job, sessions.
-
+      *Spawn support - PMIx_Spawn
+         * Staging support
+      * Network Integration
+         * Query, what are my capabilities, and request changes to that, based on what Resource manager allows.
+      
    
 
 
