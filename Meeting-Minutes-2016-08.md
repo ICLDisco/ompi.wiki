@@ -206,10 +206,14 @@ Symbol versioning
       * We decided NO for now, but will go back to fedora and other re-packagers and see if symbol versioning would HELP them alot, and reconsider if they say yes.
    1. Combining libmpi liborte, libopal:
       * dynamic you just want to link against libmpi, and static you MUST have all libs on link line.
+* Slack for developer communication?
+   * Josh used, and kinda nice.
+   * George used for a while, and fell off.
+
 
 # Future Days - Minutes stop here.
 
-* Slack for developer communication?
+
 * Talk about OSHMEM
 * MTT updates / future direction
 * Plans for v2.1.0 release
