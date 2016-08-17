@@ -8,7 +8,8 @@ Estimated timeline
 * June '15 master branched to 2.0.0
 * July '16 2.0.0 is released (yes 1 year and 1 month later!)
 * September '16 2.0.1 release
-* December '16 2.1.0 release (MLNX wants in Oct. '16 - OSHMEM 1.3 compliance, pmix 2.0 needed)
+* Late Oct./early November '16 2.1.0 release (driven by OSHEM 1.3 compliance, PMIX 2.0 embedded)
+* Early '17 2.2.0 release
 
 Must-have Features for 2.0.X
 -----
@@ -68,7 +69,7 @@ Desirable-to-have Features for 2.1 (but may go in to a 2.2)
 * Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM, UH)
 * Configury enhancements for modified library names, sonames, etc. (IBM)
 
-Desirable-to-have Features for 2.1(but may go in to a future release)
+Desirable-to-have Features for 2.1/2.2 (but may go in to a future release)
 ----
 
 * <del>Rationalized configuration for Cray XE/XC (DONE)</del>
