@@ -36,7 +36,7 @@ Must-have Features for 2.0.X
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 * <del> Fix Java bindings garbage collection issues (DONE) </del>
 * <del> Hwloc 1.11.3 final (DONE) </del>
-* CUDA extension (to add MPIX_CUDA_IS_AWESOME to `mpi.h`) and MPI_T Cvar for run-time query of whether CUDA is supported in this OMPI
+* <del> CUDA extension (to add MPIX_CUDA_IS_AWESOME to `mpi.h`) and MPI_T Cvar for run-time query of whether CUDA is supported in this OMPI (DONE) </del>
 * <del> Add MPI 3 features to Java bindings (DONE) </del>
 
 Must-have Features for the 2.1 Series
