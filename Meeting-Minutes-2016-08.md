@@ -276,7 +276,7 @@ Symbol versioning
          * Staging support
       * Network Integration
          * Query, what are my capabilities, and request changes to that, based on what Resource manager allows.
-      
+      * Provide backward compatibility with PowerAPI.
    
 
 
