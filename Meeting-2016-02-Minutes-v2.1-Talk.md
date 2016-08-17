@@ -1,5 +1,5 @@
 
-Notes for the v2.X series
+Geoffs notes for the v2.x series
 =====
 
 Estimated timeline
@@ -10,7 +10,7 @@ Estimated timeline
 * September '16 2.0.1 release
 * December '16 2.1.0 release
 
-Must-have Features for 2.0.X
+Must-have Features for 2.1.x
 -----
 
 * Thread safety (MPI_THREAD_MULTIPLE) support
@@ -42,6 +42,7 @@ Must-have Features for 2.0.X
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
+   - PMIx 2.0.0 (just the shared memory for on node PMIx communication)
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 * <del> Fix Java bindings garbage collection issues (DONE) </del>
 * <del> Hwloc 1.11.3 final (DONE) </del>
