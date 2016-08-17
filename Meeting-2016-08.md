@@ -36,7 +36,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. Josh Ladd, Mellanox (17)
 1. ...please fill in your name here if you're going to attend...
 
-# Topics
+# Topics Still To Discuss
 
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
@@ -91,7 +91,9 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 
 * Should we be using Slack.com as a community?
 
-# Already discussed
+# Topics Already Discussed
+
+***NOTE:*** Some notes are included below.  But a much more detailed writeup can be found in the [[meeting minutes|Meeting-Minutes-2016-08]]
 
 * Status of v2.0.1 release
   * Lots of PRs still...
