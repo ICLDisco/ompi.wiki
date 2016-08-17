@@ -240,10 +240,41 @@ Symbol versioning
       * Added partners
          * MRNet - Totalview depends on.
       * MPI Debugger WG.
-   * Data logging
-   * Why not standardize the key?  Like hostname.
+   * Why not standardize the key?  Like hostname.  Maybe.
    * Any info on how much info we exchange?
-      * 2 process, just TCP - 45KB.  WOW!
+      * 2 process, just TCP - 45KB.  wow!
+   * PMIx - adopted a standards like protocols, changes come through RFCs, etc.
+   * Is PMI-x an Open MPI project? - no.
+      * they have their own repos, but don't have a website.  Only Open MPI website for nightly tarballs.
+      * Might start using "release tab" of PMIx github.* PMIx internal storage, 
+      * Or Github large filesystem.
+   * Data logging
+      * Stderr/stdout/stddiag/syslog
+      * Datastores
+   * Passes data to Release Manager (RM)
+      * RM can log it.
+      * RM can pass to indicated PMIx server
+   * PMIx internal storage - currently simple list, ramework to support dstore libs.
+   * Fault Tollerance
+      * Notification
+         * App can register for event notifications, incipient faults.
+             RM-app negotiate to determine response
+   * What comes after December?
+      * Flexible Allocation Support (PMIx_Allocate)
+         * Request additional resources (Grow or Shrink)
+            * Compute, memory, network, NVM, etc.
+      * I/O suporrt
+         * Anticipatory data fetch, staging
+         * Advise time to complete
+         * Notify upon available
+      * Storage policy requests
+         * Hot/warm/cold data movement
+         * Desired locations, and striping/replication patterns.
+         * Persistence of files, shared memory regions across jobs, sessions.
+         * ACL to generated data across job, sessions.
+
+   
+
 
 
 # Future Days - Minutes stop here.
