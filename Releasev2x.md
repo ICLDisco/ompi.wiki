@@ -76,7 +76,7 @@ Desirable-to-have Features for 2.1
 * <del> Score-P integration (won't hit 2.0.0, but will get in 2.x) (MOVED TO 3.x) </del>
 * <del> libfabric support (Intel MTL, Cisco BTL, others) (DONE in 1.10) </del>
 * <del> Memkind support both for MPI_Alloc_mem and Open MPI internal (DONE) </del>
-   - Note that there is not the right info infrastructure to allow apps to use memkind.
+   - Note that there is not the right info infrastructure to allow apps to use memkind via MPI_alloc_mem
 * <del> Nathan Hjelmn's BTL 3.0 changes (DONE)</del>
 * MPI-4 features (maybe as extensions?)
   - <del> endpoints proposal (3.0 or later) </del>
