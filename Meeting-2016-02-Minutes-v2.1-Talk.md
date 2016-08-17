@@ -62,6 +62,8 @@ Must-have Features for the 2.1 Series
 * Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project)
    * Edgar - still working on it
+* mpool rewrite (PR open)
+* OB1 has cuda enhancements, with potential future nvidia collectives enhancements. 
 
 Desirable-to-have Features for 2.1
 ----
