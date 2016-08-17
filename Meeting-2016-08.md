@@ -18,7 +18,7 @@
       * No need to escort visitors in this area.
 
 # Attendees
-Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:  
+Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-tickets-26671629562]] ($50/person) and add your name to the wiki list below if you are coming to the meeting:
 
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
@@ -33,24 +33,78 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 1. Nathan Hjelm, LANL
 1. Sameh Sharkawi, IBM (17 and 18)
 1. Mark Allen, IBM
-1. Josh Ladd, Mellanox
+1. Josh Ladd, Mellanox (17)
 1. ...please fill in your name here if you're going to attend...
 
 # Topics
+
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
-* Status of v2.0.1 release
-  * Lots of PRs still... 😦 
+
 * Plans for v2.1.0 release
   * Need community to contribute what they want in v2.1.0
   * Want to release by end of 2016 at the latest
+
+* Present information about IBM Spectrum MPI, processes, etc.
+   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
+
+* MTT updates / future direction
+
+* How to help alleviate "drowning in CI data" syndrome?
+  * One example: https://github.com/open-mpi/ompi/pull/1801
+  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
+  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
+  * How do we stabilize Jenkins to alleviate all these false positives?
+
+* PMIx roadmap discussions
+
+* Thread-safety design
+  * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
+    * Do we need to write them ourselves?
+  * Review/define the path forward
+
+* Fujitsu status
+  * Memory consumption evaluation
+  * MTT status
+  * PMIx status
+
+* Revive btl/openib memalign hooks?
+
+* Request completion callback and thread safety
+
+* Discuss appropriate default settings for openib BTL
+  * Email thread on performance conflicts between RMA/openib and SM/Vader
+
+* Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
+
+* Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
+
+* Performance Regression tracking
+  - What do we want to track, and how are we going to do that.
+  - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
+  - https://github.com/open-mpi/mtt/issues/445
+
+* Symbol versioning
+  - Per request from Debian
+
+* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
+
+* Should we be using Slack.com as a community?
+
+# Already discussed
+
+* Status of v2.0.1 release
+  * Lots of PRs still...
+  * **From the meeting:**
+    * Closing in on v2.0.1.  Most PRs are in.  Release next Tuesday (Aug 23, 2016) if possible
+
 * After v2.1.0 release, should we merge from master to the v2.x branch?
   * Only if there are no backwards compatibility issues (!)
   * This would allow us to close the divergence/gap from master to v2.x, but keep life in the v2.x series (which is attractive to some organizations)
   * Alternatively, we might want to fork and create a new 3.x branch.
-* Present information about IBM Spectrum MPI, processes, etc.
-   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-* MTT updates / future direction
+  * **From the meeting:**
+    * Long discussion.  There seems to be two issues:
+
 * Migration to new cloud services update for website, database, etc.
   * DONE:
     * DNS:
@@ -72,14 +126,16 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
     * Github push notification emails (i.e., "gitdub")
       * Converted Ruby gitdub to PHP
       * Works for all repos... except ompi-www (due to memory constraints)
+        * Might well just disable git commit emails for ompi-www
     * Contribution agreements
       * Stored in Google Drive under ompiteam@gmail.com (and shared to a few others)
   * Still to-do:
-    * Spend time migrating Jenkins: IU -> Ralph's server
-    * Spend time migrating MTT: IU -> Ralph's server
-    * What do we want to do *after* Ralph's server for Jenkins and MTT?
-      * MTT: new server / cherrypy
-      * Jenkins: Java
+    * Web site:
+      * Probably going to shut down the mirroring problem.
+      * Possibly host the tarballs at Amazon S3 and put CloudFront in front of them
+    * Spin up an Amazon EC instance (thank you Amazon!) for:
+      * Hosting Open MPI community Jenkins master
+      * Hosting Open MPI community MTT database and web server
     * Revamp / consolidate: ompi master:contrib/ -- there's currently 3 subdirs that should really be disambiguated and overlap removed.  Perhaps name subdirs by the DNS name where they reside / operate?
       * infrastructure
       * build server
@@ -87,48 +143,39 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
     * Spend time documenting where everything is / how it is setup
     * Fix OMPI timeline page: https://www.open-mpi.org/software/ompi/versions/timeline.php
       * Gilles submitted a PR: https://github.com/open-mpi/ompi-www/pull/14
+      * **DONE!**
     * Possible umbrella non-profit organization
+      * Details to be mailed to devel-core/admin: see http://spi-inc.org/
     * Update Open MPI contrib agreements
-      * Possibly depending on whether we join an umbrella org
-      * Probably should create a new contributions@ email address
-* How to help alleviate "drowning in CI data" syndrome?
-  * One example: https://github.com/open-mpi/ompi/pull/1801
-  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
-  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
-  * How do we stabilize Jenkins to alleviate all these false positives?
-* PMIx roadmap discussions
-* Thread-safety design
-  * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
-    * Do we need to write them ourselves?
-  * Review/define the path forward
-* Fujitsu status
-  * Memory consumption evaluation
-  * MTT status
-  * PMIx status
+      * Created a new contributions@lists. email address, will update agreements
+
 * MCA support as a separate package?
   * Now that we have multiple projects (PMIx) and others using MCA plugins, does it make sense to create a separate repo/package for MCA itself? Integrating MCA into these projects was modestly painful (e.g., identifying what other infrastructure - such as argv.h/c - needs to be included) - perhaps a more packaged solution will make it simpler.
   * Need to "tag" the component libraries with their project name as library confusion is becoming more prevalent as OMPI begins to utilize MCA-based packages such as PMIx
+  * **From the meeting:**
+    * The need for this has gone down quite a bit: PMIx copied and renamed, Warewulf is going to go python.
+    * But it seems worthwhile to take the next few steps in spreading the project name throughout the MCA system:
+      * Put the project name in the component filename: `mca_PROJECT_FRAMEWORK_COMPONENT.la`
+      * Add some duplicate-checking code in the MCA var base: if someone sets a value for `FRAMEWORK_COMPONENT_VAR`, and there's more than one of those (i.e., the same framework/component/var in two different projects, and the project name was not specified), the we need to error and let a human figure it out.
+
 * Plans for folding `ompi-release` Github repo back into `ompi` Github repo
   * https://github.com/open-mpi/ompi/issues/1512
-* (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.  
+* (Possibly) Remove atomics from `OBJ_RETAIN`/`OBJ_RELEASE` in the `THREAD_SINGLE` case.
   * @nysal said he would look at this.
   * See https://github.com/open-mpi/ompi/issues/1902.
-  * NTH: Already done. We did this in 1.8.x/1.10.x but never committed to updating master.
+  * NTH: This is already done.
+
 * Continue `--net` `mpirun` CLI option discussion from Feb 2016 meeting
   * Originally an IBM proposal.
   * Tied to issues of "I just want to use network X" user intent, without needing to educate users on the complexities of PML, MTL, BTL, COLL, ...etc.
-  * We didn't come to any firm conclusions in August.
+  * We didn't come to any firm conclusions in February.
+  * **From the meeting:**
+    * There was a long discussion about this in the meeting; see the meeting minutes for more detail.
+
 * MPI_Reduce_Local - move into coll framework.
-* Revive btl/openib memalign hooks?
-* Request completion callback and thread safety
-* Discuss appropriate default settings for openib BTL
-  * Email thread on performance conflicts between RMA/openib and SM/Vader
-* Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
-* Cleanup of exposed internal symbols (see https://github.com/open-mpi/ompi/pull/1955)
-* Performance Regression tracking
-  - What do we want to track, and how are we going to do that.
-  - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
-  - https://github.com/open-mpi/mtt/issues/445
-* Symbol versioning
-  - Per request from Debian
-* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
+  * **From the meeting:**
+    * It isn't in the coll framework already simply because it isn't a collective.
+    * But IBM would like to have multiple backends to MPI_REDUCE_LOCAL
+    * The OMPI Way to do this is with a framework / component
+    * Seems like overkill to have a new framework just for this one MPI function
+    * So it seems ok to add it to the coll framework
