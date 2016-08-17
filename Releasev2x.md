@@ -28,7 +28,7 @@ Must-have Features for 2.0.X
   - [Ticket #428](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/428) - non-profile-able mpi routines
   - [Ticket #419](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/419) - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
   - <del> [Ticket #424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) - check fortran9X/F08 interface for MPI_IMPROBE (DONE) </del>
-  - [Ticket #415](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/415), [Ticket #345](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/345), [Ticket #388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388), [Ticket #390](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/390) more fortran interface stuff
+  - [Ticket #415](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/415), [Ticket #345](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/345), <del>[Ticket #388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388) (DONE)</del>, [Ticket #390](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/390) more fortran interface stuff
 * <del> Coverity cleanup (IN PROGRESS, down to ~260) (never ending) </del>
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
