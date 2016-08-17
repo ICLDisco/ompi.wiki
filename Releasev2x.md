@@ -43,17 +43,27 @@ Must-have Features for the 2.1 Series
 -----
 
 * PMIx 2.0 integration (Intel, MLNX) - already in master
+* Open SHMEM 1.3 compliance [PR #1041](https://github.com/open-mpi/ompi-release/pull/1041) and [PR #1042](https://github.com/open-mpi/ompi-release/pull/1042)
+* mpool/rcache rewrite (LANL) - already in master
+* BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
+* HCOLL datatypes - already in master
+* usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
+* Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
+* Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
-* TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
 * <del>Support for thread-based asynchronous progress for BTLs (DONE) </del>
 * <del> Improved story on out-of-the-box performance, particularly for collectives.  Ideally some kind of
   auto-tune type of mechanism. (otopo project) (kind of DONE, not otopo) </del>
-* mpool/rcache rewrite (LANL) - already in master
+
+* TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
+
+Desirable-to-have Features for 2.1 (but may go in to a 2.2)
+----
+
 * better CUDA support (UTK/Nvidia working on this, BTL, ob1 specific, follow-on for a collectives)
 * direct AMO support in OSC/RDMA (compartmentalized) - partially in master
 * MPI I/O support MPI_THREAD_MULTIPLE (IBM, UH)
-* Open SHMEM 1.3 compliance [PR #1041](https://github.com/open-mpi/ompi-release/pull/1041) and [PR #1042](https://github.com/open-mpi/ompi-release/pull/1042)
 * BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
 * HCOLL datatypes - already in master
 * usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
