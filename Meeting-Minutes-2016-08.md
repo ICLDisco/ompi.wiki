@@ -213,7 +213,10 @@ Symbol versioning
    * Josh used, and kinda nice.
    * George used for a while, and fell off.
    * Community decided on No.  just use devel email list.
-* Wed - PMIx roadmap discussions
+
+# Wednesday Afternoon ---
+
+* PMIx roadmap discussions
    * Roadmap changed in last few weeks.
    * 1.1.3 - 1/2016
    * 1.1.4 - 6/2016
@@ -281,7 +284,11 @@ Symbol versioning
          * Query, what are my capabilities, and request changes to that, based on what Resource manager allows.
       * Provide backward compatibility with PowerAPI.
       * Just dropped in MCA subsystem, to allow folks to create frameworks, and components.
-
+* How to help alleviate "drowning in CI data" syndrome?
+  * One example: https://github.com/open-mpi/ompi/pull/1801
+  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
+  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
+  * How do we stabilize Jenkins to alleviate all these false positives?
 
 
 
@@ -292,11 +299,6 @@ Symbol versioning
 * MTT updates / future direction
 * Wed - Present information about IBM Spectrum MPI, processes, etc.
    * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-* Wed - How to help alleviate "drowning in CI data" syndrome?
-  * One example: https://github.com/open-mpi/ompi/pull/1801
-  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
-  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
-  * How do we stabilize Jenkins to alleviate all these false positives?
 * Wed - Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
@@ -325,4 +327,3 @@ Symbol versioning
 
 What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
 
-Should we be using Slack.com as a community?
