@@ -8,7 +8,7 @@ Estimated timeline
 * June '15 master branched to 2.0.0
 * July '16 2.0.0 is released (yes 1 year and 1 month later!)
 * September '16 2.0.1 release
-* December '16 2.1.0 release (MLNX wants in Oct. '16 - OSHMEM needs)
+* December '16 2.1.0 release (MLNX wants in Oct. '16 - OSHMEM 1.3 compliance, pmix 2.0 needed)
 
 Must-have Features for 2.0.X
 -----
