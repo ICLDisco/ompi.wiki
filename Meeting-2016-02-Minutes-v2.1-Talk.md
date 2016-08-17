@@ -1,7 +1,7 @@
 
 Geoffs notes for the v2.x series
 =====
-NOTE: Howard also took notes in original wiki page.
+NOTE: Howard also took notes in original wiki page.  Consider his "better" than mine.
 
 Estimated timeline
 -----
@@ -9,6 +9,7 @@ Estimated timeline
 * June '15 master branched to 2.0.0
 * July '16 2.0.0 is released (yes 1 year and 1 month later!)
 * September '16 2.0.1 release
+* October '16 2.1.0 date based Drivers: PMIx 2.0.0, OSHMEM, TCP improvements, usnic MT.
 * December '16 2.1.0 release
 
 Must-have Features for 2.1.x
@@ -63,7 +64,8 @@ Must-have Features for the 2.1 Series
   auto-tune type of mechanism. (otopo project)
    * Edgar - still working on it
 * mpool rewrite (PR open)
-* OB1 has cuda enhancements, with potential future nvidia collectives enhancements. 
+* OB1 has cuda enhancements, with potential future nvidia collectives enhancements.
+
 
 Desirable-to-have Features for 2.1
 ----
