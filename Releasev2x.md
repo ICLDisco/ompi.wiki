@@ -30,8 +30,8 @@ Must-have Features for 2.0.X
   - <del> [Ticket #424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) - check fortran9X/F08 interface for MPI_IMPROBE (DONE) </del>
   - [Ticket #415](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/415), [Ticket #345](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/345), <del>[Ticket #388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388) (DONE)</del>, [Ticket #390](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/390) more fortran interface stuff
 * <del> Coverity cleanup (IN PROGRESS, down to ~260) (never ending) </del>
-* Scalable startup work (smarter add_proc in the OB1 PML), needs more work
-   - Sparse groups
+* <del> Scalable startup work (smarter add_proc in the OB1 PML), needs more work (DONE) </del>
+   - <del> Sparse groups (DONE) </del>
    - <del> Additional PMIx features (issue [394](https://github.com/open-mpi/ompi/issues/394)) </del>
 * <del>ROMIO refresh - need to be using a released ROMIO package (DONE)</del>
 * <del> Fix Java bindings garbage collection issues (DONE) </del>
