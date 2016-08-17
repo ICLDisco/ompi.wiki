@@ -25,12 +25,19 @@ Must-have Features for 2.0.X
   - <del> [Ticket #404](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/404) (MPI_Aint_diff) - 2.0.X candidate (DONE) </del>
   - <del> [Ticket #357](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/357) (MPI_Initialized, MPI_Query_thread, MPI_Thread_is_main) always thread safe (probably just verify with a test to see this is true now for OMPI thread models) (DONE) </del>
 * [MPI-3 Errata Items](https://svn.mpi-forum.org/trac/mpi-forum-web/report/2)
-  - [Ticket #438](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/438),  MPI_WIN_BASE attribute for shared memory windows
-  - [Ticket #437](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/437), [Ticket #434](https://github.com/open-mpi/ompi/issues/434), [Ticket #435](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/435) - active target sync for shared memory  - need to check that OMPI is okay with this one?
-  - [Ticket #428](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/428) - non-profile-able mpi routines
+  - <del>[Ticket #438](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/438),  MPI_WIN_BASE attribute for shared memory windows</del>
+  - <del>[Ticket #437](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/437), [Ticket #434](https://github.com/open-mpi/ompi/issues/434), [Ticket #435](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/435) - active target sync for shared memory  - need to check that OMPI is okay with this one?</del>
+  - <del>[Ticket #428](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/428) - non-profile-able mpi routines</del>
   - [Ticket #419](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/419) - neighborhood coll can’t handle non-symmetric general graphs, improve error checking
+      * Need to double check
   - <del> [Ticket #424](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/424) - check fortran9X/F08 interface for MPI_IMPROBE (DONE) </del>
-  - [Ticket #415](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/415), [Ticket #345](https://github.com/open-mpi/ompi/issues/345), [Ticket #388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388), [Ticket #390](https://github.com/open-mpi/ompi/issues/390) more fortran interface stuff
+  - [Ticket #415](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/415)
+   * Jeff needs to check
+  - [Ticket #345](https://github.com/open-mpi/ompi/issues/345)
+   * Jeff needs to check
+ - <del>[Ticket #388](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/388)</del>
+ - [Ticket #390](https://github.com/open-mpi/ompi/issues/390) more fortran interface stuff
+   * Jeff needs to check
 * <del> Coverity cleanup (IN PROGRESS, down to ~260) (never ending) </del>
 * Scalable startup work (smarter add_proc in the OB1 PML), needs more work
    - Sparse groups
