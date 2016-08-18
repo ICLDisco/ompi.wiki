@@ -399,7 +399,7 @@ Symbol versioning
         * might be nice for a human to be able to say "Human looked at this, and it's Good|Bad".
      * Just stick with pt2pt for now!
      * each test outputs a line (message size on X access, and time on Y access)
-     * Need to tag the benchmark as well.
+     * Need to tag the benchmark as well.  md5sum on benchmark.
 
 ----
 * Talk about OSHMEM
