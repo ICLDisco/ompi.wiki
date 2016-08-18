@@ -297,7 +297,21 @@ Symbol versioning
   * PMIx status
 
 
-# Future Days - Minutes stop here.
+# Friday 9am
+* Continue Fujitsu Presentation
+   * PMIx usage in Fujitsu MPI with Tofu RM.
+   * Discussion - which keys are mandatory, and which are optional?
+      * PMIx meetings is the forum to discuss now.
+      * pmix_common.h - many are optional, some are manditory
+      * [[Pmix wiki page|https://github.com/pmix/master/wiki/2.8-Pmix-Server-Data-Requirements]]
+      * Now that next gen debuggers will use PMIx for setting up trees, it will need to read network specific keys for specific environments.
+         * Going to start up a working group to discuss keys.
+   * Discussion - naming conventions for RM/network specific keys?
+      * PMIx ask that you don't start RM or network specific keys with PMIX_ - since everyone else is required to understand and possibly return error if they dont handle PMIx.  Want "out of environment" PMIx applications to ignore keys they don't understand or need.
+   * MTT running status.  Target is running MTT on SPARC and publishing results.  Needs fujitsu job scheduler to run jobs.
+   1. run on x86 without fujitsu scheduler - complete.
+   1. run on x86 cluster with the fujitsu job scheduler - complete.
+   1. run on 
 
 
 * Talk about OSHMEM
