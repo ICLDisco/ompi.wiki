@@ -341,12 +341,40 @@ Symbol versioning
 * Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
-  * Review/define the path forward
   * in ompi-test, some MT tests from SUN.
   * Edgar started to develop MT file-IO tests.
   * Mark Allen keeps hoping to get some committed back.
+     * Mark will commit a couple of tests.
+  * George can push what they developed for testing.
+     * can bash different or same tests.
+  * Review/define the path forward
+     * Nysal - was working on some MPI_Request handling performance improvements.
+     * Need OpenMP / MPI Hybrid applications.
+        * Edgar said that he might know of some apps out there.
+        * George said he's not sure.
+            * Also can get his students to write some hyrbrid.
+        * George is working on some research / papers.
+     * How is endpoints going to affect us?
+     * OpenMP Thread affinity - Need to play nicely
+        * PMIx can be arbitrator for MPI and OpenMP binding, and can negotiate with RM.
+     * non-OMP thread affinity
+     * In general if we have different runtimes (like OMP), then there is collision.
+        * Use PMIx for binding collision
+     * Some ideas:
+        * intercept pthread_create and assign binding then
+        * OMPI_extention to do thread binding specified on command line.
+        * Use PMIx to coirdinate will take some time to get bye in from OpenMP vendors, and in their runtimes.
+     * 3 usecases:
+         1. OpenMP Hybrid (all OpenMP on node) all MPI off node.
+         1. pthreads threading + MPI communication.
+         1. Users have their own threads, but they pause them all when they make calls into Math library (assuming math library uses threads).  So they always oversubscribe 
+         1. A big mess.
+     * Would be nice to begin working on problem.
+     * Ralph begins working on PMIx to coordinate theading coordination between resource manager, and OpenMP runtime, and MPI runtime.
+     * Open MPI could detect can throw errors if conflicts in binding.
+     * 
 
-
+        
 ----
 * Talk about OSHMEM
 * MTT updates / future direction
