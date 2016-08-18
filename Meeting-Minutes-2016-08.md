@@ -377,8 +377,14 @@ Symbol versioning
   * Email thread on performance conflicts between RMA/openib and SM/Vader
   * This is striping across all available BTLs.  Some you want this, but Don't want to do this on Mellanox.
   * This has been done for 2.0.1
+* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
+  * Still can't do anything because this is stuck at the forum
+  * code is flexible that we can change it later.
+  * some discussion if we should make an inconsistent
+  * Should we return "hints" that the user gave us, or all "hints" being used by the system?
+  * 2 parts of the PR - create an opal key/value, and then implement the MPI_ calls later after MPI_Forum has decided.
+    * Decided to split the PR to just do internal plumbing NOW, and leave the MPI_ changes until later.
 
-        
 ----
 * Talk about OSHMEM
 * MTT updates / future direction
@@ -388,5 +394,5 @@ Symbol versioning
   - What do we want to track, and how are we going to do that.
   - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
   - https://github.com/open-mpi/mtt/issues/445
-* What to do about MPI_Info PR from IBM / MPI Forum gyrations about MPI_Info?
+
 
