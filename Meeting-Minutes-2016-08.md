@@ -402,10 +402,19 @@ Symbol versioning
      * Need to tag the benchmark as well.  md5sum on benchmark.
 * Discussed Nathans new [[--net infrastructure piping PR|https://github.com/open-mpi/ompi/pull/1974]]
    * mca_component_enable|disable <tag list>
+      * internal only.
    * mca_filter_include - MCA gives a list of "tags", "infiniband"
    * disable is easy, but disable is HARD because not all components provide a filter.
       * this is HIGH level, and nothing knows anything about the type.
       * Could fix this by having a filter TYPE.
+      * Right now orteds don't use TCP BTLs, but this might break that.... need to do filtering carefully.
+   * Problem with this approach is that it's removed before the component has any ability to object.
+      * right now disables it, but could set it asside.
+   * different clients want different components (for different reasons, MPI vs ORTEDs)
+      * need to be careful that we don't box ourselves out of certain situations.
+   * Top down approach where user gives possible flags
+   * Some desire to not do too much later in component, but want to have intent of why we're opening.
+   * Might want some desire to close and reopen a component later, so need to take that into consideration.
 
 ----
 * Talk about OSHMEM
