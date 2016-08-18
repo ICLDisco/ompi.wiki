@@ -319,6 +319,10 @@ Symbol versioning
    * build and make check on all RC on SPARC - no issues in recent RCs.
    * Support of ARM and SPARC - CPU of post-K computer will be based on ARM v8 (aarch64)
       * can work with ARM specific stuff with community, but don't have enough machines for MTT at this time.
+* Revive btl/openib memalign hooks?
+   * unaligned memory is bad
+
+----
 
 * Talk about OSHMEM
 * MTT updates / future direction
@@ -328,7 +332,7 @@ Symbol versioning
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
   * Review/define the path forward
-* Revive btl/openib memalign hooks?
+
 * Request completion callback and thread safety
 * Discuss appropriate default settings for openib BTL
   * Email thread on performance conflicts between RMA/openib and SM/Vader
