@@ -202,7 +202,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 
 * Annual git committer audit
   * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
-  ** From the meeting:**
+  * ** From the meeting:**
     * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19355.html, please complete by next Tuesday, 23 Aug 2016
 
 * Present information about IBM Spectrum MPI, processes, etc.
