@@ -13,7 +13,8 @@
 1. Edgar Gabriel, UHouston
 
 ----
-On Wednesday and Thursday:
+On Wednesday and Thursday:  
+
 1. Josh Ladd, Mellanox
 1. George Bosilca, UTK
 1. Sameh Sharkawi, IBM
