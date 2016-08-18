@@ -316,6 +316,9 @@ Symbol versioning
       * cross -compiling of both MPI library and MPI programs is a pain.  Complete this week.
    1. Upload the test results - next.
       * may need help with relay for indirect internet access.
+   * build and make check on all RC on SPARC - no issues in recent RCs.
+   * Support of ARM and SPARC - CPU of post-K computer will be based on ARM v8 (aarch64)
+      * can work with ARM specific stuff with community, but don't have enough machines for MTT at this time.
 
 * Talk about OSHMEM
 * MTT updates / future direction
