@@ -293,6 +293,7 @@ Symbol versioning
    * http://www-03.ibm.com/systems/spectrum-computing/products/mpi/
 * Fujitsu gave status presentation.
   * Memory consumption evaluation
+    * Ralph: occurred to me that solving the memory problem can be done in a much less intrusive way then previously thought. PMIx only stores pmix\_kval\_t objects - the pmix\_info\_t structure is only used for interfacing to the outside. Thus, we don't have to impact any of the RM's or applications that have implemented their integration. This is a good thing as that would have been highly disruptive. Instead, we can just convert the pmix\_kval\_t object to use flexible string lengths.
   * MTT status
   * PMIx status
 
