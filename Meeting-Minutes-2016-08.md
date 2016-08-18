@@ -329,7 +329,10 @@ Symbol versioning
    * Platform-MPI also did 'protocol' alignment for large pipelined buffers, so first chunk (2MB?) would be unaligned, but all future chunks WOULD be aligned.
       * Wouldn't be too much work to make the first unaligned chunk send via eager.
    * Nathan will look to do receiver side memory alignment protocol (sending the first unaligned part via eager).  Looking at 128 Byte (hardcode).
-   * 
+   * Also would be nice having a malloc wrapper framework.
+      * it'd be nice to have a generalized malloc hook framework not just in OB1.
+      * glibc now has a nice way to intercept malloc - could make a framework around that.
+
 
 ----
 
