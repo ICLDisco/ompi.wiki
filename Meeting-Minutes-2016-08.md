@@ -1,5 +1,5 @@
 # Attendees
-
+*  All 3 days:
 1. Jeff Squyres, Cisco
 1. Howard Pritchard, LANL
 1. Geoffrey Paulsen, IBM
@@ -11,13 +11,11 @@
 1. Nathan Hjelm, LANL
 1. Mark Allen, IBM
 1. Edgar Gabriel, UHouston
-
-----
-On Wednesday and Thursday:  
-
-1. Josh Ladd, Mellanox
+* Wednesday and Thursday Only:
 1. George Bosilca, UTK
 1. Sameh Sharkawi, IBM
+* Wednesday Only:
+1. Josh Ladd, Mellanox
 
 # Tuesday 9am
 * Annual git committer audit
