@@ -320,7 +320,16 @@ Symbol versioning
    * Support of ARM and SPARC - CPU of post-K computer will be based on ARM v8 (aarch64)
       * can work with ARM specific stuff with community, but don't have enough machines for MTT at this time.
 * Revive btl/openib memalign hooks?
-   * unaligned memory is bad
+   * Unaligned memory is 30% worse (but glibc gets things reasonably right for Hosts.  Exotic hardware has exotic memalignment requirements).
+   * Many offload RDMA performs best with 64byte aligned buffers.
+   * glibc returns 16 byte aligned memory.
+   * Users SHOULD align their own memory, but they almost never do.
+   * Alignment adds memory overhead.
+   * Platform-MPI and others only did this (returned aligned buffers) for buffers > some threshold (as eagar buffers were preallocated as aligned).
+   * Platform-MPI also did 'protocol' alignment for large pipelined buffers, so first chunk (2MB?) would be unaligned, but all future chunks WOULD be aligned.
+      * Wouldn't be too much work to make the first unaligned chunk send via eager.
+   * Nathan will look to do receiver side memory alignment protocol (sending the first unaligned part via eager).  Looking at 128 Byte (hardcode).
+   * 
 
 ----
 
