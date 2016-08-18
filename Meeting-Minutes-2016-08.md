@@ -391,6 +391,15 @@ Symbol versioning
   * What to track?
      * Shared memory bandwidth and latency and message injection rate with both MPI_Init, and MPI_Thread_Init(MPI_THREAD_MULTIPLE)
         * These same tests with Network X
+     * What to know which day a commit ruined someone else's performance 
+     * Only comparison we can do, is Cluster A to Cluster A,  Can't compare cluster A to Cluster B.
+     * If a way to inject configuration meta data strings.
+        * Like "today I installed firmware drop X"
+     * Josh proposes a tag that cluster owner submits, and he will compare across only those same tags, and MAYBE compare to last tag.
+        * might be nice for a human to be able to say "Human looked at this, and it's Good|Bad".
+     * Just stick with pt2pt for now!
+     * each test outputs a line (message size on X access, and time on Y access)
+     * Need to tag the benchmark as well.
 
 ----
 * Talk about OSHMEM
