@@ -343,14 +343,13 @@ Symbol versioning
     * Do we need to write them ourselves?
   * Review/define the path forward
   * in ompi-test, some MT tests from SUN.
+  * Edgar started to develop MT file-IO tests.
+  * Mark Allen keeps hoping to get some committed back.
 
 
 ----
-
 * Talk about OSHMEM
 * MTT updates / future direction
-
-
 * Request completion callback and thread safety
 * Discuss appropriate default settings for openib BTL
   * Email thread on performance conflicts between RMA/openib and SM/Vader
