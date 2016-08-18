@@ -342,6 +342,8 @@ Symbol versioning
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
     * Do we need to write them ourselves?
   * Review/define the path forward
+  * in ompi-test, some MT tests from SUN.
+
 
 ----
 
