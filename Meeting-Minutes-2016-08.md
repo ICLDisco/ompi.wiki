@@ -311,8 +311,11 @@ Symbol versioning
    * MTT running status.  Target is running MTT on SPARC and publishing results.  Needs fujitsu job scheduler to run jobs.
    1. run on x86 without fujitsu scheduler - complete.
    1. run on x86 cluster with the fujitsu job scheduler - complete.
-   1. run on 
-
+   1. run on run on sparc cluster with the fujitsu job scheduler.
+      * working now.
+      * cross -compiling of both MPI library and MPI programs is a pain.  Complete this week.
+   1. Upload the test results - next.
+      * may need help with relay for indirect internet access.
 
 * Talk about OSHMEM
 * MTT updates / future direction
