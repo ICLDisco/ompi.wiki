@@ -373,15 +373,16 @@ Symbol versioning
      * Ralph begins working on PMIx to coordinate theading coordination between resource manager, and OpenMP runtime, and MPI runtime.
      * Open MPI could detect can throw errors if conflicts in binding.
      * binding is hard, because we just do binding for duration of process, but threads can come and go or be oversubscribed.
-
+* Discuss appropriate default settings for openib BTL
+  * Email thread on performance conflicts between RMA/openib and SM/Vader
+  * This is striping across all available BTLs.  Some you want this, but Don't want to do this on Mellanox.
+  * This has been done for 2.0.1
 
         
 ----
 * Talk about OSHMEM
 * MTT updates / future direction
 * Request completion callback and thread safety
-* Discuss appropriate default settings for openib BTL
-  * Email thread on performance conflicts between RMA/openib and SM/Vader
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
 * Performance Regression tracking
   - What do we want to track, and how are we going to do that.
