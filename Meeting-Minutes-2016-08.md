@@ -372,7 +372,8 @@ Symbol versioning
      * Would be nice to begin working on problem.
      * Ralph begins working on PMIx to coordinate theading coordination between resource manager, and OpenMP runtime, and MPI runtime.
      * Open MPI could detect can throw errors if conflicts in binding.
-     * 
+     * binding is hard, because we just do binding for duration of process, but threads can come and go or be oversubscribed.
+
 
         
 ----
