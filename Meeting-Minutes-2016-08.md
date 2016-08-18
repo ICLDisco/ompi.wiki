@@ -384,15 +384,18 @@ Symbol versioning
   * Should we return "hints" that the user gave us, or all "hints" being used by the system?
   * 2 parts of the PR - create an opal key/value, and then implement the MPI_ calls later after MPI_Forum has decided.
     * Decided to split the PR to just do internal plumbing NOW, and leave the MPI_ changes until later.
+* Performance Regression tracking
+  * What do we want to track, and how are we going to do that.
+  * https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
+  * https://github.com/open-mpi/mtt/issues/445
+  * What to track?
+     * Shared memory bandwidth and latency and message injection rate with both MPI_Init, and MPI_Thread_Init(MPI_THREAD_MULTIPLE)
+        * These same tests with Network X
 
 ----
 * Talk about OSHMEM
-* MTT updates / future direction
 * Request completion callback and thread safety
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
-* Performance Regression tracking
-  - What do we want to track, and how are we going to do that.
-  - https://github.com/open-mpi/ompi/issues/1831#issuecomment-229520276
-  - https://github.com/open-mpi/mtt/issues/445
+
 
 
