@@ -295,12 +295,8 @@ Symbol versioning
     * Ralph: occurred to me that solving the memory problem can be done in a much less intrusive way then previously thought. PMIx only stores pmix\_kval\_t objects - the pmix\_info\_t structure is only used for interfacing to the outside. Thus, we don't have to impact any of the RM's or applications that have implemented their integration. This is a good thing as that would have been highly disruptive. Instead, we can just convert the pmix\_kval\_t object to use flexible string lengths.
   * MTT status
   * PMIx status
-* Request completion and callback Multithreaded safety.
-   * Already in Master [[PR1325|https://github.com/open-mpi/ompi-release/pull/1325]]
-   * if we return the callback to PML,  Then the next step is to set it to complete.
-   * Fix, if the callback to PML returns 1, then do NOT modify request.
-      * If callback sets it as complete, then it's complete.
-   
+
+
 
 # Friday 9am
 * Continue Fujitsu Presentation
@@ -337,18 +333,21 @@ Symbol versioning
    * Also would be nice having a malloc wrapper framework.
       * it'd be nice to have a generalized malloc hook framework not just in OB1.
       * glibc now has a nice way to intercept malloc - could make a framework around that.
-
+* Request completion and callback Multithreaded safety.
+   * Already in Master [[PR1325|https://github.com/open-mpi/ompi-release/pull/1325]]
+   * if we return the callback to PML,  Then the next step is to set it to complete.
+   * Fix, if the callback to PML returns 1, then do NOT modify request.
+      * If callback sets it as complete, then it's complete.
+* Thread-safety design
+  * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
+    * Do we need to write them ourselves?
+  * Review/define the path forward
 
 ----
 
 * Talk about OSHMEM
 * MTT updates / future direction
-* Wed - Present information about IBM Spectrum MPI, processes, etc.
-   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-* Wed - Thread-safety design
-  * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
-    * Do we need to write them ourselves?
-  * Review/define the path forward
+
 
 * Request completion callback and thread safety
 * Discuss appropriate default settings for openib BTL
