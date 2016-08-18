@@ -400,11 +400,17 @@ Symbol versioning
      * Just stick with pt2pt for now!
      * each test outputs a line (message size on X access, and time on Y access)
      * Need to tag the benchmark as well.  md5sum on benchmark.
+* Discussed Nathans new [[--net infrastructure piping PR|https://github.com/open-mpi/ompi/pull/1974]]
+   * mca_component_enable|disable <tag list>
+   * mca_filter_include - MCA gives a list of "tags", "infiniband"
+   * disable is easy, but disable is HARD because not all components provide a filter.
+      * this is HIGH level, and nothing knows anything about the type.
+      * Could fix this by having a filter TYPE.
 
 ----
 * Talk about OSHMEM
-* Request completion callback and thread safety
 * Ralph offers to give presentation on "Flash Provisioning of Clusters", if folks are interested
+
 
 
 
