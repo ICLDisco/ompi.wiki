@@ -38,19 +38,7 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
 
 # Topics Still To Discuss
 
-* Annual git committer audit
-  * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
-
-* Present information about IBM Spectrum MPI, processes, etc.
-   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
-
 * MTT updates / future direction
-
-* How to help alleviate "drowning in CI data" syndrome?
-  * One example: https://github.com/open-mpi/ompi/pull/1801
-  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
-  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
-  * How do we stabilize Jenkins to alleviate all these false positives?
 
 * Thread-safety design
   * Need some good multi-threaded performance tests (per Nathan and Artem discussion)
@@ -211,6 +199,20 @@ Please both [[register at EventBrite|http://www.eventbrite.com/e/open-mpi-forum-
   * **From the meeting:**
     * Lots of discussion
     * See the meeting minutes for more details
+
+* Annual git committer audit
+  * [[Google spreadsheet|https://docs.google.com/spreadsheets/d/1QNR0M46pwgauydTKPx5PqmQX30GFCq9dAkoUwQV_op8/edit]]
+  ** From the meeting:**
+    * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19355.html, please complete by next Tuesday, 23 Aug 2016
+
+* Present information about IBM Spectrum MPI, processes, etc.
+   * May have PR's ready to discuss requested changes, but schedule is tight in July / August for us.
+
+* How to help alleviate "drowning in CI data" syndrome?
+  * One example: https://github.com/open-mpi/ompi/pull/1801
+  * One suggestion: should we actively market for testers in the community to help wrangle this stuff?
+  * If Jenkins detects an error, can we get Jenkins to retry the tests without the PR changes, and then compare the results to see if the PR itself is introducing a new error?
+  * How do we stabilize Jenkins to alleviate all these false positives?
 
 # Presentation Material
 
