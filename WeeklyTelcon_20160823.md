@@ -40,7 +40,8 @@
           - Can't set eager below match size.
           - coll_sync is a good bandaid.
           - coll_sync was in up to 1.6 series, but it disappeared, and they want / need it.
-
+      - Is coll_sync on FAQ?  - yes, think so.
+      - May need coll_sync in 2.0.2 also.
 
 
 ### Review 2.0.x
