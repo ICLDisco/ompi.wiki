@@ -22,6 +22,25 @@
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
 * 1.10.4
   - A few PRs to pull in.  want folks to focus on 2.0.  Once 2.0.1 is out, might begin work on 1.10.4.
+  - Ralph may need a 1.10.4.
+      - Cisco 1.10.4 has a bunch of failures on MTT, Jeff needs to know if there is an issue.
+      - Driver:  Didn't have the sync component in the collectives.  This is causing problems for several customers.  Trying to bump them to 2.x, but might not be possible.
+      - What problem does the sync component in collectives solve?  If applications in tight loop call non-blocking collectives, and one process starts to fall behind (typically extra work).  We don't have flow control for that.
+      - nathan has an idea, if unexpected msg queue (per rank) gets big, send message to other side, to use sync send on next message.
+          - This can deadlock if messages come in, in a bad message. (in non-blocking send)
+      - Do have an ACK protocol for long and sync messages.  Ack is piggibacked for rondevue.
+      - Portals MTL has something, since it has a small unexpected msg.
+      - MPI standard is not clear what to do on sender side for non-blocking sends if running out of messages.
+      - Hard to do scalably, reliably, and fast.
+      - Should take this offline to wiki or email or something.
+          - George will describe deadlock path.
+      - coll_sync is the temporary solution?
+          - George, either we force it all the time for everybody, or we ask people to activate by hand.
+             - OR they could change the size of the eagar, and get almost the same effect.
+          - Can't set eager below match size.
+          - coll_sync is a good bandaid.
+          - coll_sync was in up to 1.6 series, but it disappeared, and they want / need it.
+
 
 
 ### Review 2.0.x
