@@ -12,6 +12,7 @@
    * Geoffroy Vallee
    * Howard
    * Josh Hursey
+   * Joshua Ladd
    * Ralph
    * Slyvain Jeaugey
    * Todd Kordenbrock
