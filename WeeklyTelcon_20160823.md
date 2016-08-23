@@ -43,12 +43,20 @@
       - Is coll_sync on FAQ?  - yes, think so.
       - May need coll_sync in 2.0.2 also.
 
-
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
 * [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
 * [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
+* Paul Hargrove uncovered 3 things.
+   - Need to update PMIx anyway, due to solaris issue.
+   - Can drop OSX v10.6 - 10.10 is list of systems tested.  10.6 can't even be run in VM.
+   - Should change test list to OSX v10.8 - 10.11. (10.12 still in beta)
+   - dlopen crash, possibly specific to XLC in Patcher.
+       - Nathan may not have got the XL piece correct.
+       - Don't actually refer to the translation table.
+   - Oracle Studio lightly tested.
+
 * A bunch of 2.0.1 PRs, that are outstanding, but not reviewed yet!
    * Need Reviews.  "Jeff and Howard aren't going to wait".
    * With exception of the performance issue, Freezing TODAY! and will release 2.0.1 the Next Tuesday.
