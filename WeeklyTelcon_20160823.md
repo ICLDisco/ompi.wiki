@@ -6,8 +6,10 @@
    * Geoff Paulsen
    * Artem Polyakov
    * Jeff Squyres
+   * Brian
    * Edgar Gabriel
    * george
+   * Geoffroy Vallee
    * Howard
    * Josh Hursey
    * Ralph
