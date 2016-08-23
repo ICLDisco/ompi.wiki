@@ -4,6 +4,15 @@
 
 ## Attendees
    * Geoff Paulsen
+   * Artem Polyakov
+   * Jeff Squyres
+   * Edgar Gabriel
+   * george
+   * Howard
+   * Josh Hursey
+   * Ralph
+   * Slyvain Jeaugey
+   * Todd Kordenbrock
 
 ---
 ## Agenda
