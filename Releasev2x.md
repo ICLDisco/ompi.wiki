@@ -49,7 +49,7 @@ Must-have Features for the 2.1 Series
 * mpool/rcache rewrite (LANL) - already in master
 * BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
 * HCOLL datatypes - already in master
-* usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233)
+* usNIC BTL thread safety [PR #1233](https://github.com/open-mpi/ompi-release/pull/1233) and libfabric 1.4 support
 * Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
 * Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317)
