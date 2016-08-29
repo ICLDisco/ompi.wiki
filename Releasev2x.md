@@ -8,6 +8,7 @@ Estimated timeline
 * June '15 master branched to 2.0.0
 * July '16 2.0.0 is released (yes 1 year and 1 month later!)
 * September '16 2.0.1 release
+* September 30, feature freeze for 2.1.0 
 * Late Oct./early November '16 2.1.0 release (driven by OSHEM 1.3 compliance, PMIX 2.0 embedded)
 * Early '17 2.2.0 release
 
