@@ -68,20 +68,29 @@
    * Sylvain might look at some PMIx commits also on v2.x and see if he can isolate.
 
 ### MTT Dev status:
-* Getting closer.
+* Ralph made a lot of progress there.  Still need to get submission thing working.
+   * One 
 * Josh started moving MTT server to Amazon cloud server.
-   * Probably have a transition time for database transfer, not this week. 
+   * No progress last week.  Just need to test, and work with Jeff on DNS, and schedule a day to do the move.
+
 
 ### Website migration
-* Most of it's migrated now, other than MTT database.
-* Statistics for download numbers?
-   * at the moment these are gone.
-   * when did we actually flip this bits to move to hostgator?
-   * 3-4 weeks ago.
-   * get numbers up until then to Edgar.
-* Google analytics only has permissions to certain directories.
-   * So can't track number of downloads.
-   * If we're eventually going to move downloads to S3, then we get that for free.
+* Next steps for migration?
+* Jenkins and MTT is all that's left.
+* Got download numbers to Edger, some interesting data he'll share (devel list?)
+* Non-profit stuff.
+   * Cisco is okay with.
+   * Quarterly opportunity to apply is coming up.  We fill out a proposal, and they will accept or reject.
+      * We're on their agenda (end of september).
+   * Should get non-profit prices for github dues (Possibly reduced or $0)  Unfortunately bill is coming up soon, so Jeff will ask if we can just pay for a month or two, instead of full year.
+* Contribution agreement.  Now that we're on github, we're getting more and more anonymous contributions.
+   * Some facebook folks have some IPv6 fixes, and kind of new feature.
+      * First patch is more bugfix, and restores IPv6 functionality.
+      * Second patch is more of a non-local feature.
+   * These are critical for Mellanox.  Need to be able to run on IPv6 only systems.
+* Other Open Source communities have a big list of things that contributors agree to when they git signoff on a commit.  We could do something like that.
+   * The Agreement also protects the company that contributes.
+
 
 ### Open MPI Developer's Meeting
 * Date of another face to face.  January or February?  Think about, and discuss next week.
