@@ -31,13 +31,18 @@
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
    * No PRs Left.
+   * But OSHMEM tests are not DOA, but still failing 20% of tests.
+   * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
       - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
       - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
       - Symptom is a race condition where keys are becoming the same.
       - Only an issue in dynamics, normal comm creation uses MPI traffic, not PMIx.
-   * But OSHMEM tests are not DOA, but still failing 20% of tests.
-   * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
+      - Was this broken in 2.0.0?  Ralph would be surprised, because he watches for this, but isn't certain.
+      - Nathan could look at code, and compare new / old, to see if he can remember, or get loop_spawn to work again on cray.
+      - If this is a regression, We shouldn't release.
+
+
 * coll_sync - 2.0.1 or 2.0.2?
    - 2.0.2 - already in PR list, Ralph will set milestone.
 * Mellanox needs PMIx 2.0 in 2.1.0
