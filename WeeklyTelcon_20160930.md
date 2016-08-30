@@ -32,6 +32,7 @@
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
    * No PRs Left.
    * But OSHMEM tests are not DOA, but still failing 20% of tests.
+      * it's better, so might just ship 2.0.1 as is, and work on fixing these in next released.
    * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
       - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
@@ -41,6 +42,9 @@
       - Was this broken in 2.0.0?  Ralph would be surprised, because he watches for this, but isn't certain.
       - Nathan could look at code, and compare new / old, to see if he can remember, or get loop_spawn to work again on cray.
       - If this is a regression, We shouldn't release.
+* Assuming we'll ship soon, go refactor your PRs from 2.1.0
+   - Will start merging these in, and then close ompi-release, and then merge the two repos in ompi repo.
+* Timeline for 2.1.0 is very short, because we wanted a small number of fairly low to medium risk that we can get done by end of October.  Probably looking at freeze end of September.  Shooting for mid-October.
 
 
 * coll_sync - 2.0.1 or 2.0.2?
