@@ -29,25 +29,13 @@
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
-* [[2.0.1 PRs that are reviewed and approved|https://github.com/open-mpi/ompi-release/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20milestone%3Av2.0.1%20label%3Areviewed%20label%3Arm-approved]]
-* [[Blocker Issues|https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.1+label%3Ablocker]]
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
-* Paul Hargrove uncovered 3 things.
-   - Need to update PMIx anyway, due to solaris issue.
-   - Can drop OSX v10.6 - 10.10 is list of systems tested.  10.6 can't even be run in VM.
-   - Should change test list to OSX v10.8 - 10.11. (10.12 still in beta)
-   - dlopen crash, possibly specific to XLC in Patcher.
-       - Nathan may not have got the XL piece correct.
-       - Don't actually refer to the translation table.
-   - Oracle Studio lightly tested.
-* [[PR1333|https://github.com/open-mpi/ompi-release/pull/1333]] - hcoll datatype fixes.
-* Check AUTHORS file - NOW auto-generated from Spreadsheet.
-   - git .mailcap - filters name and emails show through .mailcap file.
-   - Edgar had a commit from his wife's local macbook, so this was put into .mailcap, so when you see that it changes to actual email.
-   - dist directory has a make AUTHORS script to run before release, to regen AUTHORs.
+   * No PRs Left.
+   * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
+   * But OSHMEM tests are not DOA, but still failing 20% of tests.
+   * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
 * coll_sync - 2.0.1 or 2.0.2?
    - 2.0.2 - already in PR list, Ralph will set milestone.
-
 * Mellanox needs PMIx 2.0 in 2.1.0
    * PMIx will release a 2.0 that just has shared memory data as an addition, 
         * but doesn't have everything else they were targeting for 2.0.0.
