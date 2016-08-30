@@ -43,12 +43,13 @@
       - Nathan could look at code, and compare new / old, to see if he can remember, or get loop_spawn to work again on cray.
       - If this is a regression, We shouldn't release.
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
-   - Will start merging these in, and then close ompi-release, and then merge the two repos in ompi repo.
+   - Will start merging 2.0.2 PRs in, and then close ompi-release, and then merge the two repos in ompi repo.
 * Timeline for 2.1.0 is very short, because we wanted a small number of fairly low to medium risk that we can get done by end of October.  Probably looking at freeze end of September.  Shooting for mid-October.
+* Don't yet have a plan for 2.0.2
+   - Going to make a new fork?  What do we call that new fork?  is it 2.2 or 3.0?  Depends on backwards compatibility story.
 
+* coll_sync - slated for 2.0.2, classified as bugfix, but don't dump in at last second before 2.1.0
 
-* coll_sync - 2.0.1 or 2.0.2?
-   - 2.0.2 - already in PR list, Ralph will set milestone.
 * Mellanox needs PMIx 2.0 in 2.1.0
    * PMIx will release a 2.0 that just has shared memory data as an addition, 
         * but doesn't have everything else they were targeting for 2.0.0.
@@ -60,9 +61,9 @@
     - Hopefully target Sept./Oct. release, not Super Computing Goal.
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* Howard looks close talking to reporter.
-   * looks like Jengo Cherry-py is not running during HTTP_PUT.  Josh will check.
-   * There is a separate path, that's different, send email to josh, and josh will check.
+* Master has a sea of red, due to OSHMEM issues.
+* mpifort failing to link on 1.10 with static as well.
+
 
 ### MTT Dev status:
 * Getting closer.
