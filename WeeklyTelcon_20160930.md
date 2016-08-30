@@ -25,7 +25,6 @@
       - mpifort is not libpath-ing rpath lib
       - when you do C builds, add rpath to all dependent libs during build.
       - static builds on 1.10
-  - 
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
