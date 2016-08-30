@@ -87,7 +87,7 @@
    * Some facebook folks have some IPv6 fixes, and kind of new feature.
       * First patch is more bugfix, and restores IPv6 functionality.
       * Second patch is more of a non-local feature.
-   * These are critical for Mellanox.  Need to be able to run on IPv6 only systems.
+   * These are critical for Mellanox (in master).  Need to be able to run on IPv6 only systems.
 * Other Open Source communities have a big list of things that contributors agree to when they git signoff on a commit.  We could do something like that.
    * The Agreement also protects the company that contributes.
 
