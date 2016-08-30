@@ -32,6 +32,10 @@
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
    * No PRs Left.
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
+      - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
+      - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
+      - Symptom is a race condition where keys are becoming the same.
+      - Only an issue in dynamics, normal comm creation uses MPI traffic, not PMIx.
    * But OSHMEM tests are not DOA, but still failing 20% of tests.
    * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
 * coll_sync - 2.0.1 or 2.0.2?
