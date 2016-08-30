@@ -84,10 +84,12 @@
       * We're on their agenda (end of september).
    * Should get non-profit prices for github dues (Possibly reduced or $0)  Unfortunately bill is coming up soon, so Jeff will ask if we can just pay for a month or two, instead of full year.
 * Contribution agreement.  Now that we're on github, we're getting more and more anonymous contributions.
-   * Some Facebook folks have some IPv6 fixes, and kind of new feature.
+   * Some folks (who haven't yet signed contributor's agreement) have some IPv6 fixes, and kind of new feature.
       * First patch is more bugfix, and restores IPv6 functionality.
       * Second patch is more of a non-local feature.
    * These are critical for Mellanox (in master).  Need to be able to run on IPv6 only systems.
+   * If it's a one-off, just remind them to check with company and make sure it's okay, then do git signoff to make sure you understand it.
+   * Just put this into the contributors document.  Modify this document to explain the process.
 * Other Open Source communities have a big list of things that contributors agree to when they git signoff on a commit.  We could do something like that.
    * The Agreement also protects the company that contributes.
 
