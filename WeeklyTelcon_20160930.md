@@ -19,12 +19,13 @@
 ---
 ## Agenda
 ### Review 1.10
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.3]]
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.4]]
 * 1.10.4
   - Only potential blocker is issue with wrapper compiler.
       - mpifort is not libpath-ing rpath lib
       - when you do C builds, add rpath to all dependent libs during build.
       - static builds on 1.10
+  - 
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
