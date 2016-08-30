@@ -62,7 +62,10 @@
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * Master has a sea of red, due to OSHMEM issues.
 * mpifort failing to link on 1.10 with static as well.
-
+* MPI_Comm_spawn failures at mellanox and maybe ibm.  Failing on master a week ago, and now failing on v2.x
+   * Was working a week or two ago.
+   * Howard or Ralph will look at when they get some cycles.
+   * Sylvain might look at some PMIx commits also on v2.x and see if he can isolate.
 
 ### MTT Dev status:
 * Getting closer.
