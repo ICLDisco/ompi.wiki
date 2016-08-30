@@ -84,7 +84,7 @@
       * We're on their agenda (end of september).
    * Should get non-profit prices for github dues (Possibly reduced or $0)  Unfortunately bill is coming up soon, so Jeff will ask if we can just pay for a month or two, instead of full year.
 * Contribution agreement.  Now that we're on github, we're getting more and more anonymous contributions.
-   * Some facebook folks have some IPv6 fixes, and kind of new feature.
+   * Some Facebook folks have some IPv6 fixes, and kind of new feature.
       * First patch is more bugfix, and restores IPv6 functionality.
       * Second patch is more of a non-local feature.
    * These are critical for Mellanox (in master).  Need to be able to run on IPv6 only systems.
