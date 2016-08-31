@@ -11,9 +11,9 @@ Open MPI Membership
 
 The following defines the membership rules for the Open MPI open source group.
 
- 1. Participation in the Open MPI project is both formal and informal.  Formal participation is divided into three classes: Contributors, Members, and Partners (each of which are defined below).  Informal participation is encouraged by working with the Open MPI team in an ad hoc manner, such as (but not limited to) engaging in discussions on the mailing lists, reporting testing results, providing feature requests and bug reports, etc.
-     * Contributors are individuals or organizations who sign the Open MPI third party contribution agreement.
-     * Members are Contributors that contribute one or more of the following:
+ 1. Participation in the Open MPI project is both formal and informal.
+     * Informal participation is encouraged by working with the Open MPI team in an ad hoc manner, such as (but not limited to) engaging in discussions on the mailing lists, reporting testing results, providing feature requests and bug reports, filing pull requests for code contributions, etc.
+     * Formal participation Members are individuals or organizations who sign the Open MPI third party contribution agreement and contribute one or more of the following:
        * Money.  This will go to fund additional research, technical support, equipment, etc.
        * Engineers.  Any number of engineers working part time on enhancing the Open MPI code base or adding new functionality.
        * Testing. The ability to provide the means to run frequent QA and/or regression tests.  This can be done on donated resources or the Member’s internal cluster.  All results must be given back to the group.
