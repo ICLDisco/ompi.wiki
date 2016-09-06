@@ -66,6 +66,15 @@
          - Artem will fix now.
       - rework way callbacks are done, and for put and get, don't allocate a fragment.
          - Hjelm - can help by telling how BTL3 works.
+   * [[Significant degradation in message rates observed on Master - Issue 1831|https://github.com/open-mpi/ompi/issues/1831]]
+      - Master from 2 days ago, so yet includes all MT fixes, etc.
+      - George trying to figure out where bandwidth latency slowdown came in.
+      - Message rate was good again, but Bandwidth / Latency, not yet.
+      - Significantly slower for large message on this machine, despite configured with CMA.
+      - Really strange that vader is slower with SM, since they're making the same calls.  Bizarre!
+      - Looks like we went from on-cache to off-cache performance.
+   
+
 
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
    - Will start merging 2.0.2 PRs in, and then close ompi-release, and then merge the two repos in ompi repo.
@@ -86,7 +95,7 @@
     - Hopefully target Sept./Oct. release, not Super Computing Goal.
 
 ### New Agenda Items:
-* [[Significant degradation in message rates observed on Master - Issue 1831|https://github.com/open-mpi/ompi/issues/1831]]
+
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * Master has a sea of red, due to OSHMEM issues.
