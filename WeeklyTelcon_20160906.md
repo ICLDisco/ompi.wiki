@@ -44,6 +44,8 @@
       * JHjelm - is proposing to remove asm files (as all compilers we support support inline atomics).
           - We had a check that said "if PGI, then just use asm file"
           - We should require PGI version > 10.8 (for inline atomics).
+          - Nvidia (Sylvain) agreed this was okay.
+          - Paul filed bug with PGI inline assembly fix.
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
       - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
       - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
