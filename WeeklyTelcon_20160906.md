@@ -55,12 +55,12 @@
       - disabling patcher framework fixes this.
       - No Open BSD drivers, since Open BSD puts program shared pages in read-only, Linux does not.
       - Resolved to NOT support this on Open BSD at this time.
-   * [[Issue 2028 - SPML Yoda + MTL doesn't support|https://github.com/open-mpi/ompi/issues/2028]]
+   * [[Issue 2028 - SPML Yoda not BTL 3.0 compliant|https://github.com/open-mpi/ompi/issues/2028]]
+      - Blocking issue for 2.1.0!
       - Work not done for Open SHMEM.
       - Still allocate a fragment
       - OpenSHMEM - works with Open1, and whatever MxM flavors. ???
       - Open question, who's going to fix this.
-      - Blocking issue for 2.1.0.
       - Artem - Mellanox is now testing yoda in their jenkins.
       - Suggest we remove the broken test from Mellanox jenkins.
          - Artem will fix now.
