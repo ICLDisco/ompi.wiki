@@ -73,7 +73,7 @@
       - Significantly slower for large message on this machine, despite configured with CMA.
       - Really strange that vader is slower with SM, since they're making the same calls.  Bizarre!
       - Looks like we went from on-cache to off-cache performance.
-   
+      - Not a weird binding issue.  George did more testing to ensure not a binding issue.
 
 
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
