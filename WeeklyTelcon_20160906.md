@@ -19,20 +19,23 @@
 ---
 ## Agenda
 ### Review 1.10
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.4]]
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
 * 1.10.4
   - Only potential blocker is issue with wrapper compiler.
       - mpifort is not libpath-ing rpath lib
       - when you do C builds, add rpath to all dependent libs during build.
       - static builds on 1.10
+  - 1.10.4 Released!
+  - Ralph will "bulk move" still open 1.10.4 PRs to 1.10.5.
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.1]]
-   * No PRs Left.
-   * But OSHMEM tests are not DOA, but still failing 20% of tests.
-      * it's better, so might just ship 2.0.1 as is, and work on fixing these in next released.
-   * Still thinking that we should get 2.0.1 out, and get a fix in this fro v2.1.0 (short cycle for that).
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.2]]
+   * 2.0.1 is OUT
+   * moving oustanding stuff to 2.0.2 or 2.1.0
+   * Jeff and Howard pulled in some PRs for 2.0.2
+   * coll_sync - macro had a type-o in it.  Works, but was wrong.  Fixed.
+
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
       - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
       - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
