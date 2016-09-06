@@ -53,7 +53,11 @@
    * [[Issue 2049|https://github.com/open-mpi/ompi/issues/2049]] - 
       - Patcher issue.  Can't write to page (in shared code, read only page).
       - disabling patcher framework fixes this.
-      - No Open BSD drivers.
+      - No Open BSD drivers, since Open BSD puts program shared pages in read-only, Linux does not.
+      - Resolved to NOT support this on Open BSD at this time.
+   * [[https://github.com/open-mpi/ompi/issues/2028|Yoda MTL doesn't support]]
+      - work not done for Open SHMEM.
+      - Still allocate a fragment 
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
    - Will start merging 2.0.2 PRs in, and then close ompi-release, and then merge the two repos in ompi repo.
 * Timeline for 2.1.0 is very short, because we wanted a small number of fairly low to medium risk that we can get done by end of October.  Probably looking at freeze end of September.  Shooting for mid-October.
