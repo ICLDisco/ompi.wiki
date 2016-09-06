@@ -1,7 +1,7 @@
 
 # Results from Artem's benchmark
 Vader on arc00 with windows size = 256 and message size = 64 bytes.
-Each thread will post 256 requests ping-ping pong-pong with thread id as tag. The result obtained by @davideberius 's version of PAPI integrated in OMPI.
+Each thread will post 256 requests ping-ping pong-pong with thread id as tag for 100 iterations. The result is obtained by @davideberius 's version of PAPI integrated in OMPI.
 
 ## 2 Threads
 
