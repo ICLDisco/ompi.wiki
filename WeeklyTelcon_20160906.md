@@ -35,7 +35,15 @@
    * moving oustanding stuff to 2.0.2 or 2.1.0
    * Jeff and Howard pulled in some PRs for 2.0.2
    * coll_sync - macro had a type-o in it.  Works, but was wrong.  Fixed.
-
+   * Figured out bug with powerpc atomics - there is a fix.
+      - optionA - re-enabled PGI atomic and apply a patch.
+      - optionB - or re-write atomics.
+      * Summary- there are a small number of asm files that are handlined.  
+          - If there are non-inline atomics, and no asm file - fails horribly in configure
+          - If there are no-inline atomics, but asm is stale, fails at Build time (powerpc).
+      * JHjelm - is proposing to remove asm files (as all compilers we support support inline atomics).
+          - We had a check that said "if PGI, then just use asm file"
+          - We should require PGI version > 10.8 (for inline atomics).
    * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
       - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
       - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
