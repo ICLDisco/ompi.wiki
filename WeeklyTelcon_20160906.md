@@ -55,7 +55,7 @@
       - disabling patcher framework fixes this.
       - No Open BSD drivers, since Open BSD puts program shared pages in read-only, Linux does not.
       - Resolved to NOT support this on Open BSD at this time.
-   * [[https://github.com/open-mpi/ompi/issues/2028|Yoda MTL doesn't support]]
+   * [[Yoda MTL doesn't support|https://github.com/open-mpi/ompi/issues/2028]]
       - work not done for Open SHMEM.
       - Still allocate a fragment 
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
