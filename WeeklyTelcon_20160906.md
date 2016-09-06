@@ -74,15 +74,20 @@
       - Really strange that vader is slower with SM, since they're making the same calls.  Bizarre!
       - Looks like we went from on-cache to off-cache performance.
       - Not a weird binding issue.  George did more testing to ensure not a binding issue.
+      - Need more people to try to reproduce this.
+   * Hidden in a message that Giles sent today.  Really funny bug.
+      - If you send a message inside a communicator, and then free it, and allocate it, and THEN receive the message on the new communicator.  If the message is small enough, it goes eager comm->frags->cannot_match.
+      - Later when you create a communicator, we can match that message.
+      - Because we can re-use a CID.
+      - NOT hard to fix.  Multiple ways.
+      - doesn't happen in MPICH.
+      - window is probably small.  Need a distributed system that is out of sync.
+      - Could split up CID into two parts.
+      - Why do we always return the lowest CID?  - Fragmentation would be horrible if we didn't.
+      - Someone will file a bug about this.  Need to think through this.
 
-
-* Assuming we'll ship soon, go refactor your PRs from 2.1.0
-   - Will start merging 2.0.2 PRs in, and then close ompi-release, and then merge the two repos in ompi repo.
-* Timeline for 2.1.0 is very short, because we wanted a small number of fairly low to medium risk that we can get done by end of October.  Probably looking at freeze end of September.  Shooting for mid-October.
-* Don't yet have a plan for 2.0.2
-   - Going to make a new fork?  What do we call that new fork?  is it 2.2 or 3.0?  Depends on backwards compatibility story.
-
-* coll_sync - slated for 2.0.2, classified as bugfix, but don't dump in at last second before 2.1.0
+* Ralph sent out proposed language for new Contributor agreement.  Need to talk to legal departments.
+   * We've always had [[by-laws on wiki|https://github.com/open-mpi/ompi/wiki/Admistrative-rules]]
 
 * Mellanox needs PMIx 2.0 in 2.1.0
    * PMIx will release a 2.0 that just has shared memory data as an addition, 
