@@ -46,14 +46,14 @@
           - We should require PGI version > 10.8 (for inline atomics).
           - Nvidia (Sylvain) agreed this was okay.
           - Paul filed bug with PGI inline assembly fix.
-   * Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
-      - Bug in CID creation in PMIx?   Fix got rolled into ___, so have to be back ported.
-      - When refactored code to make all CID Allreduces to be non-blocking, this got hit.
-      - Symptom is a race condition where keys are becoming the same.
-      - Only an issue in dynamics, normal comm creation uses MPI traffic, not PMIx.
-      - Was this broken in 2.0.0?  Ralph would be surprised, because he watches for this, but isn't certain.
-      - Nathan could look at code, and compare new / old, to see if he can remember, or get loop_spawn to work again on cray.
-      - If this is a regression, We shouldn't release.
+   * Schedule - End of October.
+   * Issue 2030 - Comm Spawn is still Broken.  - timeout in OPAL_PMIX_Exchange macro.  Fixed in master?
+      - Very hard to reproduce.
+      - Race condition that's tickled by MTT, but not manually.   Have seen this for years.
+   * [[Issue 2049|https://github.com/open-mpi/ompi/issues/2049]] - 
+      - Patcher issue.  Can't write to page (in shared code, read only page).
+      - disabling patcher framework fixes this.
+      - No Open BSD drivers.
 * Assuming we'll ship soon, go refactor your PRs from 2.1.0
    - Will start merging 2.0.2 PRs in, and then close ompi-release, and then merge the two repos in ompi repo.
 * Timeline for 2.1.0 is very short, because we wanted a small number of fairly low to medium risk that we can get done by end of October.  Probably looking at freeze end of September.  Shooting for mid-October.
